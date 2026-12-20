@@ -150,6 +150,7 @@ async function buildCollection(col, cfg, services, providerIds, titles) {
       with_watch_providers: providerIds[type].join('|'),
       with_watch_monetization_types: cfg.monetization,
       with_keywords: keywordIds.join('|'),
+      with_genres: (col.withGenres?.[type] || []).join('|'),
       without_genres: (col.excludeGenres?.[type] || []).join(','),
       'vote_count.gte': col.minVotes?.[type] ?? 20,
       sort_by: 'vote_average.desc',
@@ -165,6 +166,10 @@ async function buildCollection(col, cfg, services, providerIds, titles) {
     }
   }
   log(`Rubrik ${col.name}: ${entry.movies.length} Filme, ${entry.series.length} Serien (Schlagwörter ${keywordIds.join(', ')})`);
+  for (const key of [...entry.movies, ...entry.series]) {
+    const t = titles[key];
+    log(`  ${key} ${t.title} (${t.year ?? '?'}) ★${t.rating ?? '-'} bei ${entry.available[key].join(', ') || '?'}`);
+  }
   return entry;
 }
 

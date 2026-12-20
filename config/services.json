@@ -8,8 +8,9 @@
       "id": "cosy",
       "name": "Cosy Krimis",
       "description": "Gemütliche Krimis zum Miträtseln, die bei einem der Dienste oben laufen. Sortiert nach TMDB-Bewertung.",
-      "keywords": ["cozy mystery", "cosy mystery"],
-      "excludeGenres": { "movie": [27], "tv": [] },
+      "keywords": ["amateur detective", "whodunit", "whodunnit", "murder mystery", "cozy", "cosy"],
+      "withGenres": { "movie": [80, 9648], "tv": [80, 9648] },
+      "excludeGenres": { "movie": [27, 53, 16, 99], "tv": [16, 99, 10764, 10762] },
       "minVotes": { "movie": 100, "tv": 20 }
     }
   ],

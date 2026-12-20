@@ -61,14 +61,17 @@ Eine Rubrik ist eine Liste quer über alle Dienste, z. B. „Cosy Krimis“. Sie
   "id": "cosy",
   "name": "Cosy Krimis",
   "description": "Gemütliche Krimis zum Miträtseln …",
-  "keywords": ["cozy mystery", "cosy mystery"],
-  "excludeGenres": { "movie": [27], "tv": [] },
+  "keywords": ["amateur detective", "whodunit", "murder mystery", "cozy"],
+  "withGenres": { "movie": [80, 9648], "tv": [80, 9648] },
+  "excludeGenres": { "movie": [27, 53, 16, 99], "tv": [16, 99, 10764, 10762] },
   "minVotes": { "movie": 100, "tv": 20 }
 }
 ```
 
-- `keywords`: TMDB-Schlagwörter, werden bei jedem Lauf über `/search/keyword` per Namen gesucht. Titel mit mindestens einem davon kommen in Frage.
-- `excludeGenres`: TMDB-Genre-IDs, die ausgeschlossen werden (27 = Horror)
+- `keywords`: TMDB-Schlagwörter, werden bei jedem Lauf über `/search/keyword` per Namen gesucht. Titel mit mindestens einem davon kommen in Frage. Ein Schlagwort „cozy mystery“ gibt es bei TMDB nicht, deshalb die Umwege über „amateur detective“, „whodunit“ usw.
+- `withGenres`: mindestens eins dieser Genres muss passen (80 = Krimi, 9648 = Mystery)
+- `excludeGenres`: Genres, die ausgeschlossen werden (27 Horror, 53 Thriller, 16 Animation, 99 Doku, 10764 Reality, 10762 Kinder)
+- Das Log der Action listet die gefundenen Titel einer Rubrik auf, damit man die Auswahl prüfen kann.
 - `minVotes`: Mindestzahl an TMDB-Stimmen, damit wenig bewertete Titel nicht mit einer Zufallsnote oben landen
 - Es zählen nur Titel, die bei einem der konfigurierten Dienste per Abo, kostenlos oder mit Werbung laufen. Sortiert wird nach TMDB-Bewertung. Für jeden Titel fragt das Skript ab, bei welchen Diensten er läuft. Die Seite zeigt das unter dem Poster an.
 
