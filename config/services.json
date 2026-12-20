@@ -5,7 +5,18 @@
   "monetization": "flatrate|free|ads",
   "collections": [
     {
+      "id": "top",
+      "kind": "top",
+      "name": "Aktuell top",
+      "icon": "⭐",
+      "description": "Die am besten bewerteten Titel unter den aktuell beliebtesten bei allen Diensten oben, quer durch alle Genres. Sortiert nach TMDB-Bewertung.",
+      "pool": 5,
+      "minVotes": { "movie": 300, "tv": 150 },
+      "withoutGenres": { "tv": "10763,10764,10767" }
+    },
+    {
       "id": "cosy",
+      "icon": "🔍",
       "name": "Cosy Krimis",
       "description": "Handverlesene gemütliche Krimis zum Miträtseln, sofern sie gerade bei einem der Dienste oben laufen. Sortiert nach TMDB-Bewertung.",
       "titles": {
@@ -99,12 +110,9 @@
     { "id": "prime",     "name": "Prime Video",   "match": ["Amazon Prime Video", "Amazon Prime Video with Ads"] },
     { "id": "disney",    "name": "Disney+",       "match": ["Disney Plus", "Disney+"] },
     { "id": "appletv",   "name": "Apple TV+",     "match": ["Apple TV Plus", "Apple TV+", "Apple TV"] },
-    { "id": "paramount", "name": "Paramount+",    "match": ["Paramount Plus", "Paramount+", "Paramount Plus Basic with Ads", "Paramount Plus Premium"] },
-    { "id": "wow",       "name": "WOW",           "match": ["WOW"] },
-    { "id": "rtlplus",   "name": "RTL+",          "match": ["RTL+", "RTL Plus"] },
-    { "id": "joyn",      "name": "Joyn",          "match": ["Joyn", "Joyn Plus"] },
     { "id": "ard",       "name": "ARD Mediathek", "match": ["ARD Mediathek"] },
     { "id": "zdf",       "name": "ZDFmediathek",  "match": ["ZDF", "ZDFmediathek", "ZDF Mediathek"] },
-    { "id": "arte",      "name": "arte",          "match": ["Arte"] }
+    { "id": "arte",      "name": "arte",          "match": ["Arte"] },
+    { "id": "youtube",   "name": "YouTube gratis", "match": ["YouTube Free"] }
   ]
 }

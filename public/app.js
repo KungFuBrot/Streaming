@@ -66,7 +66,7 @@ function renderServices() {
       'data-id': s.id,
     },
       s.logo ? el('img', { src: IMG + 'w92' + s.logo, alt: '', width: 32, height: 32, loading: 'lazy' }) : null,
-      s.isCollection ? el('span', { class: 'chip-icon', 'aria-hidden': 'true' }, '🔍') : null,
+      s.isCollection ? el('span', { class: 'chip-icon', 'aria-hidden': 'true' }, s.icon || '🔍') : null,
       s.name,
     );
     chip.querySelector('img')?.addEventListener('error', (e) => {

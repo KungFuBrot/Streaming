@@ -192,6 +192,49 @@ async function buildCollection(col, cfg, services, titles) {
   return entry;
 }
 
+// Rubrik "kind": "top": aus den aktuell beliebtesten Titeln aller Dienste
+// (pool Seiten à 20) die mit der besten TMDB-Bewertung. minVotes hält Titel
+// mit nur einer Handvoll Stimmen fern, withoutGenres z. B. Talkshows und Reality.
+async function buildTop(col, cfg, services, titles) {
+  const entry = { id: col.id, name: col.name, description: col.description || '', movies: [], series: [], available: {} };
+  const providerIds = [...new Set(services.flatMap((s) => s.providers))];
+
+  for (const [type, list] of [['movie', entry.movies], ['tv', entry.series]]) {
+    const pool = [];
+    for (let page = 1; page <= (col.pool || 5); page++) {
+      const data = await tmdb(`/discover/${type}`, {
+        watch_region: cfg.region,
+        with_watch_providers: providerIds.join('|'),
+        with_watch_monetization_types: cfg.monetization,
+        language: cfg.language,
+        sort_by: 'popularity.desc',
+        include_adult: 'false',
+        'vote_count.gte': col.minVotes?.[type],
+        without_genres: col.withoutGenres?.[type],
+        page,
+      });
+      for (const item of data.results || []) if (!pool.some((p) => p.id === item.id)) pool.push(item);
+      if (page >= (data.total_pages || 1)) break;
+    }
+    pool.sort((a, b) => (b.vote_average ?? 0) - (a.vote_average ?? 0) || (b.vote_count ?? 0) - (a.vote_count ?? 0));
+
+    // Bei welchen Diensten? Titel ohne Treffer (Daten widersprechen sich mal) überspringen.
+    for (const item of pool) {
+      if (list.length >= cfg.perType) break;
+      const where = await availableAt(type, item.id, cfg, services);
+      if (!where.length) continue;
+      const key = (type === 'movie' ? 'm' : 't') + item.id;
+      titles[key] ??= toTitle(item, type);
+      list.push(key);
+      entry.available[key] = where;
+    }
+    log(`Rubrik ${col.name} (${type}): ${pool.length} beliebte Titel geprüft, Top: ${list.slice(0, 5).map((k) => `${titles[k].title} ★${titles[k].rating}`).join(', ')}`);
+  }
+
+  if (!entry.movies.length && !entry.series.length) throw new Error('keine Titel gefunden');
+  return entry;
+}
+
 // ---------- Hauptablauf ----------
 
 async function readJson(file) {
@@ -276,7 +319,8 @@ async function main() {
   const collections = [];
   for (const col of cfg.collections || []) {
     try {
-      collections.push(await buildCollection(col, cfg, services, titles));
+      const build = col.kind === 'top' ? buildTop : buildCollection;
+      collections.push({ ...(await build(col, cfg, services, titles)), icon: col.icon || null });
     } catch (err) {
       const old = previous?.collections?.find((c) => c.id === col.id);
       if (!old) {

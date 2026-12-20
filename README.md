@@ -1,6 +1,6 @@
 # Was läuft gerade?
 
-Statische Website, die die aktuell beliebtesten Filme und Serien je Streamingdienst in Deutschland zeigt, dazu Rubriken wie „Cosy Krimis“. Eine GitHub Action holt die Daten täglich von der TMDB-API, die Verfügbarkeit dort stammt von JustWatch. Plain HTML, CSS und JS, kein Build-Schritt.
+Statische Website, die die aktuell beliebtesten Filme und Serien je Streamingdienst in Deutschland zeigt, dazu die Rubriken „Aktuell top“ und „Cosy Krimis“. Eine GitHub Action holt die Daten täglich von der TMDB-API, die Verfügbarkeit dort stammt von JustWatch. Plain HTML, CSS und JS, kein Build-Schritt.
 
 Seite: https://kungfubrot.github.io/streaming/
 
@@ -54,11 +54,32 @@ Welche Namen TMDB verwendet, steht im Log der Action. Alternativ in der API-Doku
 
 ## Rubriken
 
-Eine Rubrik ist eine handverlesene Liste quer über alle Dienste, z. B. „Cosy Krimis“. Sie steht in `config/services.json` unter `collections`:
+Rubriken gehen quer über alle Dienste und stehen in `config/services.json` unter `collections`, auf der Seite vor den Diensten. `icon` ist ein Emoji für den Chip. Es gibt zwei Arten.
+
+### Aktuell top (`"kind": "top"`)
+
+```json
+{
+  "id": "top",
+  "kind": "top",
+  "name": "Aktuell top",
+  "icon": "⭐",
+  "pool": 5,
+  "minVotes": { "movie": 300, "tv": 150 },
+  "withoutGenres": { "tv": "10763,10764,10767" }
+}
+```
+
+- Das Skript holt über `/discover` die aktuell beliebtesten Titel bei allen konfigurierten Diensten zusammen, `pool` Seiten à 20, also 100 Filme und 100 Serien.
+- Davon zählen nur Titel mit mindestens `minVotes` Stimmen, damit kein Film mit drei Bewertungen oben landet. `withoutGenres` nimmt TMDB-Genres heraus, hier Nachrichten, Reality und Talkshows.
+- Gezeigt werden die `perType` am besten bewerteten, mit den Diensten, bei denen sie laufen.
+
+### Handverlesene Liste
 
 ```json
 {
   "id": "cosy",
+  "icon": "🔍",
   "name": "Cosy Krimis",
   "description": "Handverlesene gemütliche Krimis …",
   "titles": {
@@ -87,6 +108,7 @@ Ursprünglich war die Rubrik über TMDB-Schlagwörter geplant. Die sind aber zu 
       "id": "cosy",
       "name": "Cosy Krimis",
       "description": "Gemütliche Krimis …",
+      "icon": "🔍",                          // Emoji für den Chip oder null
       "movies": ["m9876"],                   // nach TMDB-Bewertung sortiert (max. 20)
       "series": ["t5432"],
       "available": { "m9876": ["netflix", "zdf"] }, // bei welchen Diensten (IDs aus "services") der Titel läuft
