@@ -1,6 +1,6 @@
 # Was läuft gerade?
 
-Statische Website, die die aktuell beliebtesten Filme und Serien je Streamingdienst in Deutschland zeigt. Eine GitHub Action holt die Daten täglich von der TMDB-API, die Verfügbarkeit dort stammt von JustWatch. Plain HTML, CSS und JS, kein Build-Schritt.
+Statische Website, die die aktuell beliebtesten Filme und Serien je Streamingdienst in Deutschland zeigt, dazu Rubriken wie „Cosy Krimis“. Eine GitHub Action holt die Daten täglich von der TMDB-API, die Verfügbarkeit dort stammt von JustWatch. Plain HTML, CSS und JS, kein Build-Schritt.
 
 Seite: https://kungfubrot.github.io/streaming/
 
@@ -8,7 +8,7 @@ Seite: https://kungfubrot.github.io/streaming/
 
 | Pfad | Inhalt |
 | --- | --- |
-| `config/services.json` | Dienste, Region, Sprache, Anzahl je Liste |
+| `config/services.json` | Dienste, Rubriken, Region, Sprache, Anzahl je Liste |
 | `scripts/fetch-data.mjs` | holt die Daten von TMDB, schreibt `public/data.json` (Node 20+, ohne Abhängigkeiten) |
 | `public/` | die Website: `index.html`, `style.css`, `app.js`, `tmdb-logo.svg`, `data.json` |
 | `.github/workflows/pages.yml` | täglicher Lauf (05:17 UTC), manueller Start, Deploy auf GitHub Pages |
@@ -52,6 +52,26 @@ Einen Eintrag in `config/services.json` ergänzen:
 
 Welche Namen TMDB verwendet, steht im Log der Action. Alternativ in der API-Doku unter *Watch Providers*.
 
+## Rubriken
+
+Eine Rubrik ist eine Liste quer über alle Dienste, z. B. „Cosy Krimis“. Sie wird in `config/services.json` unter `collections` beschrieben:
+
+```json
+{
+  "id": "cosy",
+  "name": "Cosy Krimis",
+  "description": "Gemütliche Krimis zum Miträtseln …",
+  "keywords": ["cozy mystery", "cosy mystery"],
+  "excludeGenres": { "movie": [27], "tv": [] },
+  "minVotes": { "movie": 100, "tv": 20 }
+}
+```
+
+- `keywords`: TMDB-Schlagwörter, werden bei jedem Lauf über `/search/keyword` per Namen gesucht. Titel mit mindestens einem davon kommen in Frage.
+- `excludeGenres`: TMDB-Genre-IDs, die ausgeschlossen werden (27 = Horror)
+- `minVotes`: Mindestzahl an TMDB-Stimmen, damit wenig bewertete Titel nicht mit einer Zufallsnote oben landen
+- Es zählen nur Titel, die bei einem der konfigurierten Dienste per Abo, kostenlos oder mit Werbung laufen. Sortiert wird nach TMDB-Bewertung. Für jeden Titel fragt das Skript ab, bei welchen Diensten er läuft. Die Seite zeigt das unter dem Poster an.
+
 ## Schema von `public/data.json`
 
 ```jsonc
@@ -59,6 +79,17 @@ Welche Namen TMDB verwendet, steht im Log der Action. Alternativ in der API-Doku
   "generated": "2026-12-20T05:17:42.123Z",  // Zeitpunkt der letzten inhaltlichen Änderung (ISO 8601, UTC)
   "version": 1,                              // Schema-Version
   "region": "DE",
+  "collections": [                           // Rubriken, auf der Seite vor den Diensten
+    {
+      "id": "cosy",
+      "name": "Cosy Krimis",
+      "description": "Gemütliche Krimis …",
+      "movies": ["m9876"],                   // nach TMDB-Bewertung sortiert (max. 20)
+      "series": ["t5432"],
+      "available": { "m9876": ["netflix", "zdf"] }, // bei welchen Diensten (IDs aus "services") der Titel läuft
+      "stale": true                          // nur vorhanden, wenn der Abruf scheiterte
+    }
+  ],
   "services": [
     {
       "id": "netflix",                       // aus config/services.json

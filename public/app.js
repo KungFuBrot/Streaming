@@ -13,10 +13,13 @@ const els = {
   grid: $('grid'),
   message: $('message'),
   heading: $('list-heading'),
+  intro: $('intro'),
   toggle: document.querySelectorAll('.toggle button'),
 };
 
 let data = null;
+let lists = [];          // Rubriken (z. B. Cosy Krimis) zuerst, dann die Dienste
+let serviceNames = {};   // Dienst-ID -> Anzeigename
 const state = { service: null, type: 'filme' };
 
 function el(tag, props = {}, ...children) {
@@ -46,7 +49,7 @@ function showMessage(text) {
 
 function readHash() {
   const [service, type] = decodeURIComponent(location.hash.slice(1)).split('/');
-  if (data?.services.some((s) => s.id === service)) state.service = service;
+  if (lists.some((l) => l.id === service)) state.service = service;
   if (type in TYPES) state.type = type;
 }
 
@@ -55,14 +58,15 @@ function writeHash() {
 }
 
 function renderServices() {
-  els.services.replaceChildren(...data.services.map((s) => {
+  els.services.replaceChildren(...lists.map((s) => {
     const chip = el('button', {
       type: 'button',
-      class: 'chip' + (s.logo ? '' : ' no-logo'),
+      class: 'chip' + (s.logo ? '' : ' no-logo') + (s.isCollection ? ' collection' : ''),
       'aria-pressed': String(s.id === state.service),
       'data-id': s.id,
     },
       s.logo ? el('img', { src: IMG + 'w92' + s.logo, alt: '', width: 32, height: 32, loading: 'lazy' }) : null,
+      s.isCollection ? el('span', { class: 'chip-icon', 'aria-hidden': 'true' }, '🔍') : null,
       s.name,
     );
     chip.querySelector('img')?.addEventListener('error', (e) => {
@@ -74,7 +78,7 @@ function renderServices() {
   }));
 }
 
-function card(key, rank) {
+function card(key, rank, where) {
   const t = data.titles[key];
   if (!t) return null;
   const fallback = () => el('span', { class: 'fallback' }, t.title);
@@ -93,16 +97,20 @@ function card(key, rank) {
     poster,
     el('h3', {}, t.title),
     t.year ? el('span', { class: 'year' }, String(t.year)) : null,
+    where?.length ? el('span', { class: 'where' }, 'bei ' + where.map((id) => serviceNames[id] || id).join(', ')) : null,
   );
   return el('li', { class: 'card' }, link);
 }
 
 function renderGrid() {
-  const service = data.services.find((s) => s.id === state.service);
-  const keys = service?.[TYPES[state.type]] || [];
-  els.heading.textContent = `Beliebte ${state.type === 'filme' ? 'Filme' : 'Serien'} bei ${service?.name ?? ''}`;
-  els.grid.replaceChildren(...keys.map((k, i) => card(k, i + 1)).filter(Boolean));
-  showMessage(keys.length ? '' : `Für ${service?.name ?? 'diesen Dienst'} gibt es gerade keine ${state.type === 'filme' ? 'Filme' : 'Serien'} in der Liste.`);
+  const list = lists.find((l) => l.id === state.service);
+  const keys = list?.[TYPES[state.type]] || [];
+  const what = state.type === 'filme' ? 'Filme' : 'Serien';
+  els.heading.textContent = list?.isCollection ? `${list.name}: ${what}` : `Beliebte ${what} bei ${list?.name ?? ''}`;
+  els.intro.textContent = list?.isCollection ? list.description || '' : '';
+  els.intro.hidden = !els.intro.textContent;
+  els.grid.replaceChildren(...keys.map((k, i) => card(k, i + 1, list?.available?.[k])).filter(Boolean));
+  showMessage(keys.length ? '' : `In „${list?.name ?? 'dieser Liste'}“ gibt es gerade keine ${what}.`);
 }
 
 function render() {
@@ -150,6 +158,8 @@ async function init() {
     return;
   }
   els.stand.textContent = formatStand(data.generated);
+  serviceNames = Object.fromEntries(data.services.map((s) => [s.id, s.name]));
+  lists = [...(data.collections || []).map((c) => ({ ...c, isCollection: true })), ...data.services];
   state.service = data.services[0].id;
   readHash();
   renderServices();

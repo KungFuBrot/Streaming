@@ -3,6 +3,16 @@
   "language": "de-DE",
   "perType": 20,
   "monetization": "flatrate|free|ads",
+  "collections": [
+    {
+      "id": "cosy",
+      "name": "Cosy Krimis",
+      "description": "Gemütliche Krimis zum Miträtseln, die bei einem der Dienste oben laufen. Sortiert nach TMDB-Bewertung.",
+      "keywords": ["cozy mystery", "cosy mystery"],
+      "excludeGenres": { "movie": [27], "tv": [] },
+      "minVotes": { "movie": 100, "tv": 20 }
+    }
+  ],
   "services": [
     { "id": "netflix",   "name": "Netflix",       "match": ["Netflix", "Netflix basic with Ads", "Netflix Standard with Ads"] },
     { "id": "prime",     "name": "Prime Video",   "match": ["Amazon Prime Video", "Amazon Prime Video with Ads"] },

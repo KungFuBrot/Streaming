@@ -26,7 +26,9 @@ const warn = (...a) => console.warn('WARNUNG:', ...a);
 
 async function tmdb(endpoint, params = {}) {
   const url = new URL(API + endpoint);
-  for (const [k, v] of Object.entries(params)) url.searchParams.set(k, String(v));
+  for (const [k, v] of Object.entries(params)) {
+    if (v != null && v !== '') url.searchParams.set(k, String(v));
+  }
 
   for (let attempt = 1; ; attempt++) {
     let res;
@@ -114,6 +116,58 @@ async function discover(type, providerIds, cfg) {
   return (data.results || []).slice(0, cfg.perType);
 }
 
+// ---------- Rubriken (z. B. Cosy Krimis) ----------
+
+// Schlagwort-IDs per Namen suchen, wie bei den Providern nicht hart codiert.
+async function findKeywordIds(names) {
+  const ids = [];
+  for (const name of names) {
+    const data = await tmdb('/search/keyword', { query: name });
+    for (const k of data.results || []) {
+      if (normalize(k.name) === normalize(name) && !ids.includes(k.id)) ids.push(k.id);
+    }
+  }
+  return ids;
+}
+
+// Bei welchen unserer Dienste läuft ein Titel? (Flatrate, kostenlos oder mit Werbung)
+async function availableAt(type, id, cfg, services) {
+  const data = await tmdb(`/${type}/${id}/watch/providers`);
+  const offers = data.results?.[cfg.region] || {};
+  const ids = new Set([...(offers.flatrate || []), ...(offers.free || []), ...(offers.ads || [])].map((p) => p.provider_id));
+  return services.filter((s) => s.providers.some((p) => ids.has(p))).map((s) => s.id);
+}
+
+async function buildCollection(col, cfg, services, providerIds, titles) {
+  const keywordIds = await findKeywordIds(col.keywords || []);
+  if (!keywordIds.length) throw new Error(`kein Schlagwort gefunden (gesucht: ${(col.keywords || []).join(', ')})`);
+
+  const entry = { id: col.id, name: col.name, description: col.description || '', movies: [], series: [], available: {} };
+  for (const [type, list] of [['movie', entry.movies], ['tv', entry.series]]) {
+    if (!providerIds[type].length) continue;
+    const data = await tmdb(`/discover/${type}`, {
+      watch_region: cfg.region,
+      with_watch_providers: providerIds[type].join('|'),
+      with_watch_monetization_types: cfg.monetization,
+      with_keywords: keywordIds.join('|'),
+      without_genres: (col.excludeGenres?.[type] || []).join(','),
+      'vote_count.gte': col.minVotes?.[type] ?? 20,
+      sort_by: 'vote_average.desc',
+      language: cfg.language,
+      include_adult: 'false',
+      page: 1,
+    });
+    for (const item of (data.results || []).slice(0, cfg.perType)) {
+      const key = (type === 'movie' ? 'm' : 't') + item.id;
+      titles[key] ??= toTitle(item, type);
+      list.push(key);
+      entry.available[key] = await availableAt(type, item.id, cfg, services);
+    }
+  }
+  log(`Rubrik ${col.name}: ${entry.movies.length} Filme, ${entry.series.length} Serien (Schlagwörter ${keywordIds.join(', ')})`);
+  return entry;
+}
+
 // ---------- Hauptablauf ----------
 
 async function readJson(file) {
@@ -143,6 +197,7 @@ async function main() {
   const titles = {};
   const services = [];
   const missing = [];
+  const providerIds = { movie: new Set(), tv: new Set() };
   let fresh = 0;
 
   for (const service of cfg.services) {
@@ -154,6 +209,8 @@ async function main() {
       continue;
     }
 
+    movieProv.forEach((p) => providerIds.movie.add(p.provider_id));
+    tvProv.forEach((p) => providerIds.tv.add(p.provider_id));
     const all = [...movieProv, ...tvProv];
     const entry = {
       id: service.id,
@@ -195,7 +252,23 @@ async function main() {
     process.exit(1);
   }
 
-  const content = { version: 1, region: cfg.region, services, missing, titles };
+  const collections = [];
+  for (const col of cfg.collections || []) {
+    try {
+      collections.push(await buildCollection(col, cfg, services, { movie: [...providerIds.movie], tv: [...providerIds.tv] }, titles));
+    } catch (err) {
+      const old = previous?.collections?.find((c) => c.id === col.id);
+      if (!old) {
+        warn(`Rubrik ${col.name}: ${err.message}, keine alten Daten vorhanden, Rubrik fehlt diesmal`);
+        continue;
+      }
+      warn(`Rubrik ${col.name}: ${err.message}, behalte alten Stand`);
+      for (const key of [...old.movies, ...old.series]) titles[key] ??= previous.titles[key];
+      collections.push({ ...old, stale: true });
+    }
+  }
+
+  const content = { version: 1, region: cfg.region, collections, services, missing, titles };
 
   // Nur schreiben, wenn sich mehr als der Zeitstempel ändert, damit die Action nichts committet.
   if (previous) {
