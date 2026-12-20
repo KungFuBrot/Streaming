@@ -1,8 +1,183 @@
 {
- "generated": "2026-12-20T16:18:36.132Z",
+ "generated": "2026-12-20T16:22:16.365Z",
  "version": 1,
  "region": "DE",
- "collections": [],
+ "collections": [
+  {
+   "id": "cosy",
+   "name": "Cosy Krimis",
+   "description": "Gemütliche Krimis zum Miträtseln, die bei einem der Dienste oben laufen. Sortiert nach TMDB-Bewertung.",
+   "movies": [
+    "m546554",
+    "m1301421",
+    "m273248",
+    "m10633",
+    "m4808",
+    "m15196",
+    "m10528",
+    "m58574",
+    "m290250",
+    "m661374",
+    "m392044",
+    "m744653",
+    "m570352",
+    "m766475",
+    "m638974",
+    "m528491",
+    "m514999",
+    "m800089",
+    "m890541"
+   ],
+   "series": [
+    "t19885",
+    "t212203",
+    "t75701",
+    "t69050",
+    "t107113",
+    "t117378",
+    "t1920",
+    "t46648",
+    "t790",
+    "t6964",
+    "t45016",
+    "t6127",
+    "t278146",
+    "t34415",
+    "t61056",
+    "t78798",
+    "t90027",
+    "t61511",
+    "t99335",
+    "t59312"
+   ],
+   "available": {
+    "m546554": [
+     "netflix"
+    ],
+    "m1301421": [
+     "prime"
+    ],
+    "m273248": [
+     "netflix",
+     "joyn"
+    ],
+    "m10633": [
+     "prime"
+    ],
+    "m4808": [
+     "wow"
+    ],
+    "m15196": [
+     "paramount"
+    ],
+    "m10528": [
+     "appletv",
+     "rtlplus"
+    ],
+    "m58574": [
+     "rtlplus"
+    ],
+    "m290250": [
+     "prime"
+    ],
+    "m661374": [
+     "netflix"
+    ],
+    "m392044": [
+     "disney"
+    ],
+    "m744653": [
+     "netflix"
+    ],
+    "m570352": [
+     "prime"
+    ],
+    "m766475": [
+     "disney"
+    ],
+    "m638974": [
+     "netflix"
+    ],
+    "m528491": [
+     "netflix"
+    ],
+    "m514999": [
+     "netflix"
+    ],
+    "m800089": [
+     "wow"
+    ],
+    "m890541": [
+     "netflix"
+    ],
+    "t19885": [
+     "disney",
+     "ard"
+    ],
+    "t212203": [
+     "prime"
+    ],
+    "t75701": [
+     "netflix"
+    ],
+    "t69050": [
+     "netflix"
+    ],
+    "t107113": [
+     "disney"
+    ],
+    "t117378": [
+     "prime"
+    ],
+    "t1920": [
+     "paramount",
+     "arte"
+    ],
+    "t46648": [
+     "wow"
+    ],
+    "t790": [
+     "ard"
+    ],
+    "t6964": [
+     "netflix"
+    ],
+    "t45016": [
+     "netflix",
+     "disney",
+     "rtlplus"
+    ],
+    "t6127": [
+     "ard"
+    ],
+    "t278146": [
+     "netflix"
+    ],
+    "t34415": [
+     "disney"
+    ],
+    "t61056": [
+     "prime",
+     "disney"
+    ],
+    "t78798": [
+     "netflix"
+    ],
+    "t90027": [
+     "prime"
+    ],
+    "t61511": [
+     "wow"
+    ],
+    "t99335": [
+     "netflix"
+    ],
+    "t59312": [
+     "prime"
+    ]
+   }
+  }
+ ],
  "services": [
   {
    "id": "netflix",
@@ -3713,6 +3888,303 @@
    "rating": 6.7,
    "overview": "Sie ist intelligent, resolut, bissig - und kann fast niemandem vertrauen: Überall lauern Menschen, die Katharina II. die Macht über Russland streitig machen könnten. Langzeit-Liebhaber Grigory Orlov verlangt öffentliche …",
    "url": "https://www.themoviedb.org/tv/76692"
+  },
+  "m546554": {
+   "title": "Knives Out - Mord ist Familiensache",
+   "year": 2019,
+   "type": "movie",
+   "poster": "/ftCASOlSQ6QtjS3TIJB7xXHW5H9.jpg",
+   "rating": 7.8,
+   "overview": "Harlan Thrombey ist tot! Und nicht nur das – der renommierte Krimiautor und Familienpatriarch wurde auf der Feier zu seinem 85. Geburtstag umgebracht. Doch natürlich wollen weder die versammelte exzentrische …",
+   "url": "https://www.themoviedb.org/movie/546554"
+  },
+  "m1301421": {
+   "title": "Glennkill: Ein Schafskrimi",
+   "year": 2026,
+   "type": "movie",
+   "poster": "/AsYAR08tFOhzyR4dsom0SdrgfAc.jpg",
+   "rating": 7.8,
+   "overview": "Schäfer George liest seinen geliebten Schafen jeden Abend Krimis vor und nimmt an, dass sie kein Wort davon verstehen. Doch als ein mysteriöser Vorfall das friedliche Leben auf der Farm durchbricht, wird den Schafen …",
+   "url": "https://www.themoviedb.org/movie/1301421"
+  },
+  "m273248": {
+   "title": "The Hateful 8",
+   "year": 2015,
+   "type": "movie",
+   "poster": "/kicXJhMpeB5xFbBG4EHcfIyOnyK.jpg",
+   "rating": 7.8,
+   "overview": "Irgendwo im verschneiten Wyoming, einige Jahre nach dem Bürgerkrieg: Eine Postkutsche kämpft sich auf dem Weg zum Städtchen Red Rock durch die Landschaft. An Bord sind der Kopfgeldjäger John Ruth, seine Gefangene Daisy …",
+   "url": "https://www.themoviedb.org/movie/273248"
+  },
+  "m10633": {
+   "title": "In der Hitze der Nacht",
+   "year": 1967,
+   "type": "movie",
+   "poster": "/r6jmtV5y13lVxN4tMkQ8YnUaw4M.jpg",
+   "rating": 7.7,
+   "overview": "Der schwarze Polizist aus Philadelphia, Virgil Tibbs, wird auf der Durchreise in einer Südstaaten-Kleinstadt selbst für den Mörder eines weißen Industriellen gehalten. Als sich seine Unschuld herausstellt, beginnt er …",
+   "url": "https://www.themoviedb.org/movie/10633"
+  },
+  "m4808": {
+   "title": "Charade",
+   "year": 1963,
+   "type": "movie",
+   "poster": "/qqaPjC5FQidtKY65jbAKZPiOTaS.jpg",
+   "rating": 7.7,
+   "overview": "Reggie Lampert kehrt nach Paris zurück und steht vor einem Rätsel: Ihre Wohnung ist leer, ihr Ehemann tot. Inmitten mysteriöser Ereignisse und merkwürdiger Gestalten sucht sie nach Antworten. Unterstützung findet sie …",
+   "url": "https://www.themoviedb.org/movie/4808"
+  },
+  "m15196": {
+   "title": "Alle Mörder sind schon da",
+   "year": 1985,
+   "type": "movie",
+   "poster": "/weYd9sj2MD7QtHszwIU1TL8MhC3.jpg",
+   "rating": 7.2,
+   "overview": "Das weltberühmte Brettspiel Cluedo stand Pate für diese mörderische Komödie. Hat Colonel Mustard den Mord im Arbeitszimmer mit dem Revolver begangen? War es Miss Scarlet im Billard-Zimmer mit einem Strick oder gar …",
+   "url": "https://www.themoviedb.org/movie/15196"
+  },
+  "m58574": {
+   "title": "Sherlock Holmes - Spiel im Schatten",
+   "year": 2011,
+   "type": "movie",
+   "poster": "/tJCxd1ITVvX0htQ5dBDR7uokm1O.jpg",
+   "rating": 7.1,
+   "overview": "Bei Spiel im Schatten trifft der britische Meisterdetektiv Sherlock Holmes auf seinen Erzfeind Dr. Moriarty. Er ist das kriminelle Genie in der Londoner Unterwelt, ein ebenbürtiger Bösewicht und Widersacher für Sherlock …",
+   "url": "https://www.themoviedb.org/movie/58574"
+  },
+  "m290250": {
+   "title": "The Nice Guys",
+   "year": 2016,
+   "type": "movie",
+   "poster": "/n3CP3VtCoFuB7Wnh8Zyhx8erlnZ.jpg",
+   "rating": 7.1,
+   "overview": "Holland March, ein abgehalfterter Privatdetektiv, und Jackson Healy, der als Mann fürs Grobe angeheuert wird, haben nicht viel gemeinsam. Doch dann werden beide in den Fall der vermissten Amelia verstrickt. Widerwillig …",
+   "url": "https://www.themoviedb.org/movie/290250"
+  },
+  "m661374": {
+   "title": "Glass Onion: A Knives Out Mystery",
+   "year": 2022,
+   "type": "movie",
+   "poster": "/oprUVNuV1aLeB7fffHqCNcrs1uT.jpg",
+   "rating": 7,
+   "overview": "Der weltberühmte Detektiv Benoit Blanc reist nach Griechenland, um das Rätsel um einen Tech-Milliardär und dessen facettenreiche Entourage zu lösen.",
+   "url": "https://www.themoviedb.org/movie/661374"
+  },
+  "m392044": {
+   "title": "Mord im Orient-Express",
+   "year": 2017,
+   "type": "movie",
+   "poster": "/wPwToc8JCfbSrt4tHuWwsu0HsG.jpg",
+   "rating": 6.7,
+   "overview": "Für die Rückreise von einem seiner Fälle nimmt Hercule Poirot den legendären Orient-Express. An eine gemütliche Zugfahrt ist aber nicht lange zu denken, stattdessen hat der berühmte Meisterdetektiv bald wieder Arbeit …",
+   "url": "https://www.themoviedb.org/movie/392044"
+  },
+  "m744653": {
+   "title": "The Thursday Murder Club",
+   "year": 2025,
+   "type": "movie",
+   "poster": "/jbnazCHr8S2l2glyvjPTpa4NbEw.jpg",
+   "rating": 6.6,
+   "overview": "In diesem witzigen Krimi werden Rentner-Detektive, die mit Leidenschaft ungelöste Fälle untersuchen, in einen Mordfall verwickelt.",
+   "url": "https://www.themoviedb.org/movie/744653"
+  },
+  "m570352": {
+   "title": "Agatha und die Wahrheit des Verbrechens",
+   "year": 2018,
+   "type": "movie",
+   "poster": "/sEmDwbsRmw3SPuqxoSHykWrWeFU.jpg",
+   "rating": 6.4,
+   "overview": "Autorin Agatha Christie befindet sich im Jahr 1926 sowohl beruflich als auch privat in einer Krise: Nicht nur werden ihre Werke wegen vermeintlich vorhersehbarer Handlungsstränge kritisiert, ihr untreuer Ehemann fordert …",
+   "url": "https://www.themoviedb.org/movie/570352"
+  },
+  "m766475": {
+   "title": "See How They Run",
+   "year": 2022,
+   "type": "movie",
+   "poster": "/25NhjZkAfR3scHFeEIfD4RItIDM.jpg",
+   "rating": 6.3,
+   "overview": "Im Londoner West End der 1950er Jahre werden die Pläne für die Verfilmung eines Erfolgsstücks abrupt gestoppt, nachdem ein wichtiges Mitglied der Crew ermordet wird. Als der weltmüde Inspektor Stoppard und die eifrige …",
+   "url": "https://www.themoviedb.org/movie/766475"
+  },
+  "m638974": {
+   "title": "Murder Mystery 2",
+   "year": 2023,
+   "type": "movie",
+   "poster": "/tWUX5TzukxeKQwiMFhENW8LRazZ.jpg",
+   "rating": 6.3,
+   "overview": "Nach der Gründung ihrer eigenen Detektei ziehen Nick und Audrey Spitz einen karrierefördernden Fall an Land, als ihr Milliardärsfreund auf seiner Hochzeit entführt wird.",
+   "url": "https://www.themoviedb.org/movie/638974"
+  },
+  "m528491": {
+   "title": "WHAT DID JACK DO?",
+   "year": 2017,
+   "type": "movie",
+   "poster": "/68FofMgclH1qCNXoL6foBqPfNFD.jpg",
+   "rating": 6.3,
+   "overview": "Ein Polizist verhört den Affen Jack, der des Mordes verdächtigt wird.",
+   "url": "https://www.themoviedb.org/movie/528491"
+  },
+  "m514999": {
+   "title": "Murder Mystery",
+   "year": 2019,
+   "type": "movie",
+   "poster": "/jpUKUdAhnWqq18AOWxdw3nAn0Gx.jpg",
+   "rating": 6.2,
+   "overview": "Der New Yorker Polizist Nick Spitz und seine Frau, die Stylistin Audrey, sind auf dem Weg nach Europa, um Urlaub zu machen. Das verheiratete Paar möchte endlich wieder Schwung in die langweilige Ehe bringen. Der Wunsch …",
+   "url": "https://www.themoviedb.org/movie/514999"
+  },
+  "m800089": {
+   "title": "Maggie Moore(s)",
+   "year": 2023,
+   "type": "movie",
+   "poster": "/6LYWrDgVzAJj7d9w0Pth17X4hT2.jpg",
+   "rating": 5.8,
+   "overview": "Jordan Sanders (Jon Hamm) hat als Polizeichef in seinem staubigen US-Wüstenkaff eigentlich so gut wie nie etwas zu tun. Hier eine Kneipenschlägerei, dort ein Diebstahl – mehr passiert nicht. Das ändert sich jedoch, als …",
+   "url": "https://www.themoviedb.org/movie/800089"
+  },
+  "m890541": {
+   "title": "7 Women and a Murder",
+   "year": 2021,
+   "type": "movie",
+   "poster": "/qHZuijlt9eOINHbMPPzC3Q2Qf6H.jpg",
+   "rating": 5.5,
+   "overview": "Im Italien der 1930er-Jahre kommt es nach dem unerklärlichen Mord an einem Unternehmer zu aufwühlenden Stunden. Der Ehemann und Vater stand Zeit seines Lebens im Mittelpunkt einer bunten Gruppe von Frauen, die sich …",
+   "url": "https://www.themoviedb.org/movie/890541"
+  },
+  "t212203": {
+   "title": "유괴의 날",
+   "year": 2023,
+   "type": "tv",
+   "poster": "/k3tHong9XjaFE626Yn88ZlIYNMR.jpg",
+   "rating": 8.4,
+   "overview": "",
+   "url": "https://www.themoviedb.org/tv/212203"
+  },
+  "t75701": {
+   "title": "アンナチュラル",
+   "year": 2018,
+   "type": "tv",
+   "poster": "/4P7g3eTxJ7FO3zHhEUNv78le3A7.jpg",
+   "rating": 8.4,
+   "overview": "",
+   "url": "https://www.themoviedb.org/tv/75701"
+  },
+  "t69050": {
+   "title": "Riverdale",
+   "year": 2017,
+   "type": "tv",
+   "poster": "/d8mmn9thQ5dBk2qbv6BCqGUXWK3.jpg",
+   "rating": 8.4,
+   "overview": "Archie und seine Clique müssen nicht nur Sex, Liebe, Schule und Familie meistern, sondern werden in Riverdale ganz nebenbei auch noch in ein dunkles Geheimnis verwickelt.",
+   "url": "https://www.themoviedb.org/tv/69050"
+  },
+  "t117378": {
+   "title": "Mouse",
+   "year": 2021,
+   "type": "tv",
+   "poster": "/lrWHBK1h4rrEnx5Ml8iDR1SwNux.jpg",
+   "rating": 8.3,
+   "overview": "",
+   "url": "https://www.themoviedb.org/tv/117378"
+  },
+  "t46648": {
+   "title": "True Detective",
+   "year": 2014,
+   "type": "tv",
+   "poster": "/jAw8EVQKDgrZcH0hZhgycwpPP4N.jpg",
+   "rating": 8.3,
+   "overview": "Eine Anthologieserie, in der polizeiliche Ermittlungen die persönlichen und beruflichen Geheimnisse der Beteiligten innerhalb und außerhalb des Gesetzes aufdecken.",
+   "url": "https://www.themoviedb.org/tv/46648"
+  },
+  "t6964": {
+   "title": "Galileo",
+   "year": 2007,
+   "type": "tv",
+   "poster": "/qJ5h8LufzdLBtax3N0gQt6ZSP34.jpg",
+   "rating": 8.2,
+   "overview": "Yukawa Manabu ist ein genialer Physiker und Universitätsdozent, der gerne knifflige Geheimnisse löst. Yukawa, bekannt unter dem Namen \"Detektiv Galileo\", ist brilliant, in jeder Hinsicht sportlich, groß, gutaussehend …",
+   "url": "https://www.themoviedb.org/tv/6964"
+  },
+  "t45016": {
+   "title": "Die Brücke - Transit in den Tod",
+   "year": 2011,
+   "type": "tv",
+   "poster": "/h6p9azFZA1cfYZuFJlkDeWrfx26.jpg",
+   "rating": 8.1,
+   "overview": "Die berühmte Öresund-Brücke bei Nacht: Ein Stromausfall hat die Verbindung zwischen Dänemark und Schweden in Dunkelheit gehüllt. Kurz darauf wird eine tote Frau mitten auf der Brücke gefunden. Eine tote Frau? Bei …",
+   "url": "https://www.themoviedb.org/tv/45016"
+  },
+  "t278146": {
+   "title": "Dare You to Death",
+   "year": 2025,
+   "type": "tv",
+   "poster": "/vPRfThbWPKl2FBPLoIJ0kZCx18W.jpg",
+   "rating": 7.8,
+   "overview": "Als ein harmloses Spiel „Wahrheit oder Pflicht“ tödlich endet, schließen sich Kamin und Jade zusammen, um den Täter und die Geheimnisse hinter den Morden aufzudecken. Wird die Lösung des Falles auch eine unerwartete …",
+   "url": "https://www.themoviedb.org/tv/278146"
+  },
+  "t34415": {
+   "title": "The Killing",
+   "year": 2011,
+   "type": "tv",
+   "poster": "/3yiwAUNGn1rsPSVmFgVwPVJFtYf.jpg",
+   "rating": 7.8,
+   "overview": "Eigentlich wollte Detective Sarah Linden schon längst in Ruhestand sein und mit ihrem Verlobten im sonnigen Kalifornien verweilen. Doch alles kommt anders, als sie an ihrem letzten Arbeitstag mit Detective Stephen …",
+   "url": "https://www.themoviedb.org/tv/34415"
+  },
+  "t61056": {
+   "title": "How to Get Away with Murder",
+   "year": 2014,
+   "type": "tv",
+   "poster": "/bJs8Y6T88NcgksxA8UaVl4YX8p8.jpg",
+   "rating": 7.8,
+   "overview": "Annalise Keating ist eine brilliante, charismatische und fesselnde Professorin, die den Kurs „How to Get Away with Murder“ anbietet. Doch die Studenten wissen zu Beginn nicht, dass sie das Erlernte schon bald in der …",
+   "url": "https://www.themoviedb.org/tv/61056"
+  },
+  "t78798": {
+   "title": "Busted!",
+   "year": 2018,
+   "type": "tv",
+   "poster": "/bqZr6HmKK1jTmMY2Cu5r4xQ11eG.jpg",
+   "rating": 7.8,
+   "overview": "Spannung, Überraschungen und jede Menge Spaß erwarten die Zuschauer in dieser koreanischen Spielshow, die in jeder Folge mit großen Persönlichkeiten und noch größeren Rätseln aufwartet.",
+   "url": "https://www.themoviedb.org/tv/78798"
+  },
+  "t90027": {
+   "title": "Carnival Row",
+   "year": 2019,
+   "type": "tv",
+   "poster": "/jyhxT10e2z9IDsKoIQDKhyxSQJt.jpg",
+   "rating": 7.7,
+   "overview": "In einer Zukunft, die eher wie eine neo-viktorianische Epoche aussieht, leben Menschen mit einer nicht unerheblichen Anzahl nicht-menschlicher Flüchtlingen zusammen, die von einem Krieg geflüchtet sind, der ihre Heimat …",
+   "url": "https://www.themoviedb.org/tv/90027"
+  },
+  "t61511": {
+   "title": "Father Brown",
+   "year": 2013,
+   "type": "tv",
+   "poster": "/u8LUC3O1hiEDKP2SFZK68iYqMzl.jpg",
+   "rating": 7.7,
+   "overview": "Die britische Krimiserie „Father Brown“ spielt in den 50er-Jahren und basiert auf den Kurzgeschichten von G. K. Chesterton, der selbst ein Laientheologe und Katholik gewesen ist. Titelfigur Father Brown von der St …",
+   "url": "https://www.themoviedb.org/tv/61511"
+  },
+  "t99335": {
+   "title": "Rache ist süß",
+   "year": 2020,
+   "type": "tv",
+   "poster": "/7hkp2nLI84G6btRGwcYVHYZ9coT.jpg",
+   "rating": 7.7,
+   "overview": "",
+   "url": "https://www.themoviedb.org/tv/99335"
+  },
+  "t59312": {
+   "title": "The Bletchley Circle",
+   "year": 2012,
+   "type": "tv",
+   "poster": "/1BUErHvxmwmuxPhBBsL3gNDu0oF.jpg",
+   "rating": 7.6,
+   "overview": "Neun Jahre nachdem vier Frauen während des Zweiten Weltrkiegs in Bletchley Park Militärcodes der Nazis knackten, entdeckt Susan, nun Hausfrau und Mutter, Muster in einer Serie von ermordeten Frauen und beginnt mit ihren …",
+   "url": "https://www.themoviedb.org/tv/59312"
   }
  }
 }
