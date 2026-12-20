@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://image.tmdb.org; style-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0f1115">
+  <meta name="description" content="Die aktuell beliebtesten Filme und Serien je Streamingdienst in Deutschland, täglich aktualisiert.">
+  <title>Was läuft gerade? Streaming-Charts Deutschland</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Was läuft gerade?</h1>
+    <p class="stand" id="stand">Lade Daten …</p>
+  </header>
+
+  <nav class="services" id="services" aria-label="Streamingdienst"></nav>
+
+  <div class="toggle" role="group" aria-label="Filme oder Serien">
+    <button type="button" data-type="filme" aria-pressed="true">Filme</button>
+    <button type="button" data-type="serien" aria-pressed="false">Serien</button>
+  </div>
+
+  <main>
+    <h2 class="visually-hidden" id="list-heading">Beliebt</h2>
+    <p class="message" id="message" hidden></p>
+    <ol class="grid" id="grid" aria-labelledby="list-heading"></ol>
+  </main>
+
+  <footer class="foot">
+    <a class="tmdb" href="https://www.themoviedb.org/" target="_blank" rel="noopener">
+      <img src="tmdb-logo.svg" alt="The Movie Database (TMDB)" width="140" height="18">
+    </a>
+    <p>This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+    <p>Streaming-Verfügbarkeit: <a href="https://www.justwatch.com/de" target="_blank" rel="noopener">JustWatch</a></p>
+    <p>Nicht-kommerzielles Projekt, ohne Werbung und ohne Affiliate-Links.</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

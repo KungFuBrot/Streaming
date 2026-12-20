@@ -1,0 +1,64 @@
+name: Daten aktualisieren und deployen
+
+on:
+  schedule:
+    - cron: '17 5 * * *'   # täglich 05:17 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write   # Commit der neuen data.json
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      # Bei einem normalen Push wird nur die Seite neu ausgeliefert, ohne TMDB-Abfrage.
+      - name: Daten von TMDB holen
+        if: github.event_name != 'push'
+        env:
+          TMDB_TOKEN: ${{ secrets.TMDB_TOKEN }}
+        run: node scripts/fetch-data.mjs
+
+      - name: Committen, falls sich die Daten geändert haben
+        if: github.event_name != 'push'
+        run: |
+          if [ -z "$(git status --porcelain -- public/data.json)" ]; then
+            echo "Keine Änderung an public/data.json, kein Commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data.json
+          git commit -m "Daten aktualisiert: $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git pull --rebase
+          git push
+
+      - uses: actions/configure-pages@v6
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

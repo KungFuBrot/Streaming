@@ -1,0 +1,19 @@
+{
+  "region": "DE",
+  "language": "de-DE",
+  "perType": 20,
+  "monetization": "flatrate|free|ads",
+  "services": [
+    { "id": "netflix",   "name": "Netflix",       "match": ["Netflix", "Netflix basic with Ads", "Netflix Standard with Ads"] },
+    { "id": "prime",     "name": "Prime Video",   "match": ["Amazon Prime Video", "Amazon Prime Video with Ads"] },
+    { "id": "disney",    "name": "Disney+",       "match": ["Disney Plus", "Disney+"] },
+    { "id": "appletv",   "name": "Apple TV+",     "match": ["Apple TV Plus", "Apple TV+", "Apple TV"] },
+    { "id": "paramount", "name": "Paramount+",    "match": ["Paramount Plus", "Paramount+", "Paramount Plus Basic with Ads", "Paramount Plus Premium"] },
+    { "id": "wow",       "name": "WOW",           "match": ["WOW"] },
+    { "id": "rtlplus",   "name": "RTL+",          "match": ["RTL+", "RTL Plus"] },
+    { "id": "joyn",      "name": "Joyn",          "match": ["Joyn", "Joyn Plus"] },
+    { "id": "ard",       "name": "ARD Mediathek", "match": ["ARD Mediathek"] },
+    { "id": "zdf",       "name": "ZDFmediathek",  "match": ["ZDF", "ZDFmediathek", "ZDF Mediathek"] },
+    { "id": "arte",      "name": "arte",          "match": ["Arte"] }
+  ]
+}

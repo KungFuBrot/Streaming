@@ -1,0 +1,128 @@
+:root {
+  --bg: #0f1115;
+  --surface: #191c23;
+  --surface-2: #232733;
+  --text: #e9ebf0;
+  --muted: #9aa1b1;
+  --accent: #01b4e4;
+  --accent-ink: #04141b;
+  --radius: 10px;
+  --gap: 12px;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 15px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+
+a { color: var(--accent); }
+
+button { font: inherit; color: inherit; }
+
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
+
+/* Kopf */
+.top { padding: 16px 16px 4px; }
+.top h1 { margin: 0; font-size: 1.4rem; letter-spacing: -0.01em; }
+.stand { margin: 2px 0 0; color: var(--muted); font-size: 0.85rem; }
+
+/* Dienste als Chips, auf dem Handy waagerecht wischbar */
+.services {
+  display: flex; gap: 8px;
+  overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: none;
+  padding: 10px 16px;
+  position: sticky; top: 0; z-index: 2;
+  background: color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter: blur(8px);
+}
+.services::-webkit-scrollbar { display: none; }
+
+.chip {
+  flex: none; scroll-snap-align: start;
+  display: inline-flex; align-items: center; gap: 8px;
+  min-height: 40px; padding: 4px 14px 4px 4px;
+  border: 1px solid var(--surface-2); border-radius: 999px;
+  background: var(--surface); cursor: pointer; white-space: nowrap;
+}
+.chip img { width: 32px; height: 32px; border-radius: 50%; background: var(--surface-2); }
+.chip.no-logo { padding-left: 14px; }
+.chip[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; }
+
+/* Umschalter Filme / Serien */
+.toggle {
+  display: grid; grid-template-columns: 1fr 1fr;
+  margin: 4px 16px 12px; padding: 3px;
+  background: var(--surface); border-radius: 999px;
+  max-width: 320px;
+}
+.toggle button {
+  border: 0; background: none; padding: 8px 0; border-radius: 999px; cursor: pointer;
+}
+.toggle button[aria-pressed="true"] { background: var(--surface-2); font-weight: 600; }
+
+/* Poster-Raster */
+main { padding: 0 16px 24px; }
+
+.message { color: var(--muted); padding: 24px 0; text-align: center; }
+
+.grid {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; gap: 18px var(--gap);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+@media (min-width: 600px) { .grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); } }
+
+.card a { display: block; color: inherit; text-decoration: none; }
+.poster {
+  position: relative; aspect-ratio: 2 / 3;
+  border-radius: var(--radius); overflow: hidden;
+  background: var(--surface);
+}
+.poster img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.poster .fallback {
+  position: absolute; inset: 0; display: grid; place-items: center;
+  padding: 8px; text-align: center; color: var(--muted); font-size: 0.85rem;
+}
+.rank {
+  position: absolute; left: 6px; top: 6px;
+  min-width: 24px; padding: 1px 6px; border-radius: 6px;
+  background: rgb(0 0 0 / 0.7); font-size: 0.8rem; font-weight: 700; text-align: center;
+}
+.rating {
+  position: absolute; right: 6px; bottom: 6px;
+  padding: 1px 6px; border-radius: 6px;
+  background: rgb(0 0 0 / 0.7); font-size: 0.75rem;
+}
+.card h3 {
+  margin: 6px 0 0; font-size: 0.9rem; font-weight: 600; line-height: 1.25;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.card .year { color: var(--muted); font-size: 0.8rem; }
+.card a:hover h3 { color: var(--accent); }
+
+/* Fuß */
+.foot {
+  border-top: 1px solid var(--surface-2);
+  padding: 20px 16px 32px; color: var(--muted); font-size: 0.8rem;
+}
+.foot p { margin: 6px 0; }
+.foot .tmdb { display: inline-block; margin-bottom: 4px; }
+.foot .tmdb img { display: block; height: 18px; width: auto; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .poster img { transition: transform 0.2s; }
+  .card a:hover .poster img { transform: scale(1.03); }
+}
