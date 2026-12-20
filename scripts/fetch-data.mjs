@@ -117,17 +117,38 @@ async function discover(type, providerIds, cfg) {
 }
 
 // ---------- Rubriken (z. B. Cosy Krimis) ----------
+//
+// Eine Rubrik ist eine handverlesene Liste "Titel (Jahr)" in config/services.json.
+// Jeder Titel wird bei TMDB per Namen gesucht; gezeigt wird nur, was gerade bei
+// einem der Dienste läuft, sortiert nach TMDB-Bewertung.
 
-// Schlagwort-IDs per Namen suchen, wie bei den Providern nicht hart codiert.
-async function findKeywordIds(names) {
-  const ids = [];
-  for (const name of names) {
-    const data = await tmdb('/search/keyword', { query: name });
-    for (const k of data.results || []) {
-      if (normalize(k.name) === normalize(name) && !ids.includes(k.id)) ids.push(k.id);
-    }
+function parseEntry(raw) {
+  const m = raw.match(/^(.*?)\s*\((\d{4})\)\s*$/);
+  return m ? { query: m[1], year: Number(m[2]) } : { query: raw.trim(), year: null };
+}
+
+function itemYear(item, type) {
+  const date = type === 'movie' ? item.release_date : item.first_air_date;
+  return date ? Number(date.slice(0, 4)) : null;
+}
+
+async function findTitle(type, entry, cfg) {
+  const search = (year) => tmdb(`/search/${type}`, {
+    query: entry.query,
+    language: cfg.language,
+    include_adult: 'false',
+    [type === 'movie' ? 'year' : 'first_air_date_year']: year,
+  }).then((d) => d.results || []);
+
+  // Erst mit Jahr suchen; Jahresangaben weichen manchmal um eins ab, dann ohne Jahr nochmal.
+  let results = entry.year ? await search(entry.year) : [];
+  if (!results.length) results = await search(null);
+  if (!results.length) return null;
+  if (entry.year) {
+    const near = results.find((r) => Math.abs((itemYear(r, type) ?? 0) - entry.year) <= 1);
+    if (near) return near;
   }
-  return ids;
+  return results[0];
 }
 
 // Bei welchen unserer Dienste läuft ein Titel? (Flatrate, kostenlos oder mit Werbung)
@@ -138,38 +159,36 @@ async function availableAt(type, id, cfg, services) {
   return services.filter((s) => s.providers.some((p) => ids.has(p))).map((s) => s.id);
 }
 
-async function buildCollection(col, cfg, services, providerIds, titles) {
-  const keywordIds = await findKeywordIds(col.keywords || []);
-  if (!keywordIds.length) throw new Error(`kein Schlagwort gefunden (gesucht: ${(col.keywords || []).join(', ')})`);
-
+async function buildCollection(col, cfg, services, titles) {
   const entry = { id: col.id, name: col.name, description: col.description || '', movies: [], series: [], available: {} };
+  const names = Object.fromEntries(services.map((s) => [s.id, s.name]));
+  let notFound = 0;
+
   for (const [type, list] of [['movie', entry.movies], ['tv', entry.series]]) {
-    if (!providerIds[type].length) continue;
-    const data = await tmdb(`/discover/${type}`, {
-      watch_region: cfg.region,
-      with_watch_providers: providerIds[type].join('|'),
-      with_watch_monetization_types: cfg.monetization,
-      with_keywords: keywordIds.join('|'),
-      with_genres: (col.withGenres?.[type] || []).join('|'),
-      without_genres: (col.excludeGenres?.[type] || []).join(','),
-      'vote_count.gte': col.minVotes?.[type] ?? 20,
-      sort_by: 'vote_average.desc',
-      language: cfg.language,
-      include_adult: 'false',
-      page: 1,
-    });
-    for (const item of (data.results || []).slice(0, cfg.perType)) {
+    const candidates = [];
+    for (const raw of col.titles?.[type] || []) {
+      const item = await findTitle(type, parseEntry(raw), cfg);
+      if (!item) {
+        warn(`Rubrik ${col.name}: nicht gefunden: ${raw} (${type})`);
+        notFound++;
+        continue;
+      }
       const key = (type === 'movie' ? 'm' : 't') + item.id;
-      titles[key] ??= toTitle(item, type);
-      list.push(key);
-      entry.available[key] = await availableAt(type, item.id, cfg, services);
+      const where = await availableAt(type, item.id, cfg, services);
+      const found = `${type === 'movie' ? item.title : item.name} (${itemYear(item, type) ?? '?'})`;
+      log(`  ${raw} -> ${key} ${found} ★${item.vote_average ?? '-'}: ${where.map((id) => names[id]).join(', ') || 'bei keinem Dienst'}`);
+      if (where.length && !candidates.some((c) => c.key === key)) candidates.push({ key, item, where });
+    }
+    candidates.sort((a, b) => (b.item.vote_average ?? 0) - (a.item.vote_average ?? 0) || (b.item.vote_count ?? 0) - (a.item.vote_count ?? 0));
+    for (const c of candidates.slice(0, cfg.perType)) {
+      titles[c.key] ??= toTitle(c.item, type);
+      list.push(c.key);
+      entry.available[c.key] = c.where;
     }
   }
-  log(`Rubrik ${col.name}: ${entry.movies.length} Filme, ${entry.series.length} Serien (Schlagwörter ${keywordIds.join(', ')})`);
-  for (const key of [...entry.movies, ...entry.series]) {
-    const t = titles[key];
-    log(`  ${key} ${t.title} (${t.year ?? '?'}) ★${t.rating ?? '-'} bei ${entry.available[key].join(', ') || '?'}`);
-  }
+
+  if (!entry.movies.length && !entry.series.length) throw new Error('kein Titel der Liste läuft gerade bei einem der Dienste');
+  log(`Rubrik ${col.name}: ${entry.movies.length} Filme, ${entry.series.length} Serien verfügbar` + (notFound ? `, ${notFound} Titel nicht gefunden` : ''));
   return entry;
 }
 
@@ -202,7 +221,6 @@ async function main() {
   const titles = {};
   const services = [];
   const missing = [];
-  const providerIds = { movie: new Set(), tv: new Set() };
   let fresh = 0;
 
   for (const service of cfg.services) {
@@ -214,8 +232,6 @@ async function main() {
       continue;
     }
 
-    movieProv.forEach((p) => providerIds.movie.add(p.provider_id));
-    tvProv.forEach((p) => providerIds.tv.add(p.provider_id));
     const all = [...movieProv, ...tvProv];
     const entry = {
       id: service.id,
@@ -260,7 +276,7 @@ async function main() {
   const collections = [];
   for (const col of cfg.collections || []) {
     try {
-      collections.push(await buildCollection(col, cfg, services, { movie: [...providerIds.movie], tv: [...providerIds.tv] }, titles));
+      collections.push(await buildCollection(col, cfg, services, titles));
     } catch (err) {
       const old = previous?.collections?.find((c) => c.id === col.id);
       if (!old) {

@@ -54,26 +54,26 @@ Welche Namen TMDB verwendet, steht im Log der Action. Alternativ in der API-Doku
 
 ## Rubriken
 
-Eine Rubrik ist eine Liste quer über alle Dienste, z. B. „Cosy Krimis“. Sie wird in `config/services.json` unter `collections` beschrieben:
+Eine Rubrik ist eine handverlesene Liste quer über alle Dienste, z. B. „Cosy Krimis“. Sie steht in `config/services.json` unter `collections`:
 
 ```json
 {
   "id": "cosy",
   "name": "Cosy Krimis",
-  "description": "Gemütliche Krimis zum Miträtseln …",
-  "keywords": ["amateur detective", "whodunit", "murder mystery", "cozy"],
-  "withGenres": { "movie": [80, 9648], "tv": [80, 9648] },
-  "excludeGenres": { "movie": [27, 53, 16, 99], "tv": [16, 99, 10764, 10762] },
-  "minVotes": { "movie": 100, "tv": 20 }
+  "description": "Handverlesene gemütliche Krimis …",
+  "titles": {
+    "movie": ["Knives Out (2019)", "Dampfnudelblues (2013)"],
+    "tv": ["Father Brown (2013)", "Die Rosenheim-Cops (2002)"]
+  }
 }
 ```
 
-- `keywords`: TMDB-Schlagwörter, werden bei jedem Lauf über `/search/keyword` per Namen gesucht. Titel mit mindestens einem davon kommen in Frage. Ein Schlagwort „cozy mystery“ gibt es bei TMDB nicht, deshalb die Umwege über „amateur detective“, „whodunit“ usw.
-- `withGenres`: mindestens eins dieser Genres muss passen (80 = Krimi, 9648 = Mystery)
-- `excludeGenres`: Genres, die ausgeschlossen werden (27 Horror, 53 Thriller, 16 Animation, 99 Doku, 10764 Reality, 10762 Kinder)
-- Das Log der Action listet die gefundenen Titel einer Rubrik auf, damit man die Auswahl prüfen kann.
-- `minVotes`: Mindestzahl an TMDB-Stimmen, damit wenig bewertete Titel nicht mit einer Zufallsnote oben landen
-- Es zählen nur Titel, die bei einem der konfigurierten Dienste per Abo, kostenlos oder mit Werbung laufen. Sortiert wird nach TMDB-Bewertung. Für jeden Titel fragt das Skript ab, bei welchen Diensten er läuft. Die Seite zeigt das unter dem Poster an.
+- `titles`: je Zeile „Titel (Jahr)“, am besten der Originaltitel. Das Jahr ist optional, hilft aber bei gleichnamigen Titeln (Erscheinungsjahr bzw. Start der Serie; eine Abweichung um ein Jahr ist erlaubt).
+- Bei jedem Lauf sucht das Skript jeden Titel über `/search/movie` bzw. `/search/tv` und fragt ab, bei welchen der konfigurierten Dienste er per Abo, kostenlos oder mit Werbung läuft.
+- Gezeigt wird nur, was gerade verfügbar ist, sortiert nach TMDB-Bewertung, höchstens `perType` je Typ. Unter dem Poster steht, bei welchen Diensten.
+- Das Log der Action zeigt für jeden Eintrag, welcher TMDB-Titel gefunden wurde und wo er läuft. Trifft die Suche daneben, den Titel genauer schreiben oder das Jahr ergänzen.
+
+Ursprünglich war die Rubrik über TMDB-Schlagwörter geplant. Die sind aber zu unscharf: „whodunit“ oder „amateur detective“ hängen auch an Riverdale, True Detective und Co.
 
 ## Schema von `public/data.json`
 
