@@ -1,22 +1,22 @@
-# Was läuft gerade? 🍿
+# Was läuft gerade? (What's on?) 🍿
 
-Die aktuell beliebtesten Filme und Serien je Streamingdienst in Deutschland, dazu die Rubriken „Aktuell top“ (über alle Dienste) und „Cosy Krimis“ (handverlesen, mit Angabe, wo sie gerade laufen).
+The currently most popular films and series per streaming service in Germany, plus the sections "Aktuell top" (across all services) and "Cosy Krimis" (cosy mysteries, hand-picked, showing where they are currently available). The site itself is in German.
 
 ### ➜ [kungfubrot.github.io/streaming](https://kungfubrot.github.io/streaming/)
 
-- Eine GitHub Action holt die Daten jeden Morgen von der TMDB-API; die Verfügbarkeit dort stammt von JustWatch.
-- Statische Seite aus HTML, CSS und JavaScript, ohne Build-Schritt, ohne Werbung und Affiliate-Links.
-- Dienste und Rubriken stehen in `config/services.json`.
+- A GitHub Action fetches the data every morning from the TMDB API; availability there comes from JustWatch.
+- Static site made of HTML, CSS and JavaScript, no build step, no ads or affiliate links.
+- Services and sections are listed in `config/services.json`.
 
-Einrichtung (TMDB-Token, GitHub Pages), Konfiguration und Datenformat: [docs/technik.md](docs/technik.md).
+Setup (TMDB token, GitHub Pages), configuration and data format: [docs/technik.md](docs/technik.md) (German).
 
-## Lokal testen
+## Test locally
 
 ```sh
-node scripts/fetch-data.mjs     # braucht TMDB_TOKEN in der Umgebung
+node scripts/fetch-data.mjs     # needs TMDB_TOKEN in the environment
 npx serve public
 ```
 
-## Hinweis
+## Note
 
-This product uses the TMDB API but is not endorsed or certified by TMDB. Streaming-Verfügbarkeit: JustWatch.
+This product uses the TMDB API but is not endorsed or certified by TMDB. Streaming availability: JustWatch.
