@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T20:39:54.359Z",
+ "generated": "2026-12-21T13:02:11.355Z",
  "version": 1,
  "region": "DE",
  "collections": [
@@ -12,22 +12,22 @@
     "m687163",
     "m389",
     "m129",
-    "m122",
     "m120",
+    "m122",
     "m550",
-    "m121",
-    "m324857",
     "m969681",
+    "m324857",
+    "m121",
     "m4935",
     "m27205",
     "m18491",
-    "m8587",
+    "m98",
+    "m354912",
+    "m1084244",
     "m299536",
     "m299534",
-    "m98",
     "m11",
-    "m354912",
-    "m1084244"
+    "m8587"
    ],
    "series": [
     "t1396",
@@ -37,19 +37,19 @@
     "t220542",
     "t60625",
     "t46298",
-    "t2316",
-    "t95479",
     "t1408",
+    "t95479",
+    "t2316",
     "t66732",
     "t37606",
     "t79744",
     "t31910",
     "t45790",
     "t120089",
+    "t30991",
     "t124364",
     "t4194",
-    "t5920",
-    "t76479"
+    "t63174"
    ],
    "available": {
     "m1311031": [
@@ -66,12 +66,12 @@
     "m129": [
      "netflix"
     ],
-    "m122": [
+    "m120": [
      "netflix",
      "prime",
      "disney"
     ],
-    "m120": [
+    "m122": [
      "netflix",
      "prime",
      "disney"
@@ -79,16 +79,16 @@
     "m550": [
      "netflix"
     ],
-    "m121": [
-     "netflix",
-     "prime",
-     "disney"
+    "m969681": [
+     "netflix"
     ],
     "m324857": [
      "disney"
     ],
-    "m969681": [
-     "netflix"
+    "m121": [
+     "netflix",
+     "prime",
+     "disney"
     ],
     "m4935": [
      "netflix"
@@ -99,7 +99,13 @@
     "m18491": [
      "netflix"
     ],
-    "m8587": [
+    "m98": [
+     "prime"
+    ],
+    "m354912": [
+     "disney"
+    ],
+    "m1084244": [
      "disney"
     ],
     "m299536": [
@@ -108,16 +114,10 @@
     "m299534": [
      "disney"
     ],
-    "m98": [
-     "prime"
-    ],
     "m11": [
      "disney"
     ],
-    "m354912": [
-     "disney"
-    ],
-    "m1084244": [
+    "m8587": [
      "disney"
     ],
     "t1396": [
@@ -143,18 +143,18 @@
     "t46298": [
      "prime"
     ],
-    "t2316": [
+    "t1408": [
      "netflix",
-     "disney"
+     "prime"
     ],
     "t95479": [
      "netflix",
      "prime",
      "disney"
     ],
-    "t1408": [
+    "t2316": [
      "netflix",
-     "prime"
+     "disney"
     ],
     "t66732": [
      "netflix"
@@ -179,6 +179,9 @@
      "netflix",
      "disney"
     ],
+    "t30991": [
+     "netflix"
+    ],
     "t124364": [
      "netflix",
      "prime"
@@ -186,12 +189,8 @@
     "t4194": [
      "disney"
     ],
-    "t5920": [
-     "netflix",
-     "prime"
-    ],
-    "t76479": [
-     "prime"
+    "t63174": [
+     "netflix"
     ]
    },
    "icon": "⭐"
@@ -383,7 +382,7 @@
     "m1581",
     "m1384528",
     "m1595124",
-    "m10719"
+    "m1619544"
    ],
    "series": [
     "t2734",
@@ -423,18 +422,18 @@
     "m27205",
     "m687163",
     "m1137888",
-    "m671",
     "m120",
-    "m8871",
+    "m671",
     "m122",
+    "m8871",
     "m76341",
     "m1581",
     "m414906",
+    "m121",
     "m10719",
     "m508",
     "m5825",
     "m5255",
-    "m121",
     "m389",
     "m98"
    ],
@@ -445,19 +444,19 @@
     "t1622",
     "t60572",
     "t79744",
-    "t1911",
     "t124364",
+    "t1911",
     "t3034",
     "t32692",
-    "t32798",
-    "t34307",
-    "t693",
-    "t71790",
     "t108978",
-    "t46298",
+    "t32798",
+    "t71790",
+    "t693",
+    "t34307",
     "t60735",
-    "t2691",
+    "t46298",
     "t4607",
+    "t2691",
     "t84773"
    ]
   },
@@ -482,8 +481,8 @@
     "m986056",
     "m99861",
     "m533535",
-    "m8871",
     "m122",
+    "m8871",
     "m566525",
     "m597",
     "m453395",
@@ -575,8 +574,8 @@
    "movies": [
     "m335",
     "m660120",
-    "m10223",
     "m450322",
+    "m10223",
     "m5143",
     "m9589",
     "m8703",
@@ -835,7 +834,7 @@
    "year": 2026,
    "type": "movie",
    "poster": "/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
-   "rating": 3.1,
+   "rating": 3.9,
    "overview": "In die Ecke getrieben und auf der Flucht wird Meisterdiebin Neha zu einem unmöglichen Kreuzfahrt-Coup gezwungen: Sie soll die Königskrone stehlen.",
    "url": "https://www.themoviedb.org/movie/1417487"
   },
@@ -916,7 +915,7 @@
    "year": 2026,
    "type": "movie",
    "poster": "/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
-   "rating": 7.7,
+   "rating": 7.6,
    "overview": "Die Geschichte handelt von einem Mann, der 20 tamilische Holzfäller rettet, die von der Polizei in einem Wald in Tiruvannamalai festgenommen wurden. Sai Pallavi spielt die CBI-/IPS-Beamtin Nithya Reddy, die den …",
    "url": "https://www.themoviedb.org/movie/1384528"
   },
@@ -929,14 +928,14 @@
    "overview": "Cinderellas Stiefschwester Lilith stiehlt aus Frust einen Zauberstab, verwandelt dabei aber aus Versehen ihre eigene Schwester Margot in einen Frosch und stürzt das Königreich ins Chaos. Um den Zauber rückgängig zu …",
    "url": "https://www.themoviedb.org/movie/1595124"
   },
-  "m10719": {
-   "title": "Buddy – Der Weihnachtself",
-   "year": 2003,
+  "m1619544": {
+   "title": "Schrecklichen Glückwunsch",
+   "year": 2026,
    "type": "movie",
-   "poster": "/jgUypPfILwbEHQIBCNhGkJRLX3G.jpg",
-   "rating": 6.7,
-   "overview": "Einst landete das Waisenkind Buddy zufällig im Geschenksack des Weihnachtsmanns und somit in Santas Werkstatt am Nordpol. Dort wurde er von seinen Adoptiveltern zum Elfen ausgebildet. Leider ist er inzwischen dreimal so …",
-   "url": "https://www.themoviedb.org/movie/10719"
+   "poster": "/yeEVjs3WHm0e7eJjRKbsK4Cm1fn.jpg",
+   "rating": 4.4,
+   "overview": "Ein Ehemann versucht, seine Ehe zu retten, indem er für seine Frau eine besondere Geburtstagsfeier ausrichtet. Doch was als perfekter Abend beginnt, versinkt bald im Chaos: Das Auftauchen eines Mediums zerstört die …",
+   "url": "https://www.themoviedb.org/movie/1619544"
   },
   "t2734": {
    "title": "Law & Order: Special Victims Unit",
@@ -1181,6 +1180,24 @@
    "overview": "Zwei Jahre lang jagte Bruce Wayne als Batman Verbrecher auf der Straße und geriet immer tiefer in die Schattenwelt Gothams. Im korrupten Netzwerk der Beamten und VIPs konnte er nur auf wenige Vertraute zählen, daher …",
    "url": "https://www.themoviedb.org/movie/414906"
   },
+  "m121": {
+   "title": "Der Herr der Ringe - Die zwei Türme",
+   "year": 2002,
+   "type": "movie",
+   "poster": "/tgBCeAjPwXeUaf8LsRL0LzBIcdR.jpg",
+   "rating": 8.4,
+   "overview": "Der Weg der Gefährten hat sich geteilt. Ringträger Frodo und sein treuer Begleiter Sam treffen in den Bergen von Emyn Muil auf Gollum, dem einst Bilbo Beutlin den Einen Ring wegnahm. Gollums Versuch, den mächtigen Ring …",
+   "url": "https://www.themoviedb.org/movie/121"
+  },
+  "m10719": {
+   "title": "Buddy – Der Weihnachtself",
+   "year": 2003,
+   "type": "movie",
+   "poster": "/jgUypPfILwbEHQIBCNhGkJRLX3G.jpg",
+   "rating": 6.7,
+   "overview": "Einst landete das Waisenkind Buddy zufällig im Geschenksack des Weihnachtsmanns und somit in Santas Werkstatt am Nordpol. Dort wurde er von seinen Adoptiveltern zum Elfen ausgebildet. Leider ist er inzwischen dreimal so …",
+   "url": "https://www.themoviedb.org/movie/10719"
+  },
   "m508": {
    "title": "Tatsächlich... Liebe",
    "year": 2003,
@@ -1207,15 +1224,6 @@
    "rating": 6.7,
    "overview": "An einem verschneiten Weihnachtsabend liegt ein kleiner Junge aufgeregt und hellwach in seinem Bett. Er bewegt sich nicht, wagt kaum zu atmen. Er hat Angst, daß er zum letzten Mal jenes Geräusch verpassen könnte, das …",
    "url": "https://www.themoviedb.org/movie/5255"
-  },
-  "m121": {
-   "title": "Der Herr der Ringe - Die zwei Türme",
-   "year": 2002,
-   "type": "movie",
-   "poster": "/tgBCeAjPwXeUaf8LsRL0LzBIcdR.jpg",
-   "rating": 8.4,
-   "overview": "Der Weg der Gefährten hat sich geteilt. Ringträger Frodo und sein treuer Begleiter Sam treffen in den Bergen von Emyn Muil auf Gollum, dem einst Bilbo Beutlin den Einen Ring wegnahm. Gollums Versuch, den mächtigen Ring …",
-   "url": "https://www.themoviedb.org/movie/121"
   },
   "m389": {
    "title": "Die zwölf Geschworenen",
@@ -1262,6 +1270,15 @@
    "overview": "Familie Reagan teilt eine berufliche Leidenschaft: Großvater Henry ist der ehemalige Polizeichef New Yorks, Frank ist in die Fußstapfen seines Vaters getreten, und auch die dritte Generation der Reagans hat sich der …",
    "url": "https://www.themoviedb.org/tv/32692"
   },
+  "t108978": {
+   "title": "Reacher",
+   "year": 2022,
+   "type": "tv",
+   "poster": "/n5qHxX9OybwH5EFfa5DEeXKFCCQ.jpg",
+   "rating": 8.1,
+   "overview": "Als Ex Militärpolizist Jack Reacher wegen eines Mordes, den er nicht begangen hat, verhaftet wird, findet er sich inmitten einer tödlichen Verschwörung korrupter Polizisten, dubioser Geschäftsleute und intriganter …",
+   "url": "https://www.themoviedb.org/tv/108978"
+  },
   "t32798": {
    "title": "Hawaii Five-0",
    "year": 2010,
@@ -1270,24 +1287,6 @@
    "rating": 7.7,
    "overview": "Im Mittelpunkt der Serie steht der hochdekorierte ehemalige Marineoffizier Steve McGarrett, der von der Gouverneurin von Hawaii mit der Bildung einer Sondereinheit zur Bekämpfung des organisierten Verbrechens beauftragt …",
    "url": "https://www.themoviedb.org/tv/32798"
-  },
-  "t34307": {
-   "title": "Shameless - Nicht ganz nüchtern",
-   "year": 2011,
-   "type": "tv",
-   "poster": "/Yi3WVT6hOkPahOwwvmLmif1jhs.jpg",
-   "rating": 8.2,
-   "overview": "Was für eine Familie! Frank Gallagher hat keine Frau mehr, dafür aber sechs Kinder – und jede Menge Probleme. Seine knapp bemessene Invalidenrente trägt er in die Kneipe seines besten Freundes Kevin, wenn er nicht …",
-   "url": "https://www.themoviedb.org/tv/34307"
-  },
-  "t693": {
-   "title": "Desperate Housewives",
-   "year": 2004,
-   "type": "tv",
-   "poster": "/4qeI51jDzH81PpUUNaJCBrfm7f6.jpg",
-   "rating": 7.9,
-   "overview": "Die vier Freundinnen Bree, Susan, Lynette und Gabrielle leben in der beschaulichen Wysteria Lane in einer typischen Vorstadtsiedlung. Neben den alltäglichen Freuden und Nöten in der Familie werden die Frauen auch immer …",
-   "url": "https://www.themoviedb.org/tv/693"
   },
   "t71790": {
    "title": "S.W.A.T.",
@@ -1298,23 +1297,23 @@
    "overview": "Die Serie dreht sich um einen lokal verwurzelten S.W.A.T. Seargent, der im Spannungsfeld zwischen der Loyalität zur Straße und seinen polizeilichen Pflichten mit seinem trainierten Team die letzte Bastion der …",
    "url": "https://www.themoviedb.org/tv/71790"
   },
-  "t108978": {
-   "title": "Reacher",
-   "year": 2022,
+  "t693": {
+   "title": "Desperate Housewives",
+   "year": 2004,
    "type": "tv",
-   "poster": "/n5qHxX9OybwH5EFfa5DEeXKFCCQ.jpg",
-   "rating": 8.1,
-   "overview": "Als Ex Militärpolizist Jack Reacher wegen eines Mordes, den er nicht begangen hat, verhaftet wird, findet er sich inmitten einer tödlichen Verschwörung korrupter Polizisten, dubioser Geschäftsleute und intriganter …",
-   "url": "https://www.themoviedb.org/tv/108978"
+   "poster": "/4qeI51jDzH81PpUUNaJCBrfm7f6.jpg",
+   "rating": 7.9,
+   "overview": "Die vier Freundinnen Bree, Susan, Lynette und Gabrielle leben in der beschaulichen Wysteria Lane in einer typischen Vorstadtsiedlung. Neben den alltäglichen Freuden und Nöten in der Familie werden die Frauen auch immer …",
+   "url": "https://www.themoviedb.org/tv/693"
   },
-  "t46298": {
-   "title": "Hunter x Hunter",
+  "t34307": {
+   "title": "Shameless - Nicht ganz nüchtern",
    "year": 2011,
    "type": "tv",
-   "poster": "/9WxfAQquTun9ATkV6iAeFHMkqxv.jpg",
-   "rating": 8.7,
-   "overview": "Gons größter Wunsch ist es, ein Hunter zu werden, ein Hüter des Gleichgewichts zwischen Menschen und ihrer Umwelt. Dadurch möchte er seinen verschollenen Vater finden, der ebenfalls Hunter ist. Zusammen mit seinen neuen …",
-   "url": "https://www.themoviedb.org/tv/46298"
+   "poster": "/Yi3WVT6hOkPahOwwvmLmif1jhs.jpg",
+   "rating": 8.2,
+   "overview": "Was für eine Familie! Frank Gallagher hat keine Frau mehr, dafür aber sechs Kinder – und jede Menge Probleme. Seine knapp bemessene Invalidenrente trägt er in die Kneipe seines besten Freundes Kevin, wenn er nicht …",
+   "url": "https://www.themoviedb.org/tv/34307"
   },
   "t60735": {
    "title": "The Flash",
@@ -1325,14 +1324,14 @@
    "overview": "Barry Allen ist ein junger kriminaltechnischer Ermittler, der nach Starling kommt, um eine Reihe von Überfällen zu untersuchen, die mit einer Tragödie in seiner Vergangenheit zusammenhängen könnten. Dabei triftt er auf …",
    "url": "https://www.themoviedb.org/tv/60735"
   },
-  "t2691": {
-   "title": "Two and a Half Men",
-   "year": 2003,
+  "t46298": {
+   "title": "Hunter x Hunter",
+   "year": 2011,
    "type": "tv",
-   "poster": "/xgfjxyV3g1S68opzuvG6G87muDp.jpg",
-   "rating": 7.4,
-   "overview": "Charlie ist ein recht wohlhabender Junggeselle mit einem Haus am Strand und einem Jaguar in der Garage. Nachdem sich sein Bruder Alan hat scheiden lassen zieht er mit seinem Sohn bei Onkel Charlie ein. Ganz klar, dass …",
-   "url": "https://www.themoviedb.org/tv/2691"
+   "poster": "/9WxfAQquTun9ATkV6iAeFHMkqxv.jpg",
+   "rating": 8.7,
+   "overview": "Gons größter Wunsch ist es, ein Hunter zu werden, ein Hüter des Gleichgewichts zwischen Menschen und ihrer Umwelt. Dadurch möchte er seinen verschollenen Vater finden, der ebenfalls Hunter ist. Zusammen mit seinen neuen …",
+   "url": "https://www.themoviedb.org/tv/46298"
   },
   "t4607": {
    "title": "Lost",
@@ -1342,6 +1341,15 @@
    "rating": 8,
    "overview": "Im Bruchteil einer Sekunde gerät das Leben einer Gruppe Reisender aus den Fugen: Ein Flugzeug stürzt auf einer scheinbar einsamen Insel im Pazifik ab - weitab vom Kurs. Nur 48 der Insassen überleben das Inferno. Ihre …",
    "url": "https://www.themoviedb.org/tv/4607"
+  },
+  "t2691": {
+   "title": "Two and a Half Men",
+   "year": 2003,
+   "type": "tv",
+   "poster": "/xgfjxyV3g1S68opzuvG6G87muDp.jpg",
+   "rating": 7.4,
+   "overview": "Charlie ist ein recht wohlhabender Junggeselle mit einem Haus am Strand und einem Jaguar in der Garage. Nachdem sich sein Bruder Alan hat scheiden lassen zieht er mit seinem Sohn bei Onkel Charlie ein. Ganz klar, dass …",
+   "url": "https://www.themoviedb.org/tv/2691"
   },
   "t84773": {
    "title": "Der Herr der Ringe: Die Ringe der Macht",
@@ -1554,7 +1562,7 @@
    "title": "Criminal Minds",
    "year": 2005,
    "type": "tv",
-   "poster": "/hWSb4UnIjlTvnvrP98NbFSO60HA.jpg",
+   "poster": "/gigxjNnACiXAfrwoMox5WJFgc0I.jpg",
    "rating": 8.3,
    "overview": "Criminal Minds ist eine US-amerikanische Fernsehserie, die erstmals am 22. September 2005 vom Sender CBS ausgestrahlt wurde. In der Serie wird die Arbeit des FBI im Bereich der operativen Fallanalyse („Profiling“) durch …",
    "url": "https://www.themoviedb.org/tv/4057"
@@ -2000,15 +2008,6 @@
    "overview": "Julie wird 30, und ihr Leben ist ein existenzielles Chaos. Sie hat einige ihrer Talente verkommen lassen, und ihr älterer Freund Aksel - ein erfolgreicher Comiczeichner - drängt sie dazu, mit ihm sesshaft zu werden …",
    "url": "https://www.themoviedb.org/movie/660120"
   },
-  "m10223": {
-   "title": "Ein einfacher Plan",
-   "year": 1998,
-   "type": "movie",
-   "poster": "/slGn5tJg4LFMG5UKoI5E49dbgTx.jpg",
-   "rating": 7.2,
-   "overview": "Leichtes Spiel und eine sorgenfreie Zukunft glauben der Buchhalter Hank, sein tumber Bruder Jacob und dessen Freund Lou zu haben, als sie in einem Flugzeugwrack über vier Millionen Dollar finden. Doch das erweist sich …",
-   "url": "https://www.themoviedb.org/movie/10223"
-  },
   "m450322": {
    "title": "Charles Dickens - Der Mann der Weihnachten erfand",
    "year": 2017,
@@ -2017,6 +2016,15 @@
    "rating": 6.9,
    "overview": "Im Oktober des Jahres 1843 leidet Autor Charles Dickens stark unter den Misserfolgen seiner letzten drei Bücher. Von seinen Verlegern im Stich gelassen, beschließt er auf eigene Faust einen Roman zu veröffentlichen, von …",
    "url": "https://www.themoviedb.org/movie/450322"
+  },
+  "m10223": {
+   "title": "Ein einfacher Plan",
+   "year": 1998,
+   "type": "movie",
+   "poster": "/slGn5tJg4LFMG5UKoI5E49dbgTx.jpg",
+   "rating": 7.2,
+   "overview": "Leichtes Spiel und eine sorgenfreie Zukunft glauben der Buchhalter Hank, sein tumber Bruder Jacob und dessen Freund Lou zu haben, als sie in einem Flugzeugwrack über vier Millionen Dollar finden. Doch das erweist sich …",
+   "url": "https://www.themoviedb.org/movie/10223"
   },
   "m5143": {
    "title": "Hannah und ihre Schwestern",
@@ -3260,14 +3268,14 @@
    "overview": "Die Geheimorganisation SEELE greift NERV an! Die Invasion der Geofront hat begonnen, und SEELEs einziges Ziel ist die totale Vernichtung, insbesondere der drei EVA-Piloten. Shinji, dem die Kraft zum Kämpfen fehlt, läßt …",
    "url": "https://www.themoviedb.org/movie/18491"
   },
-  "m8587": {
-   "title": "Der König der Löwen",
-   "year": 1994,
+  "m354912": {
+   "title": "Coco - Lebendiger als das Leben!",
+   "year": 2017,
    "type": "movie",
-   "poster": "/2yiOlsfujLV3uiMd0VbbT8QBHFX.jpg",
+   "poster": "/x7YxGQGItXaLzl5eQNqGo0837fs.jpg",
    "rating": 8.2,
-   "overview": "Unter der Obhut seines Vaters Mufasa wächst der Löwenjunge Simba unbeschwert heran und soll eines Tages dessen Platz als König einnehmen. Aber bis dahin ist es ein langer Weg, der Simbas ganzen Mut erfordert. Stets …",
-   "url": "https://www.themoviedb.org/movie/8587"
+   "overview": "Miguel ist zwölf Jahre alt und ein großer Fan von Musik – aber leider hasst seine Schusterfamilie alles, was mit Tönen und Instrumenten zu tun hat. Miguels Ururgroßvater verließ damals seine Frau und Tochter, um Musiker …",
+   "url": "https://www.themoviedb.org/movie/354912"
   },
   "m11": {
    "title": "Krieg der Sterne",
@@ -3278,14 +3286,14 @@
    "overview": "Seit der Vernichtung der Jedi-Ritter steht die Galaxie unter der grausamen Herrschaft des Imperiums. Nur eine kleine Gruppe von Rebellen, angeführt von der schönen Prinzessin Leia, widersetzt sich der dunklen Macht. Als …",
    "url": "https://www.themoviedb.org/movie/11"
   },
-  "m354912": {
-   "title": "Coco - Lebendiger als das Leben!",
-   "year": 2017,
+  "m8587": {
+   "title": "Der König der Löwen",
+   "year": 1994,
    "type": "movie",
-   "poster": "/x7YxGQGItXaLzl5eQNqGo0837fs.jpg",
+   "poster": "/2yiOlsfujLV3uiMd0VbbT8QBHFX.jpg",
    "rating": 8.2,
-   "overview": "Miguel ist zwölf Jahre alt und ein großer Fan von Musik – aber leider hasst seine Schusterfamilie alles, was mit Tönen und Instrumenten zu tun hat. Miguels Ururgroßvater verließ damals seine Frau und Tochter, um Musiker …",
-   "url": "https://www.themoviedb.org/movie/354912"
+   "overview": "Unter der Obhut seines Vaters Mufasa wächst der Löwenjunge Simba unbeschwert heran und soll eines Tages dessen Platz als König einnehmen. Aber bis dahin ist es ein langer Weg, der Simbas ganzen Mut erfordert. Stets …",
+   "url": "https://www.themoviedb.org/movie/8587"
   },
   "t85077": {
    "title": "The Chosen",
@@ -3368,6 +3376,15 @@
    "overview": "Zur Zeit eines Kalten Kriegs kann jeder noch so kleine Konflikt zu einem destruktiven Pulverfass werden – und niemand weiß das besser als der Geheimagent Twilight. Viele Male hat er verhindert, dass die bereits …",
    "url": "https://www.themoviedb.org/tv/120089"
   },
+  "t30991": {
+   "title": "Cowboy Bebop",
+   "year": 1998,
+   "type": "tv",
+   "poster": "/hbLDwYri1pyiEIMpICgftu7s8NE.jpg",
+   "rating": 8.5,
+   "overview": "Wir schreiben das Jahr 2071: Meteoritenschauer haben die Erde unbewohnbar gemacht und den Menschen dazu gezwungen, seinen Lebensraum auf die Planeten des Sonnensystems auszubreiten. Durch die Erfindung des so genannten …",
+   "url": "https://www.themoviedb.org/tv/30991"
+  },
   "t4194": {
    "title": "Star Wars: The Clone Wars",
    "year": 2008,
@@ -3377,14 +3394,14 @@
    "overview": "Die Galaxis wird bedroht. Separatisten kämpfen mit der Unterstützung der dunklen Sith Lords gegen die Galaktische Republik und wollen die Bevölkerung unterdrücken. Der Konflikt zwischen der sogenannten Konföderation …",
    "url": "https://www.themoviedb.org/tv/4194"
   },
-  "t76479": {
-   "title": "The Boys",
-   "year": 2019,
+  "t63174": {
+   "title": "Lucifer",
+   "year": 2016,
    "type": "tv",
-   "poster": "/in1R2dDc421JxsoRWaIIAqVI2KE.jpg",
+   "poster": "/ekZobS8isE6mA53RAiGDG93hBxL.jpg",
    "rating": 8.4,
-   "overview": "Eine ehrfurchtslose Interpretation dessen, was passiert, wenn Superhelden, die berühmt sind wie Stars, einflussreich sind wie Politiker und verehrt werden wie Götter, ihre Superkräfte missbrauchen, anstatt Gutes zu tun …",
-   "url": "https://www.themoviedb.org/tv/76479"
+   "overview": "Lucifer, der charmante, charismatische und höllisch gut aussehende allererste gefallene Engel, der, nach einer zunehmend langweiligen und trostlosen Zeit in der Hölle in Los Angeles Unterschlupf sucht. Dort setzt er …",
+   "url": "https://www.themoviedb.org/tv/63174"
   },
   "m546554": {
    "title": "Knives Out - Mord ist Familiensache",
