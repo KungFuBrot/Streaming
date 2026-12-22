@@ -21,7 +21,7 @@ Wie die Daten geholt werden und wie sich Dienste und Rubriken ändern lassen. Wa
 
    Oder per Kommandozeile (fragt den Wert ab, er landet nicht im Verlauf):
    ```
-   gh secret set TMDB_TOKEN --repo KungFuBrot/streaming
+   gh secret set TMDB_TOKEN --repo KungFuBrot/Streaming
    ```
    Der Token wird nur in der Action benutzt. Er steht in keiner Datei im Repo und kommt nie ins Frontend.
 4. **Pages einschalten**: *Settings → Pages → Build and deployment → Source: GitHub Actions*.

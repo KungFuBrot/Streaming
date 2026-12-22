@@ -15,7 +15,7 @@ const OUT_FILE = path.join(ROOT, 'public', 'data.json');
 
 const API = (process.env.TMDB_API_BASE || 'https://api.themoviedb.org/3').replace(/\/$/, '');
 const TOKEN = process.env.TMDB_TOKEN;
-const USER_AGENT = 'streaming-charts/1.0 (+https://github.com/KungFuBrot/streaming)';
+const USER_AGENT = 'streaming-charts/1.0 (+https://github.com/KungFuBrot/Streaming)';
 const MAX_BYTES = 1024 * 1024;
 const OVERVIEW_MAX = 220;
 
