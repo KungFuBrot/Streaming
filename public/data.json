@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T13:02:11.355Z",
+ "generated": "2026-12-22T10:48:35.324Z",
  "version": 1,
  "region": "DE",
  "collections": [
@@ -12,22 +12,22 @@
     "m687163",
     "m389",
     "m129",
-    "m120",
     "m122",
+    "m120",
     "m550",
-    "m969681",
-    "m324857",
     "m121",
+    "m324857",
+    "m969681",
     "m4935",
     "m27205",
-    "m18491",
-    "m98",
-    "m354912",
-    "m1084244",
     "m299536",
     "m299534",
+    "m98",
+    "m508965",
     "m11",
-    "m8587"
+    "m354912",
+    "m1084244",
+    "m348"
    ],
    "series": [
     "t1396",
@@ -37,17 +37,17 @@
     "t220542",
     "t60625",
     "t46298",
-    "t1408",
-    "t95479",
     "t2316",
-    "t66732",
+    "t95479",
+    "t1408",
     "t37606",
     "t79744",
     "t31910",
-    "t45790",
+    "t66732",
+    "t124364",
     "t120089",
     "t30991",
-    "t124364",
+    "t45790",
     "t4194",
     "t63174"
    ],
@@ -66,12 +66,12 @@
     "m129": [
      "netflix"
     ],
-    "m120": [
+    "m122": [
      "netflix",
      "prime",
      "disney"
     ],
-    "m122": [
+    "m120": [
      "netflix",
      "prime",
      "disney"
@@ -79,16 +79,16 @@
     "m550": [
      "netflix"
     ],
-    "m969681": [
-     "netflix"
-    ],
-    "m324857": [
-     "disney"
-    ],
     "m121": [
      "netflix",
      "prime",
      "disney"
+    ],
+    "m324857": [
+     "disney"
+    ],
+    "m969681": [
+     "netflix"
     ],
     "m4935": [
      "netflix"
@@ -96,11 +96,20 @@
     "m27205": [
      "prime"
     ],
-    "m18491": [
-     "netflix"
+    "m299536": [
+     "disney"
+    ],
+    "m299534": [
+     "disney"
     ],
     "m98": [
      "prime"
+    ],
+    "m508965": [
+     "netflix"
+    ],
+    "m11": [
+     "disney"
     ],
     "m354912": [
      "disney"
@@ -108,16 +117,7 @@
     "m1084244": [
      "disney"
     ],
-    "m299536": [
-     "disney"
-    ],
-    "m299534": [
-     "disney"
-    ],
-    "m11": [
-     "disney"
-    ],
-    "m8587": [
+    "m348": [
      "disney"
     ],
     "t1396": [
@@ -143,21 +143,18 @@
     "t46298": [
      "prime"
     ],
-    "t1408": [
+    "t2316": [
      "netflix",
-     "prime"
+     "disney"
     ],
     "t95479": [
      "netflix",
      "prime",
      "disney"
     ],
-    "t2316": [
+    "t1408": [
      "netflix",
-     "disney"
-    ],
-    "t66732": [
-     "netflix"
+     "prime"
     ],
     "t37606": [
      "netflix"
@@ -172,8 +169,12 @@
      "netflix",
      "disney"
     ],
-    "t45790": [
+    "t66732": [
      "netflix"
+    ],
+    "t124364": [
+     "netflix",
+     "prime"
     ],
     "t120089": [
      "netflix",
@@ -182,9 +183,8 @@
     "t30991": [
      "netflix"
     ],
-    "t124364": [
-     "netflix",
-     "prime"
+    "t45790": [
+     "netflix"
     ],
     "t4194": [
      "disney"
@@ -212,9 +212,9 @@
     "m945729",
     "m505026",
     "m570352",
+    "m851238",
     "m766475",
     "m638974",
-    "m851238",
     "m514999"
    ],
    "series": [
@@ -275,14 +275,14 @@
     "m570352": [
      "prime"
     ],
+    "m851238": [
+     "ard"
+    ],
     "m766475": [
      "disney"
     ],
     "m638974": [
      "netflix"
-    ],
-    "m851238": [
-     "ard"
     ],
     "m514999": [
      "netflix"
@@ -367,22 +367,22 @@
     "m1623160",
     "m940009",
     "m693134",
-    "m1515392",
     "m438631",
+    "m1515392",
     "m120",
-    "m129",
     "m1417487",
-    "m550",
-    "m1402181",
-    "m335984",
+    "m129",
     "m1559982",
+    "m550",
     "m8871",
     "m122",
-    "m360920",
+    "m335984",
+    "m1402181",
     "m1581",
+    "m360920",
     "m1384528",
-    "m1595124",
-    "m1619544"
+    "m508",
+    "m5255"
    ],
    "series": [
     "t2734",
@@ -397,14 +397,14 @@
     "t79744",
     "t44217",
     "t2316",
-    "t1911",
     "t124364",
+    "t1911",
     "t1668",
-    "t57532",
     "t1396",
-    "t60625",
+    "t45140",
+    "t57532",
     "t4604",
-    "t45140"
+    "t1400"
    ]
   },
   {
@@ -422,20 +422,20 @@
     "m27205",
     "m687163",
     "m1137888",
-    "m120",
     "m671",
-    "m122",
+    "m120",
     "m8871",
-    "m76341",
+    "m122",
     "m1581",
+    "m76341",
     "m414906",
-    "m121",
-    "m10719",
     "m508",
     "m5825",
     "m5255",
+    "m121",
+    "m10719",
     "m389",
-    "m98"
+    "m346698"
    ],
    "series": [
     "t337372",
@@ -474,16 +474,16 @@
     "m24428",
     "m299534",
     "m617126",
+    "m772",
     "m120",
     "m1726",
-    "m772",
-    "m634649",
     "m986056",
+    "m634649",
     "m99861",
     "m533535",
-    "m122",
-    "m8871",
     "m566525",
+    "m8871",
+    "m122",
     "m597",
     "m453395",
     "m360920",
@@ -498,18 +498,18 @@
     "t1416",
     "t107113",
     "t4057",
-    "t1433",
     "t79744",
+    "t1433",
     "t79917",
     "t2316",
     "t1911",
     "t1421",
     "t30984",
     "t32726",
-    "t1877",
     "t14509",
-    "t65334",
-    "t693"
+    "t1877",
+    "t693",
+    "t65334"
    ]
   },
   {
@@ -524,21 +524,21 @@
     "m429617",
     "m911430",
     "m1593",
-    "m607",
     "m333339",
-    "m1280115",
+    "m607",
     "m950396",
+    "m1280115",
     "m466420",
-    "m302946",
-    "m10528",
-    "m1148365",
     "m180",
-    "m1137844",
+    "m302946",
+    "m1148365",
+    "m10528",
     "m13187",
     "m1029575",
+    "m1137844",
     "m18240",
-    "m1288069",
     "m753342",
+    "m1288069",
     "m11631"
    ],
    "series": [
@@ -547,21 +547,21 @@
     "t125988",
     "t97546",
     "t292741",
-    "t87917",
     "t95396",
+    "t87917",
     "t248830",
     "t90282",
+    "t270476",
     "t254630",
     "t93740",
-    "t277439",
     "t136311",
-    "t270476",
-    "t80752",
+    "t277439",
     "t127235",
     "t202411",
+    "t80752",
     "t94951",
     "t196322",
-    "t241609"
+    "t2957"
    ]
   },
   {
@@ -573,47 +573,47 @@
    ],
    "movies": [
     "m335",
+    "m9778",
     "m660120",
     "m450322",
     "m10223",
-    "m5143",
-    "m9589",
     "m8703",
-    "m1640225",
+    "m5143",
     "m455",
+    "m9589",
     "m38602",
+    "m1640225",
     "m1801393",
+    "m276905",
+    "m1726185",
     "m10986",
     "m499726",
-    "m1726185",
     "m43194",
-    "m22201",
-    "m276905",
-    "m1073",
     "m264656",
-    "m1393151"
+    "m22201",
+    "m79384"
    ],
    "series": [
     "t14509",
     "t12786",
     "t790",
-    "t63613",
     "t40758",
+    "t63613",
     "t19885",
     "t53193",
-    "t6127",
     "t108255",
+    "t6127",
     "t50180",
     "t66980",
     "t35872",
     "t62474",
-    "t157282",
-    "t61431",
     "t119293",
-    "t40949",
+    "t157282",
+    "t70837",
+    "t84971",
+    "t61431",
     "t125792",
-    "t97085",
-    "t70837"
+    "t40949"
    ]
   },
   {
@@ -629,21 +629,21 @@
     "m206647",
     "m915935",
     "m710",
-    "m646",
     "m1597",
-    "m13398",
+    "m646",
     "m10764",
     "m660",
     "m187",
-    "m658",
-    "m2609",
-    "m707",
-    "m36643",
     "m36669",
-    "m714",
+    "m59967",
+    "m658",
+    "m36643",
+    "m707",
+    "m668",
+    "m709",
     "m699",
-    "m253",
-    "m709"
+    "m714",
+    "m682"
    ],
    "series": [
     "t23915",
@@ -656,16 +656,16 @@
     "t67136",
     "t37971",
     "t40862",
-    "t19758",
     "t41018",
+    "t19758",
     "t12173",
     "t36301",
     "t40905",
     "t194766",
-    "t41349",
     "t62022",
-    "t303745",
-    "t21116"
+    "t41349",
+    "t21116",
+    "t303745"
    ]
   },
   {
@@ -679,45 +679,45 @@
     "m823219",
     "m11770",
     "m12405",
-    "m192",
     "m829",
     "m2671",
-    "m7288",
-    "m266",
-    "m620360",
-    "m12797",
-    "m27324",
     "m280219",
+    "m620360",
+    "m7288",
+    "m12797",
+    "m266",
+    "m27324",
     "m12205",
-    "m559401",
+    "m451955",
     "m186992",
     "m4762",
-    "m451955",
-    "m2721",
+    "m587668",
+    "m559401",
     "m17277",
-    "m480857"
+    "m10697",
+    "m82046"
    ],
    "series": [
     "t1920",
     "t127616",
     "t61244",
-    "t55270",
     "t95428",
+    "t55270",
     "t2973",
-    "t1180",
     "t91520",
     "t63867",
+    "t1180",
     "t61350",
     "t258023",
     "t59674",
-    "t136216",
     "t110333",
+    "t136216",
     "t79053",
-    "t94734",
-    "t287167",
     "t89602",
+    "t94734",
     "t72787",
-    "t76692"
+    "t287167",
+    "t261551"
    ]
   },
   {
@@ -735,19 +735,19 @@
     "m17431",
     "m13027",
     "m1729",
+    "m680071",
     "m342473",
     "m17379",
-    "m680071",
-    "m1273",
+    "m239563",
+    "m10314",
     "m11975",
     "m2039",
-    "m5143",
-    "m10314",
-    "m11704",
-    "m213681",
+    "m1273",
     "m6620",
-    "m239563",
-    "m12589"
+    "m11704",
+    "m12589",
+    "m8202",
+    "m213681"
    ],
    "series": [
     "t303414",
@@ -779,7 +779,7 @@
    "title": "Ray Gunn",
    "year": 2026,
    "type": "movie",
-   "poster": "/9NZJhf6SPA5VEN60OGVWMZh4xTZ.jpg",
+   "poster": "/yjQQ2sH5PEiU6BGO6XoJYoOSRwE.jpg",
    "rating": 7.9,
    "overview": "In Metropia, einer gigantischen Stadt in einer retrofuturistischen Welt aus der Perspektive von 1939, wird Privatdetektiv Raymond Gunn in einen Fall mit Außerirdischen, Mord und dem Multimediastar Venus Nova verwickelt.",
    "url": "https://www.themoviedb.org/movie/940009"
@@ -793,15 +793,6 @@
    "overview": "Paul Atreides begibt sich mithilfe von Chani und den Fremen auf einen Rachefeldzug gegen die Verschwörer, die seine Familie vernichtet haben. Der junge Paul steht vor der Wahl zwischen der Liebe seines Lebens und dem …",
    "url": "https://www.themoviedb.org/movie/693134"
   },
-  "m1515392": {
-   "title": "Bad Day",
-   "year": 2026,
-   "type": "movie",
-   "poster": "/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
-   "rating": 6.2,
-   "overview": "Die alleinerziehende Mutter Joy hat ihrer Tochter Katie versprochen, rechtzeitig zu deren Fußballspiel zu erscheinen, doch ein abgeschlepptes Auto, ein chaotischer Arzttermin mit ihrem Vater und eine falsche …",
-   "url": "https://www.themoviedb.org/movie/1515392"
-  },
   "m438631": {
    "title": "Dune",
    "year": 2021,
@@ -810,6 +801,15 @@
    "rating": 7.8,
    "overview": "„Dune“ erzählt die packende Geschichte des brillanten jungen Helden Paul Atreides, dem das Schicksal eine Rolle vorherbestimmt hat, von der er niemals geträumt hätte. Um die Zukunft seiner Familie und seines gesamten …",
    "url": "https://www.themoviedb.org/movie/438631"
+  },
+  "m1515392": {
+   "title": "Bad Day",
+   "year": 2026,
+   "type": "movie",
+   "poster": "/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
+   "rating": 6.2,
+   "overview": "Die alleinerziehende Mutter Joy hat ihrer Tochter Katie versprochen, rechtzeitig zu deren Fußballspiel zu erscheinen, doch ein abgeschlepptes Auto, ein chaotischer Arzttermin mit ihrem Vater und eine falsche …",
+   "url": "https://www.themoviedb.org/movie/1515392"
   },
   "m120": {
    "title": "Der Herr der Ringe - Die Gefährten",
@@ -820,6 +820,15 @@
    "overview": "Dem Hobbit Bilbo Beutlin fällt zufällig ein machtvoller Ring in die kleinen Hände. Dieses Schmuckstück erlaubte es dem finsteren Herrscher Sauron einst, die Welt zu unterjochen. Der Ring schien über Jahrhunderte …",
    "url": "https://www.themoviedb.org/movie/120"
   },
+  "m1417487": {
+   "title": "Chor Nikal Ke Bhaga 2",
+   "year": 2026,
+   "type": "movie",
+   "poster": "/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+   "rating": 4.4,
+   "overview": "In die Ecke getrieben und auf der Flucht wird Meisterdiebin Neha zu einem unmöglichen Kreuzfahrt-Coup gezwungen: Sie soll die Königskrone stehlen.",
+   "url": "https://www.themoviedb.org/movie/1417487"
+  },
   "m129": {
    "title": "Chihiros Reise ins Zauberland",
    "year": 2001,
@@ -829,14 +838,14 @@
    "overview": "Als die kleine Chihiro mit ihren Eltern während eines Ausflugs einen dunklen Tunnel durchquert, ahnt sie noch nicht, was sie auf der anderen Seite erwarten wird. Denn dort liegt eine für Menschen normalerweise …",
    "url": "https://www.themoviedb.org/movie/129"
   },
-  "m1417487": {
-   "title": "Chor Nikal Ke Bhaga 2",
+  "m1559982": {
+   "title": "Give Me Some Sugah",
    "year": 2026,
    "type": "movie",
-   "poster": "/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
-   "rating": 3.9,
-   "overview": "In die Ecke getrieben und auf der Flucht wird Meisterdiebin Neha zu einem unmöglichen Kreuzfahrt-Coup gezwungen: Sie soll die Königskrone stehlen.",
-   "url": "https://www.themoviedb.org/movie/1417487"
+   "poster": "/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+   "rating": 7.8,
+   "overview": "Inspiriert von einer wahren Geschichte: Lenore Lindsey wird es trotz herausragender Leistungen in ihrer Chicagoer Firma verwehrt, die Leitung der Buchhaltungsabteilung zu übernehmen. Als die Stelle jemand anderem …",
+   "url": "https://www.themoviedb.org/movie/1559982"
   },
   "m550": {
    "title": "Fight Club",
@@ -846,33 +855,6 @@
    "rating": 8.4,
    "overview": "Ein Yuppie findet beim charismatischen Tyler Durden Unterschlupf, nachdem seine Wohnung in die Luft gejagt wird. Ein Gerangel zwischen den beiden entwickelt sich zu einer Schlägerei, die mit der Erkenntnis endet, dass …",
    "url": "https://www.themoviedb.org/movie/550"
-  },
-  "m1402181": {
-   "title": "Scene",
-   "year": 2026,
-   "type": "movie",
-   "poster": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
-   "rating": 7.8,
-   "overview": "",
-   "url": "https://www.themoviedb.org/movie/1402181"
-  },
-  "m335984": {
-   "title": "Blade Runner 2049",
-   "year": 2017,
-   "type": "movie",
-   "poster": "/u8oqDCy2AIPOAbUtqe0kA4dW581.jpg",
-   "rating": 7.6,
-   "overview": "Im Jahr 2023 wird die Herstellung von Replikanten – künstlichen Menschen, die zum Einsatz in den Weltall-Kolonien gezüchtet werden – nach mehreren schwerwiegenden Vorfällen verboten. Als der brillante Industrielle …",
-   "url": "https://www.themoviedb.org/movie/335984"
-  },
-  "m1559982": {
-   "title": "Give Me Some Sugah",
-   "year": 2026,
-   "type": "movie",
-   "poster": "/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
-   "rating": 7.7,
-   "overview": "Inspiriert von einer wahren Geschichte: Lenore Lindsey wird es trotz herausragender Leistungen in ihrer Chicagoer Firma verwehrt, die Leitung der Buchhaltungsabteilung zu übernehmen. Als die Stelle jemand anderem …",
-   "url": "https://www.themoviedb.org/movie/1559982"
   },
   "m8871": {
    "title": "Der Grinch",
@@ -892,14 +874,23 @@
    "overview": "Saurons Heer will Minas Tirith angreifen, die in Felsen errichtete Hauptstadt von Gondor. Angesichts der Bedrohlichkeit des feindlichen Heeres wiegt es umso schwerer, dass Gondors König fehlt und nur der schwächliche …",
    "url": "https://www.themoviedb.org/movie/122"
   },
-  "m360920": {
-   "title": "Der Grinch",
-   "year": 2018,
+  "m335984": {
+   "title": "Blade Runner 2049",
+   "year": 2017,
    "type": "movie",
-   "poster": "/xN6WCc5LXHSZKDRtXp4Ue2BqktE.jpg",
-   "rating": 6.9,
-   "overview": "„Der Grinch“, der hoch über dem fröhlichen Dörfchen Whoville in einer tristen Höhle wohnt, verabscheut nichts so sehr wie die ausgelassenen Weihnachtsfeierlichkeiten der Dorfbewohner. Nichts und niemand ist vor den …",
-   "url": "https://www.themoviedb.org/movie/360920"
+   "poster": "/u8oqDCy2AIPOAbUtqe0kA4dW581.jpg",
+   "rating": 7.6,
+   "overview": "Im Jahr 2023 wird die Herstellung von Replikanten – künstlichen Menschen, die zum Einsatz in den Weltall-Kolonien gezüchtet werden – nach mehreren schwerwiegenden Vorfällen verboten. Als der brillante Industrielle …",
+   "url": "https://www.themoviedb.org/movie/335984"
+  },
+  "m1402181": {
+   "title": "Scene",
+   "year": 2026,
+   "type": "movie",
+   "poster": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+   "rating": 7.8,
+   "overview": "",
+   "url": "https://www.themoviedb.org/movie/1402181"
   },
   "m1581": {
    "title": "Liebe braucht keine Ferien",
@@ -910,32 +901,41 @@
    "overview": "Sitzengelassen, Enttäuscht, Hintergangen. Das dürfte auf den ersten Blick wohl alles sein, was die urbane Medienfrau Amanda aus Los Angeles und die Londoner Journalistin Iris aus der englischen Provinz verbindet …",
    "url": "https://www.themoviedb.org/movie/1581"
   },
+  "m360920": {
+   "title": "Der Grinch",
+   "year": 2018,
+   "type": "movie",
+   "poster": "/xN6WCc5LXHSZKDRtXp4Ue2BqktE.jpg",
+   "rating": 6.9,
+   "overview": "„Der Grinch“, der hoch über dem fröhlichen Dörfchen Whoville in einer tristen Höhle wohnt, verabscheut nichts so sehr wie die ausgelassenen Weihnachtsfeierlichkeiten der Dorfbewohner. Nichts und niemand ist vor den …",
+   "url": "https://www.themoviedb.org/movie/360920"
+  },
   "m1384528": {
    "title": "Om Chapter 1: Udhiram - The Blood Wood",
    "year": 2026,
    "type": "movie",
    "poster": "/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
-   "rating": 7.6,
+   "rating": 7.5,
    "overview": "Die Geschichte handelt von einem Mann, der 20 tamilische Holzfäller rettet, die von der Polizei in einem Wald in Tiruvannamalai festgenommen wurden. Sai Pallavi spielt die CBI-/IPS-Beamtin Nithya Reddy, die den …",
    "url": "https://www.themoviedb.org/movie/1384528"
   },
-  "m1595124": {
-   "title": "Steps – Die Stiefschwestern",
-   "year": 2026,
+  "m508": {
+   "title": "Tatsächlich... Liebe",
+   "year": 2003,
    "type": "movie",
-   "poster": "/mfQlzKlMxh8hv0ypDeVCL7fWnST.jpg",
-   "rating": 7.4,
-   "overview": "Cinderellas Stiefschwester Lilith stiehlt aus Frust einen Zauberstab, verwandelt dabei aber aus Versehen ihre eigene Schwester Margot in einen Frosch und stürzt das Königreich ins Chaos. Um den Zauber rückgängig zu …",
-   "url": "https://www.themoviedb.org/movie/1595124"
+   "poster": "/otWR0kEEMfnBz9C0eXtG7C3R8sv.jpg",
+   "rating": 7.1,
+   "overview": "In der Vorweihnachtszeit schlagen die Gefühlswellen hoch. So verspürt etwa Englands Premier eine unziemliche Zuneigung zu einer Mitarbeiterin, zwei Pornodarsteller müssen ihre Schüchternheit überwinden und ein …",
+   "url": "https://www.themoviedb.org/movie/508"
   },
-  "m1619544": {
-   "title": "Schrecklichen Glückwunsch",
-   "year": 2026,
+  "m5255": {
+   "title": "Der Polarexpress",
+   "year": 2004,
    "type": "movie",
-   "poster": "/yeEVjs3WHm0e7eJjRKbsK4Cm1fn.jpg",
-   "rating": 4.4,
-   "overview": "Ein Ehemann versucht, seine Ehe zu retten, indem er für seine Frau eine besondere Geburtstagsfeier ausrichtet. Doch was als perfekter Abend beginnt, versinkt bald im Chaos: Das Auftauchen eines Mediums zerstört die …",
-   "url": "https://www.themoviedb.org/movie/1619544"
+   "poster": "/gsnz0fdtvU29HV2T0Ab0dtuj9rh.jpg",
+   "rating": 6.7,
+   "overview": "An einem verschneiten Weihnachtsabend liegt ein kleiner Junge aufgeregt und hellwach in seinem Bett. Er bewegt sich nicht, wagt kaum zu atmen. Er hat Angst, daß er zum letzten Mal jenes Geräusch verpassen könnte, das …",
+   "url": "https://www.themoviedb.org/movie/5255"
   },
   "t2734": {
    "title": "Law & Order: Special Victims Unit",
@@ -1045,15 +1045,6 @@
    "overview": "In der Papiergroßhandelsfirma Dunder Mifflin herrscht der alltägliche Bürowahnsinn. Verkaufsleiter Michael Scott hält sich für einen lustigen Entertainer und den besten Chef der Welt. Für weitere Egokrämpfe sorgt der …",
    "url": "https://www.themoviedb.org/tv/2316"
   },
-  "t1911": {
-   "title": "Bones - Die Knochenjägerin",
-   "year": 2005,
-   "type": "tv",
-   "poster": "/eyTu5c8LniVciRZIOSHTvvkkgJa.jpg",
-   "rating": 8.2,
-   "overview": "Dr. Temperance Brennan ist eine forensische Anthropologin und arbeitet am Jeffersonian Institut. Wegen ihrer unglaublichen Fähigkeit, Hinweise auf Opfer und Täter in den Überresten und Knochen der Leichen zu finden …",
-   "url": "https://www.themoviedb.org/tv/1911"
-  },
   "t124364": {
    "title": "FROM",
    "year": 2022,
@@ -1062,6 +1053,15 @@
    "rating": 8.5,
    "overview": "Enträtseln Sie das Geheimnis einer albtraumhaften Stadt in Mittelamerika, die alle, die sie betreten, gefangen hält. Während die unfreiwilligen Bewohner darum kämpfen, ein Gefühl der Normalität zu bewahren und nach …",
    "url": "https://www.themoviedb.org/tv/124364"
+  },
+  "t1911": {
+   "title": "Bones - Die Knochenjägerin",
+   "year": 2005,
+   "type": "tv",
+   "poster": "/eyTu5c8LniVciRZIOSHTvvkkgJa.jpg",
+   "rating": 8.2,
+   "overview": "Dr. Temperance Brennan ist eine forensische Anthropologin und arbeitet am Jeffersonian Institut. Wegen ihrer unglaublichen Fähigkeit, Hinweise auf Opfer und Täter in den Überresten und Knochen der Leichen zu finden …",
+   "url": "https://www.themoviedb.org/tv/1911"
   },
   "t1668": {
    "title": "Friends",
@@ -1072,15 +1072,6 @@
    "overview": "Ross, Rachel, Monica, Chandler und Joey sind beste Freunde. Ob bei regelmäßigen Treffen im Café Central Perk oder in der WG mit den lilafarbenen Wänden, gemeinsam wird getratscht, gestritten und gelacht. Dabei ergeben …",
    "url": "https://www.themoviedb.org/tv/1668"
   },
-  "t57532": {
-   "title": "Paw Patrol: Helfer auf vier Pfoten",
-   "year": 2013,
-   "type": "tv",
-   "poster": "/8HXkgUBO5OF8ZK9XbY69RM4S5rv.jpg",
-   "rating": 7,
-   "overview": "Die sechs heldenhaften Hunde Chase, Marshall, Rocky, Zuma, Rubble und Skye werden von dem 10-jährigen Technikliebhaber Ryder angeführt. Die Paw Patrol vereint Heldenmut und coole Fahrzeuge mit ganz viel niedlichem …",
-   "url": "https://www.themoviedb.org/tv/57532"
-  },
   "t1396": {
    "title": "Breaking Bad",
    "year": 2008,
@@ -1090,14 +1081,23 @@
    "overview": "Ein krebskranker Chemielehrer tut sich mit einem ehemaligen Schüler zusammen, um die Zukunft seiner Familie durch die Herstellung und den Verkauf von Meth zu sichern.",
    "url": "https://www.themoviedb.org/tv/1396"
   },
-  "t60625": {
-   "title": "Rick and Morty",
+  "t45140": {
+   "title": "Teen Titans Go!",
    "year": 2013,
    "type": "tv",
-   "poster": "/kKsdvIOfWhqw5ZfAepi5EZqhrsP.jpg",
-   "rating": 8.7,
-   "overview": "Rick ist ein geistig unausgeglichener, aber wissenschaftlich begabter alter Mann, der vor kurzem wieder mit seiner Familie zusammengefunden hat. Er verbringt die meiste Zeit damit, seinen jungen Enkel Morty in …",
-   "url": "https://www.themoviedb.org/tv/60625"
+   "poster": "/kPKAigYUlWRpnfo4Ptiwlz4FWXU.jpg",
+   "rating": 6.4,
+   "overview": "Die \"Teen Titans\" sind fünf jugendliche Superhelden, die Ihre Heimatstadt Jump City vor Bösewichten und Monstern beschützen. Robin, Starfire, Beast Boy, Raven und Cyborg bringen immer wieder ihre eigenen Stärken ein …",
+   "url": "https://www.themoviedb.org/tv/45140"
+  },
+  "t57532": {
+   "title": "Paw Patrol: Helfer auf vier Pfoten",
+   "year": 2013,
+   "type": "tv",
+   "poster": "/8HXkgUBO5OF8ZK9XbY69RM4S5rv.jpg",
+   "rating": 7,
+   "overview": "Die sechs heldenhaften Hunde Chase, Marshall, Rocky, Zuma, Rubble und Skye werden von dem 10-jährigen Technikliebhaber Ryder angeführt. Die Paw Patrol vereint Heldenmut und coole Fahrzeuge mit ganz viel niedlichem …",
+   "url": "https://www.themoviedb.org/tv/57532"
   },
   "t4604": {
    "title": "Smallville",
@@ -1108,14 +1108,14 @@
    "overview": "„Smallville“ erzählt die Geschichte der Jugendjahre Clark Kents, der später dann als „Superman“ bekannt werden soll. Clark ist ein ganz normaler Jugendlicher, der, wie seine Altersgenossen, mit Alltagsproblemen zu …",
    "url": "https://www.themoviedb.org/tv/4604"
   },
-  "t45140": {
-   "title": "Teen Titans Go!",
-   "year": 2013,
+  "t1400": {
+   "title": "Seinfeld",
+   "year": 1989,
    "type": "tv",
-   "poster": "/kPKAigYUlWRpnfo4Ptiwlz4FWXU.jpg",
-   "rating": 6.4,
-   "overview": "Die \"Teen Titans\" sind fünf jugendliche Superhelden, die Ihre Heimatstadt Jump City vor Bösewichten und Monstern beschützen. Robin, Starfire, Beast Boy, Raven und Cyborg bringen immer wieder ihre eigenen Stärken ein …",
-   "url": "https://www.themoviedb.org/tv/45140"
+   "poster": "/aCw8ONfyz3AhngVQa1E2Ss4KSUQ.jpg",
+   "rating": 8.2,
+   "overview": "Oft löst ein kleines Ereignis das größte Chaos aus. Jerry Seinfeld und seine drei Freunde Elaine, Kramer und George sind eine Chaotenclique: Ein Kampf um einen Sitzplatz im Restaurant, ein illegaler Kabelanschluss, die …",
+   "url": "https://www.themoviedb.org/tv/1400"
   },
   "m755898": {
    "title": "Krieg der Welten",
@@ -1180,6 +1180,15 @@
    "overview": "Zwei Jahre lang jagte Bruce Wayne als Batman Verbrecher auf der Straße und geriet immer tiefer in die Schattenwelt Gothams. Im korrupten Netzwerk der Beamten und VIPs konnte er nur auf wenige Vertraute zählen, daher …",
    "url": "https://www.themoviedb.org/movie/414906"
   },
+  "m5825": {
+   "title": "Schöne Bescherung",
+   "year": 1989,
+   "type": "movie",
+   "poster": "/bj6bE4O4GpEJCBPBod2LwCzuXZj.jpg",
+   "rating": 7.2,
+   "overview": "Der Tannenbaum glänzt im Lichterschein. Die Familie singt im heimeligen Wohnzimmer. Ein Traum von Weihnachten. Aber eben nur ein Traum. Wie in jedem Jahr veranstalten Clark Griswold und seine Familie ein weihnachtliches …",
+   "url": "https://www.themoviedb.org/movie/5825"
+  },
   "m121": {
    "title": "Der Herr der Ringe - Die zwei Türme",
    "year": 2002,
@@ -1198,33 +1207,6 @@
    "overview": "Einst landete das Waisenkind Buddy zufällig im Geschenksack des Weihnachtsmanns und somit in Santas Werkstatt am Nordpol. Dort wurde er von seinen Adoptiveltern zum Elfen ausgebildet. Leider ist er inzwischen dreimal so …",
    "url": "https://www.themoviedb.org/movie/10719"
   },
-  "m508": {
-   "title": "Tatsächlich... Liebe",
-   "year": 2003,
-   "type": "movie",
-   "poster": "/otWR0kEEMfnBz9C0eXtG7C3R8sv.jpg",
-   "rating": 7.1,
-   "overview": "In der Vorweihnachtszeit schlagen die Gefühlswellen hoch. So verspürt etwa Englands Premier eine unziemliche Zuneigung zu einer Mitarbeiterin, zwei Pornodarsteller müssen ihre Schüchternheit überwinden und ein …",
-   "url": "https://www.themoviedb.org/movie/508"
-  },
-  "m5825": {
-   "title": "Schöne Bescherung",
-   "year": 1989,
-   "type": "movie",
-   "poster": "/bj6bE4O4GpEJCBPBod2LwCzuXZj.jpg",
-   "rating": 7.2,
-   "overview": "Der Tannenbaum glänzt im Lichterschein. Die Familie singt im heimeligen Wohnzimmer. Ein Traum von Weihnachten. Aber eben nur ein Traum. Wie in jedem Jahr veranstalten Clark Griswold und seine Familie ein weihnachtliches …",
-   "url": "https://www.themoviedb.org/movie/5825"
-  },
-  "m5255": {
-   "title": "Der Polarexpress",
-   "year": 2004,
-   "type": "movie",
-   "poster": "/gsnz0fdtvU29HV2T0Ab0dtuj9rh.jpg",
-   "rating": 6.7,
-   "overview": "An einem verschneiten Weihnachtsabend liegt ein kleiner Junge aufgeregt und hellwach in seinem Bett. Er bewegt sich nicht, wagt kaum zu atmen. Er hat Angst, daß er zum letzten Mal jenes Geräusch verpassen könnte, das …",
-   "url": "https://www.themoviedb.org/movie/5255"
-  },
   "m389": {
    "title": "Die zwölf Geschworenen",
    "year": 1957,
@@ -1234,21 +1216,21 @@
    "overview": "Zwölf Geschworene verhandeln im Juryraum in brütender Hitze über das Schicksal eines Jungen, der angeklagt ist, seinen Vater getötet zu haben. Als das Urteil \"Schuldig\" beinahe feststeht, formuliert der Geschworene Nr …",
    "url": "https://www.themoviedb.org/movie/389"
   },
-  "m98": {
-   "title": "Gladiator",
-   "year": 2000,
+  "m346698": {
+   "title": "Barbie",
+   "year": 2023,
    "type": "movie",
-   "poster": "/32wJunadteAxUkXnbQ1lHjjp5pa.jpg",
-   "rating": 8.2,
-   "overview": "Der gefeierte römische Feldherr Maximus wird vom sterbenden Kaiser Marcus Aurelius gebeten, seine Nachfolge anzutreten. Um dies zu verhindern, tötet Aurelius’ Sohn seinen Vater und ordnet die Exekution von Maximus und …",
-   "url": "https://www.themoviedb.org/movie/98"
+   "poster": "/6WP6FD932ce3H3Xi2UU5CVI7ilL.jpg",
+   "rating": 6.9,
+   "overview": "Sie ist alles. Er ist nur Ken. Im Barbie-Land zu leben bedeutet, ein perfektes Dasein an einem perfekten Ort zu führen. Außer natürlich, man steckt gerade in einer existenziellen Krise. Oder man ist ein Ken.",
+   "url": "https://www.themoviedb.org/movie/346698"
   },
   "t337372": {
    "title": "Eşref Tek",
    "year": 2026,
    "type": "tv",
    "poster": "/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
-   "rating": 8.7,
+   "rating": 8.9,
    "overview": "",
    "url": "https://www.themoviedb.org/tv/337372"
   },
@@ -1365,7 +1347,7 @@
    "year": 2026,
    "type": "movie",
    "poster": "/tQEHVqpeAW0n5pkCnFkfBgHQ2kZ.jpg",
-   "rating": 5,
+   "rating": 5.1,
    "overview": "Weil zu viele Stammgäste anschreiben lassen und nie bezahlen, steht Nurullahs Kaffeehaus kurz vor dem Aus. Recep will das Geld bei Hulusi eintreiben, einem der größten Schuldner – und erfährt, dass dieser entlassen und …",
    "url": "https://www.themoviedb.org/movie/1584720"
   },
@@ -1414,15 +1396,6 @@
    "overview": "Reed Richards aka Mister Fantastic, Sue Storm aka Invisible Woman, Johnny Storm aka Human Torch und Ben Grimm aka The Thing sind allesamt als Superhelden mit außergewöhnlichen Kräften ausgestattet und gewissermaßen eine …",
    "url": "https://www.themoviedb.org/movie/617126"
   },
-  "m1726": {
-   "title": "Iron Man",
-   "year": 2008,
-   "type": "movie",
-   "poster": "/wyEqQ7dvnYPR0z8M8ZDW5VSvRwZ.jpg",
-   "rating": 7.7,
-   "overview": "Der Großindustrielle und Erfinder Tony Stark weiß zu leben: Als Milliardär liegen ihm die Frauen zu Füßen, er feiert Partys im Privatjet und verspielt Riesensummen im Casino, während seine Rüstungsfirma unter Obadiah …",
-   "url": "https://www.themoviedb.org/movie/1726"
-  },
   "m772": {
    "title": "Kevin – Allein in New York",
    "year": 1992,
@@ -1432,14 +1405,14 @@
    "overview": "Und wieder ist Weihnachten bei der Familie McCallister, wieder ist Ferienstimmung angesagt – diesmal soll’s ins sonnige Florida gehen. Aus den Erfahrungen des chaotischen letzten Jahres hat man gelernt; diesmal kann …",
    "url": "https://www.themoviedb.org/movie/772"
   },
-  "m634649": {
-   "title": "Spider-Man: No Way Home",
-   "year": 2021,
+  "m1726": {
+   "title": "Iron Man",
+   "year": 2008,
    "type": "movie",
-   "poster": "/iNKf4D0AzOj9GLq8ZyG3WZaqibL.jpg",
-   "rating": 7.9,
-   "overview": "Peter Parker ist demaskiert und kann sein normales Leben nicht mehr von den hohen Einsätzen als Superheld trennen. Als er Doctor Strange um Hilfe bittet, wird die Lage noch gefährlicher und er muss entdecken, was es …",
-   "url": "https://www.themoviedb.org/movie/634649"
+   "poster": "/wyEqQ7dvnYPR0z8M8ZDW5VSvRwZ.jpg",
+   "rating": 7.7,
+   "overview": "Der Großindustrielle und Erfinder Tony Stark weiß zu leben: Als Milliardär liegen ihm die Frauen zu Füßen, er feiert Partys im Privatjet und verspielt Riesensummen im Casino, während seine Rüstungsfirma unter Obadiah …",
+   "url": "https://www.themoviedb.org/movie/1726"
   },
   "m986056": {
    "title": "Thunderbolts*",
@@ -1449,6 +1422,15 @@
    "rating": 7.3,
    "overview": "Nachdem sie in eine von Valentina Allegra de Fontaine gestellte tödliche Falle geraten sind, begibt sich ein ungewöhnliches Antihelden-Team auf eine gefährliche Mission. Wird sich diese dysfunktionale Gruppe, die sich …",
    "url": "https://www.themoviedb.org/movie/986056"
+  },
+  "m634649": {
+   "title": "Spider-Man: No Way Home",
+   "year": 2021,
+   "type": "movie",
+   "poster": "/iNKf4D0AzOj9GLq8ZyG3WZaqibL.jpg",
+   "rating": 7.9,
+   "overview": "Peter Parker ist demaskiert und kann sein normales Leben nicht mehr von den hohen Einsätzen als Superheld trennen. Als er Doctor Strange um Hilfe bittet, wird die Lage noch gefährlicher und er muss entdecken, was es …",
+   "url": "https://www.themoviedb.org/movie/634649"
   },
   "m99861": {
    "title": "Avengers: Age of Ultron",
@@ -1612,15 +1594,6 @@
    "overview": "Im Zentrum von „Bob's Burgers“, der neuen animierten Comedy, steht Bob, der Betreiber eines mehr schlecht als recht laufenden Restaurants. Seine Frau steht stets unter Hochspannung und macht ihm ebenso wie die trägen …",
    "url": "https://www.themoviedb.org/tv/32726"
   },
-  "t1877": {
-   "title": "Phineas und Ferb",
-   "year": 2007,
-   "type": "tv",
-   "poster": "/tYbupI7MhsGc2HZS62m7uJh9BPw.jpg",
-   "rating": 7.9,
-   "overview": "Die Stiefbrüder Phineas und Ferb sind fest entschlossen, an jedem Tag ihrer Sommerferien ein anderes aufregendes Abenteuer zu erleben. Deshalb denken sich die beiden jede Menge \"phinomenal-ferbastische\" Dinge aus …",
-   "url": "https://www.themoviedb.org/tv/1877"
-  },
   "t14509": {
    "title": "In aller Freundschaft",
    "year": 1998,
@@ -1629,6 +1602,15 @@
    "rating": 5.6,
    "overview": "Geschichten rund um die Belegschaft des fiktiven Krankenhauses Sachsenklinik in Leipzig.",
    "url": "https://www.themoviedb.org/tv/14509"
+  },
+  "t1877": {
+   "title": "Phineas und Ferb",
+   "year": 2007,
+   "type": "tv",
+   "poster": "/tYbupI7MhsGc2HZS62m7uJh9BPw.jpg",
+   "rating": 7.9,
+   "overview": "Die Stiefbrüder Phineas und Ferb sind fest entschlossen, an jedem Tag ihrer Sommerferien ein anderes aufregendes Abenteuer zu erleben. Deshalb denken sich die beiden jede Menge \"phinomenal-ferbastische\" Dinge aus …",
+   "url": "https://www.themoviedb.org/tv/1877"
   },
   "t65334": {
    "title": "Miraculous - Geschichten von Ladybug und Cat Noir",
@@ -1666,15 +1648,6 @@
    "overview": "Als der glücklose Tagträumer Larry Daley einen Job als Nachwächter im naturhistorischen Museum annimmt, graust es ihm vor der todlangweiligen Aufgabe. Eines Tages entwickeln die Exponate jedoch ein Eigenleben und so …",
    "url": "https://www.themoviedb.org/movie/1593"
   },
-  "m607": {
-   "title": "Men in Black",
-   "year": 1997,
-   "type": "movie",
-   "poster": "/ebkJnaXRREQEzd3yMKuEDC827We.jpg",
-   "rating": 7.2,
-   "overview": "Nur die Men In Black kennen das bestgehütete Geheimnis der Welt: auf der Erde wimmelt es von Aliens! Außerirdische der unterschiedlichsten Art haben sich, als Menschen getarnt, auf dem Planeten breitgemacht. Einige …",
-   "url": "https://www.themoviedb.org/movie/607"
-  },
   "m333339": {
    "title": "Ready Player One",
    "year": 2018,
@@ -1684,14 +1657,14 @@
    "overview": "Im Jahr 2045 steht die ökologisch ausgebeutete Welt am Rande des endgültigen Zusammenbruchs. Doch die Menschen finden Erlösung in dem gigantischen virtuellen Universum Oasis, das der geniale James Halliday entwickelt …",
    "url": "https://www.themoviedb.org/movie/333339"
   },
-  "m1280115": {
-   "title": "Warrior Kid",
-   "year": 2026,
+  "m607": {
+   "title": "Men in Black",
+   "year": 1997,
    "type": "movie",
-   "poster": "/6ScNEQMEx9wZ0PIoRDldvzjm1jJ.jpg",
-   "rating": 7.8,
-   "overview": "Jake ist ein verletzter Navy SEAL, der Mentor seines schüchternen und sich schwer tuenden Neffen Marc wird. Mit Prinzipien aus seinem Militärtraining hilft Jake Marc, ein Warrior Kid zu werden, als dieser auf die …",
-   "url": "https://www.themoviedb.org/movie/1280115"
+   "poster": "/ebkJnaXRREQEzd3yMKuEDC827We.jpg",
+   "rating": 7.2,
+   "overview": "Nur die Men In Black kennen das bestgehütete Geheimnis der Welt: auf der Erde wimmelt es von Aliens! Außerirdische der unterschiedlichsten Art haben sich, als Menschen getarnt, auf dem Planeten breitgemacht. Einige …",
+   "url": "https://www.themoviedb.org/movie/607"
   },
   "m950396": {
    "title": "The Gorge",
@@ -1702,6 +1675,15 @@
    "overview": "Während eine Elite-Agentin und ihr Kontrahent die gegenüberliegenden Seiten einer rätselhaften Schlucht bewachen, entsteht eine unerwartete Verbindung. Als sich eine dunkle Macht zwischen ihnen erhebt, müssen sie ihre …",
    "url": "https://www.themoviedb.org/movie/950396"
   },
+  "m1280115": {
+   "title": "Warrior Kid",
+   "year": 2026,
+   "type": "movie",
+   "poster": "/6ScNEQMEx9wZ0PIoRDldvzjm1jJ.jpg",
+   "rating": 7.8,
+   "overview": "Jake ist ein verletzter Navy SEAL, der Mentor seines schüchternen und sich schwer tuenden Neffen Marc wird. Mit Prinzipien aus seinem Militärtraining hilft Jake Marc, ein Warrior Kid zu werden, als dieser auf die …",
+   "url": "https://www.themoviedb.org/movie/1280115"
+  },
   "m466420": {
    "title": "Killers of the Flower Moon",
    "year": 2023,
@@ -1710,33 +1692,6 @@
    "rating": 7.4,
    "overview": "Die USA in den 1920er Jahren: Auf dem Gebiet der Osage Nation im Bundesstaat Oklahoma wurde jede Menge Öl gefunden, weswegen die dort lebenden indigenen Völker Nordamerikas zu großem Reichtum gelangt sind. Doch auch die …",
    "url": "https://www.themoviedb.org/movie/466420"
-  },
-  "m302946": {
-   "title": "The Accountant",
-   "year": 2016,
-   "type": "movie",
-   "poster": "/jcSDyD6OAj5RMWh1M8i69hkPzgZ.jpg",
-   "rating": 7.1,
-   "overview": "Christian Wolff ist ein Mathematik-Genie, der mit Zahlen deutlich besser zurechtkommt als mit Menschen. Unter der Tarnung einer kleinstädtischen Steuerberatung arbeitet er als Buchhalter für einige der gefährlichsten …",
-   "url": "https://www.themoviedb.org/movie/302946"
-  },
-  "m10528": {
-   "title": "Sherlock Holmes",
-   "year": 2009,
-   "type": "movie",
-   "poster": "/e9kRhrDgboGcC5CIyXNtds4fLU0.jpg",
-   "rating": 7.2,
-   "overview": "Sherlock Holmes und sein Partner Dr. Watson haben es geschafft, einen der kaltblütigsten Mörder des 19. Jahrhunderts festzunehmen. Lord Blackwood hat zahlreiche Menschen auf dem Gewissen und muss dafür nun selber am …",
-   "url": "https://www.themoviedb.org/movie/10528"
-  },
-  "m1148365": {
-   "title": "Matchbox: Der Film",
-   "year": 2026,
-   "type": "movie",
-   "poster": "/fwMAJmJmTFtBN8wbgPJ2wfhnDEa.jpg",
-   "rating": 7.4,
-   "overview": "Als sich eine alte Freundesgruppe wieder trifft, nimmt ihr Wiedersehen eine wilde Wendung, als sie auf eine internationale Verschwörung stoßen – und die Welt retten müssen.",
-   "url": "https://www.themoviedb.org/movie/1148365"
   },
   "m180": {
    "title": "Minority Report",
@@ -1747,14 +1702,32 @@
    "overview": "Im Washington, D.C., des Jahres 2054 gibt es keine Morde mehr. Die Zukunft ist bekannt und Mörder werden gefasst, bevor sie ihr Verbrechen begehen können. Dafür sorgt Pre-Crime, eine Elite-Einheit der Polizei, die die …",
    "url": "https://www.themoviedb.org/movie/180"
   },
-  "m1137844": {
-   "title": "Mayday",
+  "m302946": {
+   "title": "The Accountant",
+   "year": 2016,
+   "type": "movie",
+   "poster": "/jcSDyD6OAj5RMWh1M8i69hkPzgZ.jpg",
+   "rating": 7.1,
+   "overview": "Christian Wolff ist ein Mathematik-Genie, der mit Zahlen deutlich besser zurechtkommt als mit Menschen. Unter der Tarnung einer kleinstädtischen Steuerberatung arbeitet er als Buchhalter für einige der gefährlichsten …",
+   "url": "https://www.themoviedb.org/movie/302946"
+  },
+  "m1148365": {
+   "title": "Matchbox: Der Film",
    "year": 2026,
    "type": "movie",
-   "poster": "/bRlIaMbAmye8kyOTQFpS8HYEmSY.jpg",
-   "rating": 7.7,
-   "overview": "Auf dem Höhepunkt des Kalten Krieges gerät US-Navy-Pilot Lieutenant Troy „Assassin“ Kelly während einer streng geheimen Mission über russischem Gebiet hinter die feindlichen Linien. Dort trifft er auf den ehemaligen …",
-   "url": "https://www.themoviedb.org/movie/1137844"
+   "poster": "/fwMAJmJmTFtBN8wbgPJ2wfhnDEa.jpg",
+   "rating": 7.4,
+   "overview": "Als sich eine alte Freundesgruppe wieder trifft, nimmt ihr Wiedersehen eine wilde Wendung, als sie auf eine internationale Verschwörung stoßen – und die Welt retten müssen.",
+   "url": "https://www.themoviedb.org/movie/1148365"
+  },
+  "m10528": {
+   "title": "Sherlock Holmes",
+   "year": 2009,
+   "type": "movie",
+   "poster": "/e9kRhrDgboGcC5CIyXNtds4fLU0.jpg",
+   "rating": 7.2,
+   "overview": "Sherlock Holmes und sein Partner Dr. Watson haben es geschafft, einen der kaltblütigsten Mörder des 19. Jahrhunderts festzunehmen. Lord Blackwood hat zahlreiche Menschen auf dem Gewissen und muss dafür nun selber am …",
+   "url": "https://www.themoviedb.org/movie/10528"
   },
   "m13187": {
    "title": "Die Peanuts – Fröhliche Weihnachten",
@@ -1774,6 +1747,15 @@
    "overview": "Dan Morgan ist vieles: Hingebungsvoller Ehemann, liebender Vater und sehr erfolgreicher Autoverkäufer. Er ist aber auch ein ehemaliger Attentäter. Als ihn seine Vergangenheit einholt, ist er gezwungen, seine völlig …",
    "url": "https://www.themoviedb.org/movie/1029575"
   },
+  "m1137844": {
+   "title": "Mayday",
+   "year": 2026,
+   "type": "movie",
+   "poster": "/bRlIaMbAmye8kyOTQFpS8HYEmSY.jpg",
+   "rating": 7.7,
+   "overview": "Auf dem Höhepunkt des Kalten Krieges gerät US-Navy-Pilot Lieutenant Troy „Assassin“ Kelly während einer streng geheimen Mission über russischem Gebiet hinter die feindlichen Linien. Dort trifft er auf den ehemaligen …",
+   "url": "https://www.themoviedb.org/movie/1137844"
+  },
   "m18240": {
    "title": "Selbst ist die Braut",
    "year": 2009,
@@ -1783,15 +1765,6 @@
    "overview": "Die erfolgreiche Lektorin Margaret Tate macht es ihrer Umwelt nicht leicht. Vor allem ihr junger Assistent Andrew Paxton hat unter ihrer Ungeduld und ihren übertriebenen Ansprüchen zu leiden. Doch dann läuft das …",
    "url": "https://www.themoviedb.org/movie/18240"
   },
-  "m1288069": {
-   "title": "Tenzing",
-   "year": 2026,
-   "type": "movie",
-   "poster": "/vGFGGasYRflSerFShN5aZ2cueUp.jpg",
-   "rating": 8.1,
-   "overview": "Ein zu allem entschlossener Mann begibt sich auf eine lebensgefährliche Expedition und stellt sich scheinbar unüberwindbaren Hindernissen, um als erster Mensch den Gipfel des Mount Everest zu erreichen.",
-   "url": "https://www.themoviedb.org/movie/1288069"
-  },
   "m753342": {
    "title": "Napoleon",
    "year": 2023,
@@ -1800,6 +1773,15 @@
    "rating": 6.3,
    "overview": "Ein persönlicher Einblick in das Leben und den schnellen Aufstieg des französischen Heerführers zum Kaiser. Die Geschichte wird mit Blick auf die ungesunde, instabile Beziehung von Napoleon zu seiner Frau und einzigen …",
    "url": "https://www.themoviedb.org/movie/753342"
+  },
+  "m1288069": {
+   "title": "Tenzing",
+   "year": 2026,
+   "type": "movie",
+   "poster": "/vGFGGasYRflSerFShN5aZ2cueUp.jpg",
+   "rating": 8.1,
+   "overview": "Ein zu allem entschlossener Mann begibt sich auf eine lebensgefährliche Expedition und stellt sich scheinbar unüberwindbaren Hindernissen, um als erster Mensch den Gipfel des Mount Everest zu erreichen.",
+   "url": "https://www.themoviedb.org/movie/1288069"
   },
   "m11631": {
    "title": "Mamma Mia!",
@@ -1855,15 +1837,6 @@
    "overview": "Als ein totgeglaubtes Opfer des berüchtigten Serienmörders Jurek Walter unerwartet lebend aufgefunden wird, beginnt für Detective Jonah Lynn ein Wettlauf gegen die Zeit, denn eine Person wird immer noch vermisst …",
    "url": "https://www.themoviedb.org/tv/292741"
   },
-  "t87917": {
-   "title": "For All Mankind",
-   "year": 2019,
-   "type": "tv",
-   "poster": "/JP3DItWMbrrLiKR5AYUfpsNf2b.jpg",
-   "rating": 7.7,
-   "overview": "In einer alternativen Weltgeschichte, in der das globale Wettrennen ums Weltall nie zu Ende gegangen ist, steht das riskante Leben von NASA-Astronauten und deren Familien im Mittelpunkt.",
-   "url": "https://www.themoviedb.org/tv/87917"
-  },
   "t95396": {
    "title": "Severance",
    "year": 2022,
@@ -1872,6 +1845,15 @@
    "rating": 8.4,
    "overview": "Mark ist der Leiter eines Büroteams, dessen Mitglieder nach einem chirurgischen Eingriff ihre jeweiligen Erinnerungen an Arbeitswelt und Privatleben nicht mehr miteinander verknüpfen können. Als ein mysteriöser Kollege …",
    "url": "https://www.themoviedb.org/tv/95396"
+  },
+  "t87917": {
+   "title": "For All Mankind",
+   "year": 2019,
+   "type": "tv",
+   "poster": "/JP3DItWMbrrLiKR5AYUfpsNf2b.jpg",
+   "rating": 7.7,
+   "overview": "In einer alternativen Weltgeschichte, in der das globale Wettrennen ums Weltall nie zu Ende gegangen ist, steht das riskante Leben von NASA-Astronauten und deren Familien im Mittelpunkt.",
+   "url": "https://www.themoviedb.org/tv/87917"
   },
   "t248830": {
    "title": "Stick",
@@ -1891,6 +1873,15 @@
    "overview": "Schonungslos ehrlich blickt die Dramaserie hinter die Kulissen des Frühstücksfernsehens und zeigt die Arbeitswelt der Menschen, die Amerika beim Aufwachen helfen.",
    "url": "https://www.themoviedb.org/tv/90282"
   },
+  "t270476": {
+   "title": "Widow's Bay",
+   "year": 2026,
+   "type": "tv",
+   "poster": "/ySJZ0LIAX9SbuimS4XbvM3A5bdr.jpg",
+   "rating": 8,
+   "overview": "Warnungen vor einem Fluch halten den Bürgermeister einer Kleinstadt in Neuengland nicht davon ab, den Ort zum Touristen-Hotspot zu machen.",
+   "url": "https://www.themoviedb.org/tv/270476"
+  },
   "t254630": {
    "title": "12 12 12",
    "year": 2026,
@@ -1909,15 +1900,6 @@
    "overview": "Eine Gruppe Ausgestoßener wagt den monumentalen Versuch, die menschliche Zivilisation inmitten des Untergangs des Galactic Empire zu retten und neu aufzubauen.",
    "url": "https://www.themoviedb.org/tv/93740"
   },
-  "t277439": {
-   "title": "Kap der Angst",
-   "year": 2026,
-   "type": "tv",
-   "poster": "/obJMYXDU4HEe3BRjXBgYwNp4z3G.jpg",
-   "rating": 7.1,
-   "overview": "Für ein glücklich verheiratetes Anwaltspaar braut sich ein Sturm zusammen, als ein berüchtigter Mörder aus ihrer Vergangenheit aus dem Gefängnis kommt.",
-   "url": "https://www.themoviedb.org/tv/277439"
-  },
   "t136311": {
    "title": "Shrinking",
    "year": 2023,
@@ -1927,23 +1909,14 @@
    "overview": "Jimmy hat damit zu kämpfen, den Verlust seiner Frau zu betrauern und gleichzeitig Vater, Freund und Therapeut zu sein. Er beschließt, mit allen, die ihm über den Weg laufen, einen neuen Ansatz auszuprobieren …",
    "url": "https://www.themoviedb.org/tv/136311"
   },
-  "t270476": {
-   "title": "Widow's Bay",
+  "t277439": {
+   "title": "Kap der Angst",
    "year": 2026,
    "type": "tv",
-   "poster": "/ySJZ0LIAX9SbuimS4XbvM3A5bdr.jpg",
-   "rating": 8,
-   "overview": "Warnungen vor einem Fluch halten den Bürgermeister einer Kleinstadt in Neuengland nicht davon ab, den Ort zum Touristen-Hotspot zu machen.",
-   "url": "https://www.themoviedb.org/tv/270476"
-  },
-  "t80752": {
-   "title": "See - Reich der Blinden",
-   "year": 2019,
-   "type": "tv",
-   "poster": "/bXTt8HIilbTA5NDr13zqObJ4teP.jpg",
-   "rating": 8.1,
-   "overview": "Weit in einer dystopischen Zukunft hat die Menschheit ihr Augenlicht verloren - und muss als Gesellschaft neue Wege finden, um zu interagieren, zu bauen, zu jagen und zu überleben. All das wird herausgefordert, als eine …",
-   "url": "https://www.themoviedb.org/tv/80752"
+   "poster": "/obJMYXDU4HEe3BRjXBgYwNp4z3G.jpg",
+   "rating": 7.1,
+   "overview": "Für ein glücklich verheiratetes Anwaltspaar braut sich ein Sturm zusammen, als ein berüchtigter Mörder aus ihrer Vergangenheit aus dem Gefängnis kommt.",
+   "url": "https://www.themoviedb.org/tv/277439"
   },
   "t127235": {
    "title": "Infiltration",
@@ -1963,6 +1936,15 @@
    "overview": "Ein schockierendes Geheimnis erschüttert Cate, die zu den Überlebenden des Angriffs von Godzilla auf San Francisco gehört. Inmitten wahrhaft monströser Bedrohungen begibt sie sich auf eine abenteuerliche …",
    "url": "https://www.themoviedb.org/tv/202411"
   },
+  "t80752": {
+   "title": "See - Reich der Blinden",
+   "year": 2019,
+   "type": "tv",
+   "poster": "/bXTt8HIilbTA5NDr13zqObJ4teP.jpg",
+   "rating": 8.1,
+   "overview": "Weit in einer dystopischen Zukunft hat die Menschheit ihr Augenlicht verloren - und muss als Gesellschaft neue Wege finden, um zu interagieren, zu bauen, zu jagen und zu überleben. All das wird herausgefordert, als eine …",
+   "url": "https://www.themoviedb.org/tv/80752"
+  },
   "t94951": {
    "title": "Mythic Quest",
    "year": 2020,
@@ -1981,14 +1963,14 @@
    "overview": "Jason Dessen wird in eine alternative Version seines Lebens entführt. Um zu seiner echten Familie zurückzukehren, begibt er sich auf eine beklemmende Reise, um sie vor dem furchterregendsten Feind überhaupt zu retten …",
    "url": "https://www.themoviedb.org/tv/196322"
   },
-  "t241609": {
-   "title": "Your Friends & Neighbors",
-   "year": 2025,
+  "t2957": {
+   "title": "Die Fraggles",
+   "year": 1983,
    "type": "tv",
-   "poster": "/8ZZkBJEdHl5WdWuv9fqQzjBAVea.jpg",
-   "rating": 7.7,
-   "overview": "Als sich ein Finanzmogul plötzlich ohne Frau und Job im Leben wiederfindet, beginnt er damit seine wohlhabenden Nachbarn zu bestehlen, um sich über Wasser zu halten. Erst gibt ihm das Ganze einen seltsamen Kick - doch …",
-   "url": "https://www.themoviedb.org/tv/241609"
+   "poster": "/1JnfwQ9m3Krejpok0ZzDNdnm8he.jpg",
+   "rating": 7.3,
+   "overview": "Die geheimnisvolle Welt der Fraggles, ein Völkchen wuscheliger Geschöpfe, ist ein Phantasieland voller Abenteuer. Sie leben im Haus eines verschrobenen Erfinders und Bastlers namens Doc. Ständig sitzt er über …",
+   "url": "https://www.themoviedb.org/tv/2957"
   },
   "m335": {
    "title": "Spiel mir das Lied vom Tod",
@@ -1998,6 +1980,15 @@
    "rating": 8.3,
    "overview": "Während die Eisenbahnbauer auf ihrem Weg zum Meer unaufhaltsam durch die Wüste Arizonas marschieren, kommt Jill in der kleinen Stadt Flagstone an, um ein neues Leben zu beginnen.",
    "url": "https://www.themoviedb.org/movie/335"
+  },
+  "m9778": {
+   "title": "Weil es Dich gibt",
+   "year": 2001,
+   "type": "movie",
+   "poster": "/pujaCQSTd60NAmMW0uO9r5m8JP2.jpg",
+   "rating": 7,
+   "overview": "In einer magischen Nacht trafen sich Jonathan und Sara, gerade Mitte Zwanzig. Es war Liebe auf den ersten Blick. Doch Sara glaubte an die Vorbestimmung. Sie würde ihm nur Zutritt zu ihrem Herzen gewähren, wenn alle …",
+   "url": "https://www.themoviedb.org/movie/9778"
   },
   "m660120": {
    "title": "Der schlimmste Mensch der Welt",
@@ -2026,24 +2017,6 @@
    "overview": "Leichtes Spiel und eine sorgenfreie Zukunft glauben der Buchhalter Hank, sein tumber Bruder Jacob und dessen Freund Lou zu haben, als sie in einem Flugzeugwrack über vier Millionen Dollar finden. Doch das erweist sich …",
    "url": "https://www.themoviedb.org/movie/10223"
   },
-  "m5143": {
-   "title": "Hannah und ihre Schwestern",
-   "year": 1986,
-   "type": "movie",
-   "poster": "/woU92K9Ndq6vI38EtDTTXDPfuDC.jpg",
-   "rating": 7.4,
-   "overview": "Eigentlich könnte man das Leben Hannahs als perfekt bezeichen: Im Gegensatz zu ihren beiden Schwestern hat sie es geschafft, eine funktionierende Familie aufzubauen. Diese beginnt jedoch zu zerbröckeln, als ihr Gatte …",
-   "url": "https://www.themoviedb.org/movie/5143"
-  },
-  "m9589": {
-   "title": "Christiane F. - Wir Kinder vom Bahnhof Zoo",
-   "year": 1981,
-   "type": "movie",
-   "poster": "/497I3rEvkmLx0ZTLFKlvEZxNzag.jpg",
-   "rating": 7.4,
-   "overview": "Vom Hasch kam sie zum Heroin. Die Sucht zwang sie auf den Strich zu gehen. Sie erlebte den Himmel und sie erlebte die Hölle. Christiane F.. Mit 14 Jahren hatte sie schon alles durchgemacht, was in der Szene los war. Mit …",
-   "url": "https://www.themoviedb.org/movie/9589"
-  },
   "m8703": {
    "title": "Drei Haselnüsse für Aschenbrödel",
    "year": 1973,
@@ -2053,14 +2026,14 @@
    "overview": "Seit dem Tod ihres Vaters, lebt das hübsche und liebenswerte Aschenbrödel im Hause seiner raffgierigen und habsüchtigen Stiefmutter und führt hier das Leben einer einfachen Magd. Eine arbeitsreiche Woche folgt für das …",
    "url": "https://www.themoviedb.org/movie/8703"
   },
-  "m1640225": {
-   "title": "Immer wieder Weihnachten",
-   "year": 2026,
+  "m5143": {
+   "title": "Hannah und ihre Schwestern",
+   "year": 1986,
    "type": "movie",
-   "poster": "/8pDSlLhEoNoZ2CjDlRpYhsMoI9e.jpg",
-   "rating": 6.5,
-   "overview": "Alle Jahre wieder bringt der Weihnachtsbus seine Reisenden in die winterlichen bayerischen Berge. Bei der Abfahrt in Berlin lernen sich Lisa und Micha kennen. Sie: Busfahrerin mit trockenem Humor. Er: frisch getrennt …",
-   "url": "https://www.themoviedb.org/movie/1640225"
+   "poster": "/woU92K9Ndq6vI38EtDTTXDPfuDC.jpg",
+   "rating": 7.4,
+   "overview": "Eigentlich könnte man das Leben Hannahs als perfekt bezeichen: Im Gegensatz zu ihren beiden Schwestern hat sie es geschafft, eine funktionierende Familie aufzubauen. Diese beginnt jedoch zu zerbröckeln, als ihr Gatte …",
+   "url": "https://www.themoviedb.org/movie/5143"
   },
   "m455": {
    "title": "Kick It Like Beckham",
@@ -2071,6 +2044,15 @@
    "overview": "Die 18-jährige Jess Bhamra, ebenso hübsche wie selbstbewusste Tochter indischer Einwanderer, will englische Fußball-Nationalspielerin werden. Wie ihr großes Vorbild David Beckham von Manchester United. Ihre Mutter, eine …",
    "url": "https://www.themoviedb.org/movie/455"
   },
+  "m9589": {
+   "title": "Christiane F. - Wir Kinder vom Bahnhof Zoo",
+   "year": 1981,
+   "type": "movie",
+   "poster": "/497I3rEvkmLx0ZTLFKlvEZxNzag.jpg",
+   "rating": 7.4,
+   "overview": "Vom Hasch kam sie zum Heroin. Die Sucht zwang sie auf den Strich zu gehen. Sie erlebte den Himmel und sie erlebte die Hölle. Christiane F.. Mit 14 Jahren hatte sie schon alles durchgemacht, was in der Szene los war. Mit …",
+   "url": "https://www.themoviedb.org/movie/9589"
+  },
   "m38602": {
    "title": "Der kleine Lord",
    "year": 1980,
@@ -2080,6 +2062,15 @@
    "overview": "Der siebenjährige Cedric Errol lebt mit seiner amerikanischen Mutter in sehr bescheidenen Verhältnissen. Eines Tages taucht ein Mann auf und erklärt, dass Cedric der einzige Erbe des Titels und Vermögens seines …",
    "url": "https://www.themoviedb.org/movie/38602"
   },
+  "m1640225": {
+   "title": "Immer wieder Weihnachten",
+   "year": 2026,
+   "type": "movie",
+   "poster": "/8pDSlLhEoNoZ2CjDlRpYhsMoI9e.jpg",
+   "rating": 6.5,
+   "overview": "Alle Jahre wieder bringt der Weihnachtsbus seine Reisenden in die winterlichen bayerischen Berge. Bei der Abfahrt in Berlin lernen sich Lisa und Micha kennen. Sie: Busfahrerin mit trockenem Humor. Er: frisch getrennt …",
+   "url": "https://www.themoviedb.org/movie/1640225"
+  },
   "m1801393": {
    "title": "Prange 2 - Man ist ja jetzt Paar",
    "year": 2026,
@@ -2088,6 +2079,24 @@
    "rating": 5.5,
    "overview": "Ein halbes Jahr ist vergangen, seit der Barmbeker Grummel Ralf Prange seiner Traumfrau Dörte seine Liebe gestanden hat. Eigentlich sollte jetzt alles gut sein, doch Leben und Liebe sind komplizierter als erhofft. Eine …",
    "url": "https://www.themoviedb.org/movie/1801393"
+  },
+  "m276905": {
+   "title": "Norm - König der Arktis",
+   "year": 2016,
+   "type": "movie",
+   "poster": "/5zkflkZcQG3CJmIjSpB3TVUJHKV.jpg",
+   "rating": 4.7,
+   "overview": "Der gutmütige Eisbär Norm genießt sein Leben in der Ruhe der frostigen Arktis. Doch immer mehr amerikanischen Touristen legen mit riesigen Kreuzfahrt-Schiffen in den kühlen Gefilden an und stören den Frieden der Elche …",
+   "url": "https://www.themoviedb.org/movie/276905"
+  },
+  "m1726185": {
+   "title": "Steirerbiest",
+   "year": 2026,
+   "type": "movie",
+   "poster": "/iGgVjeK0F5RWsl1FakQHOal2rKK.jpg",
+   "rating": 6.7,
+   "overview": "Als ein junger Mann nachts von der Straße abkommt und in ein Maisfeld fährt, steht schnell fest, dass er nicht durch den Unfall ums Leben kam, sondern durch eine tiefe Stichwunde im Oberschenkel.",
+   "url": "https://www.themoviedb.org/movie/1726185"
   },
   "m10986": {
    "title": "Der gezähmte Widerspenstige",
@@ -2107,15 +2116,6 @@
    "overview": "Cécile, Sonia und Elise sind schon seit ihrer Kindheit miteinander befreundet. Gemeinsam fahren sie zur Côte d'Azur, um dort ein Haus auszuräumen und zu verkaufen. Am Strand begegnet das Trio den drei jungen Männern …",
    "url": "https://www.themoviedb.org/movie/499726"
   },
-  "m1726185": {
-   "title": "Steirerbiest",
-   "year": 2026,
-   "type": "movie",
-   "poster": "/iGgVjeK0F5RWsl1FakQHOal2rKK.jpg",
-   "rating": 6.7,
-   "overview": "Als ein junger Mann nachts von der Straße abkommt und in ein Maisfeld fährt, steht schnell fest, dass er nicht durch den Unfall ums Leben kam, sondern durch eine tiefe Stichwunde im Oberschenkel.",
-   "url": "https://www.themoviedb.org/movie/1726185"
-  },
   "m43194": {
    "title": "Die Fahrten des Odysseus",
    "year": 1954,
@@ -2124,33 +2124,6 @@
    "rating": 6.6,
    "overview": "Der Trick mit dem hölzernen Pferd hat der Stadt Troja den Untergang beschert. Doch die Götter zürnen dem listenreichen Odysseus. Er und seine Gefährten werden dazu verdammt, über die Weltmeere zu irren. Sie kämpfen …",
    "url": "https://www.themoviedb.org/movie/43194"
-  },
-  "m22201": {
-   "title": "Zwei rechnen ab",
-   "year": 1957,
-   "type": "movie",
-   "poster": "/rxFRX4JWUXkZqlEtDr3dS8V4kZY.jpg",
-   "rating": 7,
-   "overview": "Gesetzeshüter Wyatt Earp und Revolverheld John “Doc” Holliday stehen in der Stadt Tombstone ihrem bislang größten Widersacher gegenüber, Ike Clanton und seiner gnadenlosen Bande. Es dauert nicht lange, bis aus der …",
-   "url": "https://www.themoviedb.org/movie/22201"
-  },
-  "m276905": {
-   "title": "Norm - König der Arktis",
-   "year": 2016,
-   "type": "movie",
-   "poster": "/5zkflkZcQG3CJmIjSpB3TVUJHKV.jpg",
-   "rating": 4.7,
-   "overview": "Der gutmütige Eisbär Norm genießt sein Leben in der Ruhe der frostigen Arktis. Doch immer mehr amerikanischen Touristen legen mit riesigen Kreuzfahrt-Schiffen in den kühlen Gefilden an und stören den Frieden der Elche …",
-   "url": "https://www.themoviedb.org/movie/276905"
-  },
-  "m1073": {
-   "title": "Arlington Road",
-   "year": 1999,
-   "type": "movie",
-   "poster": "/3luGsMtaoZ5uLtSlCi8Tr7PDbzk.jpg",
-   "rating": 7,
-   "overview": "Michael Faraday führt ein mehr oder weniger beschauliches Leben in einem Vorort von Washington. Umgeben von “normalen” Menschen und netten Nachbarn. Einer davon ist Oliver Lang. Aber irgendwann kommen Michael Zweifel an …",
-   "url": "https://www.themoviedb.org/movie/1073"
   },
   "m264656": {
    "title": "The Homesman",
@@ -2161,14 +2134,23 @@
    "overview": "Im Nebraska des 19. Jahrhunderts lebt die alleinstehende und gottesfürchtige Siedlerin Mary Bee Cuddy in einer kleinen Grenzstadt umgeben von den endlosen Weiten der Prärie. Das Leben ist hart, der Kampf mit den …",
    "url": "https://www.themoviedb.org/movie/264656"
   },
-  "m1393151": {
-   "title": "Ein Nobody gegen Putin",
-   "year": 2025,
+  "m22201": {
+   "title": "Zwei rechnen ab",
+   "year": 1957,
    "type": "movie",
-   "poster": "/1ANkiHxDk1Tbou4Qma9ECAPZbCF.jpg",
-   "rating": 7.3,
-   "overview": "Während Russland seine groß angelegte Invasion der Ukraine startet, werden Grundschulen im gesamten Hinterland Russlands zu Rekrutierungsstätten für den Krieg umfunktioniert. Angesichts des ethischen Dilemmas, in einem …",
-   "url": "https://www.themoviedb.org/movie/1393151"
+   "poster": "/rxFRX4JWUXkZqlEtDr3dS8V4kZY.jpg",
+   "rating": 7,
+   "overview": "Gesetzeshüter Wyatt Earp und Revolverheld John “Doc” Holliday stehen in der Stadt Tombstone ihrem bislang größten Widersacher gegenüber, Ike Clanton und seiner gnadenlosen Bande. Es dauert nicht lange, bis aus der …",
+   "url": "https://www.themoviedb.org/movie/22201"
+  },
+  "m79384": {
+   "title": "O Palmenbaum",
+   "year": 2000,
+   "type": "movie",
+   "poster": "/nb6eKpUUfherDZiFaQ2aQS5QOJa.jpg",
+   "rating": 6.2,
+   "overview": "Anfang Dezember, Wien: Nach den Turbulenzen des Vorjahres haben sich Kati und Jonas dazu durchgerungen, dieses Jahr dem Weihnachtstrubel definitiv zu entfliehen. Bei dem nachgeholten Urlaub auf Mauritius soll auch …",
+   "url": "https://www.themoviedb.org/movie/79384"
   },
   "t12786": {
    "title": "Murdoch Mysteries",
@@ -2188,15 +2170,6 @@
    "overview": "Er ist klein und liebt seinen Schnurrbart. Er ist Belgier und hasst es, für einen Franzosen gehalten zu werden. Er verabscheut physische Gewalt und setzt immer auf seine kleinen grauen Zellen: Meisterdetektiv Hercule …",
    "url": "https://www.themoviedb.org/tv/790"
   },
-  "t63613": {
-   "title": "In aller Freundschaft - Die jungen Ärzte",
-   "year": 2015,
-   "type": "tv",
-   "poster": "/mNGHuwsxs6KlwymfgOdPKisfBBe.jpg",
-   "rating": 6.8,
-   "overview": "Im Mittelpunkt der Geschichten steht ein junges Ärzteteam um den Oberarzt Dr. Niklas Ahrend im Johannes-Thal-Klinikum in Erfurt",
-   "url": "https://www.themoviedb.org/tv/63613"
-  },
   "t40758": {
    "title": "Großstadtrevier",
    "year": 1986,
@@ -2205,6 +2178,15 @@
    "rating": 5.9,
    "overview": "Die Polizisten des 14. Reviers in Sankt Pauli setzen sich täglich mit verschiedensten Delikten auseinander. Dabei beschäftigen sie sich sowohl mit kleinen Delikten wie Diebstahl als auch mit Fällen von Drogen, Gewalt …",
    "url": "https://www.themoviedb.org/tv/40758"
+  },
+  "t63613": {
+   "title": "In aller Freundschaft - Die jungen Ärzte",
+   "year": 2015,
+   "type": "tv",
+   "poster": "/mNGHuwsxs6KlwymfgOdPKisfBBe.jpg",
+   "rating": 6.8,
+   "overview": "Im Mittelpunkt der Geschichten steht ein junges Ärzteteam um den Oberarzt Dr. Niklas Ahrend im Johannes-Thal-Klinikum in Erfurt",
+   "url": "https://www.themoviedb.org/tv/63613"
   },
   "t19885": {
    "title": "Sherlock",
@@ -2224,15 +2206,6 @@
    "overview": "Polizeiobermeister Hubert und Staller haben sich eigentlich vorgenommen, Dienst nach Vorschrift zu machen. Doch mit schöner Regelmäßigkeit geraten sie an Fälle, die mindestens eine Nummer zu groß für sie sind. Sehr zum …",
    "url": "https://www.themoviedb.org/tv/53193"
   },
-  "t6127": {
-   "title": "Agatha Christie's Marple",
-   "year": 2004,
-   "type": "tv",
-   "poster": "/nVswrZQpqQND9TgwgbWgz18KgAo.jpg",
-   "rating": 7.8,
-   "overview": "Geraldine McEwans Verkörperung der gewitzten und intelligenten Miss Marple ist sehr gelungen. In ihrem Spiel erwacht die scharfe Beobachterin der menschlichen Natur zum Leben. Anders als ihr Kollege Poirot glaubt sie …",
-   "url": "https://www.themoviedb.org/tv/6127"
-  },
   "t108255": {
    "title": "Der Doktor und das liebe Vieh",
    "year": 2020,
@@ -2241,6 +2214,15 @@
    "rating": 8.1,
    "overview": "Das Remake des Serienklassikers entführt auf eine witzige englische Landpartie: Tierarzt James nimmt eine Stelle im idyllischen Yorkshire an - und verliert sein Herz nicht nur an niedliche Patienten.",
    "url": "https://www.themoviedb.org/tv/108255"
+  },
+  "t6127": {
+   "title": "Agatha Christie's Marple",
+   "year": 2004,
+   "type": "tv",
+   "poster": "/nVswrZQpqQND9TgwgbWgz18KgAo.jpg",
+   "rating": 7.8,
+   "overview": "Geraldine McEwans Verkörperung der gewitzten und intelligenten Miss Marple ist sehr gelungen. In ihrem Spiel erwacht die scharfe Beobachterin der menschlichen Natur zum Leben. Anders als ihr Kollege Poirot glaubt sie …",
+   "url": "https://www.themoviedb.org/tv/6127"
   },
   "t50180": {
    "title": "Heiter bis tödlich - Morden im Norden",
@@ -2278,6 +2260,15 @@
    "overview": "Das kleine, an der Nordsee gelegene Strandhotel Andersen öffnet seine Türen für die Sommersaison. Es kommen Gäste aus Kopenhagen und das Hotelpersonal arbeitet hart daran, die Besucher aus der Stadt zufriedenzustellen.",
    "url": "https://www.themoviedb.org/tv/62474"
   },
+  "t119293": {
+   "title": "Das Gipfeltreffen",
+   "year": 2020,
+   "type": "tv",
+   "poster": "/pYvW2VZSIuldjzTbOZo7Oeb6xha.jpg",
+   "rating": 7.3,
+   "overview": "Ab jetzt wird die Welt in ganz Deutschland gerettet. Der richtige Mann dafür ist Olaf Schubert. Aber wie mit allem, kann man ihn dabei nicht alleine lassen. Torsten Sträter, Johann König und Olaf Schubert sind die …",
+   "url": "https://www.themoviedb.org/tv/119293"
+  },
   "t157282": {
    "title": "Sister Boniface Mysteries",
    "year": 2022,
@@ -2286,6 +2277,24 @@
    "rating": 6.5,
    "overview": "Die Schwester Boniface aus dem Kloster Saint Vincents kocht gerne Wein, fährt ihre Vespa. Außerdem ist sie eine Expertin in forensischer Beweissicherung, weshalb sie der Polizei beim Lösen schwieriger Kriminalfälle …",
    "url": "https://www.themoviedb.org/tv/157282"
+  },
+  "t70837": {
+   "title": "Charité",
+   "year": 2017,
+   "type": "tv",
+   "poster": "/nxzbAZb4BbLt5AtYhvC0sn7ppBv.jpg",
+   "rating": 7.2,
+   "overview": "Berlin, 1888: Im Spannungsfeld zwischen bahnbrechender medizinischer Forschung und enormen gesellschaftlichen Umwälzungen ist die Charité auf dem Weg, das berühmteste Krankenhaus der Welt zu werden.",
+   "url": "https://www.themoviedb.org/tv/70837"
+  },
+  "t84971": {
+   "title": "Watzmann ermittelt",
+   "year": 2019,
+   "type": "tv",
+   "poster": "/9Gt7pmS6V9smC9ByNrES3RIG6ys.jpg",
+   "rating": 5.1,
+   "overview": "",
+   "url": "https://www.themoviedb.org/tv/84971"
   },
   "t61431": {
    "title": "Agatha Christie: Mörderische Spiele",
@@ -2296,24 +2305,6 @@
    "overview": "In der zweiten Staffel der Serie ermitteln die Journalistin Alice Avril, Kommissar Swan Laurence und die Sekretärin Marlène Leroy mit französischem Flair in klassischen Fällen der britischen Erfolgsautorin.",
    "url": "https://www.themoviedb.org/tv/61431"
   },
-  "t119293": {
-   "title": "Das Gipfeltreffen",
-   "year": 2020,
-   "type": "tv",
-   "poster": "/pYvW2VZSIuldjzTbOZo7Oeb6xha.jpg",
-   "rating": 7.3,
-   "overview": "Ab jetzt wird die Welt in ganz Deutschland gerettet. Der richtige Mann dafür ist Olaf Schubert. Aber wie mit allem, kann man ihn dabei nicht alleine lassen. Torsten Sträter, Johann König und Olaf Schubert sind die …",
-   "url": "https://www.themoviedb.org/tv/119293"
-  },
-  "t40949": {
-   "title": "Familie Dr. Kleist",
-   "year": 2004,
-   "type": "tv",
-   "poster": "/nI7BUEgH1hWYpDIr1QuQyyrThDV.jpg",
-   "rating": 6,
-   "overview": "Christian Kleist hat nach dem Unfalltod seiner Frau mit seinen Kindern Lisa und Piwi, in Eisenach bei seinem Onkel Johannes Kleist einen neuen Anfang gefunden. Mit der Schuldirektorin Marlene Holstein ist eine neue …",
-   "url": "https://www.themoviedb.org/tv/40949"
-  },
   "t125792": {
    "title": "Kurzstrecke mit Pierre M. Krause",
    "year": 2020,
@@ -2323,23 +2314,14 @@
    "overview": "Pierre M. Krause trifft Prominente und interessante Persönlichkeiten beim letzten privaten oder beruflichen Termin des Tages und begleitet sie ein Stück auf ihrem Heimweg - mal im Auto, mal zu Fuß, mal per ÖPNV.",
    "url": "https://www.themoviedb.org/tv/125792"
   },
-  "t97085": {
-   "title": "Kommissar Van der Valk",
-   "year": 2020,
+  "t40949": {
+   "title": "Familie Dr. Kleist",
+   "year": 2004,
    "type": "tv",
-   "poster": "/sei7PurhD6292IQsbsGeXG8RevF.jpg",
-   "rating": 6.4,
-   "overview": "Ein ungewöhnlicher Ermittler nimmt in der neuen Serie \"Kommissar Van der Valk\" die Arbeit auf. Titelheld in der Rolle des charismatischen Kommissars ist der britische TV-Star Marc Warren, der mit seiner kantigen …",
-   "url": "https://www.themoviedb.org/tv/97085"
-  },
-  "t70837": {
-   "title": "Charité",
-   "year": 2017,
-   "type": "tv",
-   "poster": "/nxzbAZb4BbLt5AtYhvC0sn7ppBv.jpg",
-   "rating": 7.2,
-   "overview": "Berlin, 1888: Im Spannungsfeld zwischen bahnbrechender medizinischer Forschung und enormen gesellschaftlichen Umwälzungen ist die Charité auf dem Weg, das berühmteste Krankenhaus der Welt zu werden.",
-   "url": "https://www.themoviedb.org/tv/70837"
+   "poster": "/nI7BUEgH1hWYpDIr1QuQyyrThDV.jpg",
+   "rating": 6,
+   "overview": "Christian Kleist hat nach dem Unfalltod seiner Frau mit seinen Kindern Lisa und Piwi, in Eisenach bei seinem Onkel Johannes Kleist einen neuen Anfang gefunden. Mit der Schuldirektorin Marlene Holstein ist eine neue …",
+   "url": "https://www.themoviedb.org/tv/40949"
   },
   "m36557": {
    "title": "James Bond 007 - Casino Royale",
@@ -2386,15 +2368,6 @@
    "overview": "Die russische Mafia-Gruppe Janus hat “Goldeneye”, zwei Satelliten, deren elektromagnetische Strahlen alle elektrischen Geräte im Umkreis eines anvisierten Ziels zerstören, in ihre Kontrolle gebracht. Der Chef dieser …",
    "url": "https://www.themoviedb.org/movie/710"
   },
-  "m646": {
-   "title": "James Bond 007 jagt Dr. No",
-   "year": 1962,
-   "type": "movie",
-   "poster": "/1NN9uwOnZiw4rj3drWHo0JVGZuq.jpg",
-   "rating": 7,
-   "overview": "Der mysteriöse Wissenschaftler Dr. No sabotiert von seiner geheimen Basis auf Jamaica aus das amerikanische Raumfahrtprogramm. Der Secret Service setzt seinen besten Agenten auf den Wissenschaftler an.",
-   "url": "https://www.themoviedb.org/movie/646"
-  },
   "m1597": {
    "title": "Meine Braut, ihr Vater und ich",
    "year": 2000,
@@ -2404,14 +2377,14 @@
    "overview": "Der Krankenpfleger Greg und seine Freundin Pam sind auf dem Weg nach Long Island, um ihre Eltern zu besuchen und Greg vorzustellen. Greg plant bei dieser Gelegenheit um Pams Hand anzuhalten. Doch ihr Vater Jack entpuppt …",
    "url": "https://www.themoviedb.org/movie/1597"
   },
-  "m13398": {
-   "title": "Tokyo Godfathers",
-   "year": 2003,
+  "m646": {
+   "title": "James Bond 007 jagt Dr. No",
+   "year": 1962,
    "type": "movie",
-   "poster": "/uNLYIhmiU1TfyWrZcd2zSbU16ZH.jpg",
-   "rating": 7.9,
-   "overview": "Der Alkoholiker Gin, die ehemalige Drag Queen Hana und die Ausreißerin Miyuki leben auf den Straßen Tokyos und davon, was der Müll des Nobelbezirks Shinjuku hergibt. An Heiligabend finden sie auf einer dieser …",
-   "url": "https://www.themoviedb.org/movie/13398"
+   "poster": "/1NN9uwOnZiw4rj3drWHo0JVGZuq.jpg",
+   "rating": 7,
+   "overview": "Der mysteriöse Wissenschaftler Dr. No sabotiert von seiner geheimen Basis auf Jamaica aus das amerikanische Raumfahrtprogramm. Der Secret Service setzt seinen besten Agenten auf den Wissenschaftler an.",
+   "url": "https://www.themoviedb.org/movie/646"
   },
   "m10764": {
    "title": "James Bond 007 - Ein Quantum Trost",
@@ -2440,6 +2413,24 @@
    "overview": "Basin City, genannt Sin City, ist ein düsteres Metropolis, in dem nichts und niemand wirklich sicher ist, in dem die Gewalt allgegenwärtig ist und die Schicksale sich kreuzen. Drei Geschichten aus den dunklen Winkeln …",
    "url": "https://www.themoviedb.org/movie/187"
   },
+  "m36669": {
+   "title": "James Bond 007 - Stirb an einem anderen Tag",
+   "year": 2002,
+   "type": "movie",
+   "poster": "/tAWx4Ju69rzDTMkntblMRhuCy.jpg",
+   "rating": 6,
+   "overview": "Auf der Jagd nach dem größenwahnsinnigen Schurken Gustav Graves und seinem gnadenlosen Erfüllungsgehilfen Zao reist Bond in die Höhle des Löwen bis nach Island. In einem fantastischen, vollkommen aus Eis erbauten Palast …",
+   "url": "https://www.themoviedb.org/movie/36669"
+  },
+  "m59967": {
+   "title": "Looper",
+   "year": 2012,
+   "type": "movie",
+   "poster": "/tUnwVfAfEM63UbdNSEj2D3Sz9ct.jpg",
+   "rating": 6.9,
+   "overview": "Man befindet sich im Jahre 2040: In der zukünftigen Welt von \"Looper\" sind Zeitreisen kein Problem. Allerdings sind sie gesetzlich verboten. Nichtsdestotrotz macht sich ein Verbrecher-Syndikat die Technologie zunutze …",
+   "url": "https://www.themoviedb.org/movie/59967"
+  },
   "m658": {
    "title": "James Bond 007 - Goldfinger",
    "year": 1964,
@@ -2448,24 +2439,6 @@
    "rating": 7.4,
    "overview": "Die teuerste Art zu töten. James Bond, der Superagent seiner Majestät, wird auf die Fährte eines verbrecherischen Genies gesetzt, das die Goldreserven von Fort Knox in seinen Besitz bringen will. Bonds Gegner Goldfinger …",
    "url": "https://www.themoviedb.org/movie/658"
-  },
-  "m2609": {
-   "title": "Ein Ticket für Zwei",
-   "year": 1987,
-   "type": "movie",
-   "poster": "/bPhbVppeGjY77xMlCynLWE8oZDl.jpg",
-   "rating": 7.3,
-   "overview": "Manch ein Reisender verspätet sich. Wieder andere müssen Umleitungen in Kauf nehmen. Die Unglücklichsten unter den Reisenden allerdings treffen auf Del Griffith, einem Verkäufer für Duschvorhangringe. So auch der …",
-   "url": "https://www.themoviedb.org/movie/2609"
-  },
-  "m707": {
-   "title": "James Bond 007 - Im Angesicht des Todes",
-   "year": 1985,
-   "type": "movie",
-   "poster": "/1q95oXKELFwEpqkPkNdKpY40BKN.jpg",
-   "rating": 6.3,
-   "overview": "Ein im Westen entwickelter Mikrochip, der unempfindlich gegen elektromagnetische Strahlung durch Nuklearexplosionen ist, fällt dem KGB in die Hände. James Bond soll die undichte Stelle finden. Schnell fällt sein …",
-   "url": "https://www.themoviedb.org/movie/707"
   },
   "m36643": {
    "title": "James Bond 007 - Die Welt ist nicht genug",
@@ -2476,23 +2449,32 @@
    "overview": "Im Hauptquartier des britischen Geheimdienstes kommt Öl-Multi Sir Robert King bei einem Bombenanschlag ums Leben. Agent 007 soll den Mörder entlarven und gleichzeitig Elektra, die bildhübsche Erbin des …",
    "url": "https://www.themoviedb.org/movie/36643"
   },
-  "m36669": {
-   "title": "James Bond 007 - Stirb an einem anderen Tag",
-   "year": 2002,
+  "m707": {
+   "title": "James Bond 007 - Im Angesicht des Todes",
+   "year": 1985,
    "type": "movie",
-   "poster": "/tAWx4Ju69rzDTMkntblMRhuCy.jpg",
-   "rating": 6,
-   "overview": "Auf der Jagd nach dem größenwahnsinnigen Schurken Gustav Graves und seinem gnadenlosen Erfüllungsgehilfen Zao reist Bond in die Höhle des Löwen bis nach Island. In einem fantastischen, vollkommen aus Eis erbauten Palast …",
-   "url": "https://www.themoviedb.org/movie/36669"
+   "poster": "/1q95oXKELFwEpqkPkNdKpY40BKN.jpg",
+   "rating": 6.3,
+   "overview": "Ein im Westen entwickelter Mikrochip, der unempfindlich gegen elektromagnetische Strahlung durch Nuklearexplosionen ist, fällt dem KGB in die Hände. James Bond soll die undichte Stelle finden. Schnell fällt sein …",
+   "url": "https://www.themoviedb.org/movie/707"
   },
-  "m714": {
-   "title": "James Bond 007 - Der Morgen stirbt nie",
-   "year": 1997,
+  "m668": {
+   "title": "James Bond 007 - Im Geheimdienst Ihrer Majestät",
+   "year": 1969,
    "type": "movie",
-   "poster": "/tDfR8AXJO1MglZm1o1BewO22Y7u.jpg",
+   "poster": "/6DBLzErXDrPSqUEXSUDk0IQslLv.jpg",
+   "rating": 6.6,
+   "overview": "Im Urlaub kann James Bond die junge Tracy Draco gerade noch davon abbringen, sich umzubringen. Ihr Vater, ein mächtiger Gangsterboss macht daraufhin 007 ein Angebot. Er erhält wichtige Informationen über seinen Erzfeind …",
+   "url": "https://www.themoviedb.org/movie/668"
+  },
+  "m709": {
+   "title": "James Bond 007 - Lizenz zum Töten",
+   "year": 1989,
+   "type": "movie",
+   "poster": "/rTGkZ0E69mmBCKVZpNSONlRBA6I.jpg",
    "rating": 6.4,
-   "overview": "Der britische Medienmogul Carver will durch Manipulation und Intrigen England in einen Krieg mit China stürzen, denn schlechte Nachrichten bringen Geld. Nur James Bond kann ihn davon abhalten, durch seine Medienpräsenz …",
-   "url": "https://www.themoviedb.org/movie/714"
+   "overview": "James Bond und sein amerikanischer Kollege Felix Leiter verhaften den Drogenbaron Sanchez. Als diesem die Flucht gelingt, rächt er sich auf furchtbare Weise an Leiter und seiner Frau. Bond kennt nur noch ein Ziel: Rache.",
+   "url": "https://www.themoviedb.org/movie/709"
   },
   "m699": {
    "title": "James Bond 007 - In tödlicher Mission",
@@ -2503,23 +2485,23 @@
    "overview": "Ein als Fischkutter getarntes Spionageschiff der Engländer sinkt im ionischen Meer. An Bord befindet sich ein strenggeheimes Steuer- und Verschlüsselungsgerät ATAC. In feindlichen Händen könnte es zum Abschuss von …",
    "url": "https://www.themoviedb.org/movie/699"
   },
-  "m253": {
-   "title": "James Bond 007 - Leben und sterben lassen",
-   "year": 1973,
+  "m714": {
+   "title": "James Bond 007 - Der Morgen stirbt nie",
+   "year": 1997,
    "type": "movie",
-   "poster": "/suFU9xpyZYtJaTjUyOHbgELuqj7.jpg",
-   "rating": 6.5,
-   "overview": "An drei verschiedenen Orten der Erde werden gleichzeitig drei Agenten des britischen Geheimdienstes umgebracht. James Bond wird mit dem brisanten Fall beauftragt, der ihn nach New York führt. Dort stößt er auf den …",
-   "url": "https://www.themoviedb.org/movie/253"
-  },
-  "m709": {
-   "title": "James Bond 007 - Lizenz zum Töten",
-   "year": 1989,
-   "type": "movie",
-   "poster": "/rTGkZ0E69mmBCKVZpNSONlRBA6I.jpg",
+   "poster": "/tDfR8AXJO1MglZm1o1BewO22Y7u.jpg",
    "rating": 6.4,
-   "overview": "James Bond und sein amerikanischer Kollege Felix Leiter verhaften den Drogenbaron Sanchez. Als diesem die Flucht gelingt, rächt er sich auf furchtbare Weise an Leiter und seiner Frau. Bond kennt nur noch ein Ziel: Rache.",
-   "url": "https://www.themoviedb.org/movie/709"
+   "overview": "Der britische Medienmogul Carver will durch Manipulation und Intrigen England in einen Krieg mit China stürzen, denn schlechte Nachrichten bringen Geld. Nur James Bond kann ihn davon abhalten, durch seine Medienpräsenz …",
+   "url": "https://www.themoviedb.org/movie/714"
+  },
+  "m682": {
+   "title": "James Bond 007 - Der Mann mit dem goldenen Colt",
+   "year": 1974,
+   "type": "movie",
+   "poster": "/pBS0mJTBAFmdzn0UNV4uNe9M4u5.jpg",
+   "rating": 6.5,
+   "overview": "Eine goldene Pistolenkugel, auf der 007 eingraviert ist, trifft im Hauptquartier des Secret Service ein. Absender ist der Profikiller Scaramanga, und Scaramanga hat noch nie ein Ziel verfehlt. James Bond versucht den …",
+   "url": "https://www.themoviedb.org/movie/682"
   },
   "t23915": {
    "title": "Markus Lanz",
@@ -2593,15 +2575,6 @@
    "overview": "Mit Witz und oft unter hartem Einsatz ermittelt die SOKO Köln in der Domstadt. Ihre Fälle bringen sie dabei vom kölschen Klüngel bis zu den Reihenhaussiedlungen am Stadtrand in vielfältige Milieus.",
    "url": "https://www.themoviedb.org/tv/40862"
   },
-  "t19758": {
-   "title": "SOKO Leipzig",
-   "year": 2001,
-   "type": "tv",
-   "poster": "/1fiWiLPZnFfIF6s6dcEblG7u749.jpg",
-   "rating": 5.9,
-   "overview": "SOKO Leipzig ist eine deutsche Krimiserie.",
-   "url": "https://www.themoviedb.org/tv/19758"
-  },
   "t41018": {
    "title": "SOKO Wismar",
    "year": 2004,
@@ -2610,6 +2583,15 @@
    "rating": 5.9,
    "overview": "Die großen und kleinen Kriminalfälle der malerischen Hafenstadt Wismar an der Ostsee",
    "url": "https://www.themoviedb.org/tv/41018"
+  },
+  "t19758": {
+   "title": "SOKO Leipzig",
+   "year": 2001,
+   "type": "tv",
+   "poster": "/1fiWiLPZnFfIF6s6dcEblG7u749.jpg",
+   "rating": 5.9,
+   "overview": "SOKO Leipzig ist eine deutsche Krimiserie.",
+   "url": "https://www.themoviedb.org/tv/19758"
   },
   "t12173": {
    "title": "Verbotene Liebe",
@@ -2647,15 +2629,6 @@
    "overview": "Belly Conklin wird bald 16 und ist auf dem Weg zu ihrem Lieblingsort auf der Welt, Cousins Beach, um den Sommer mit ihrer Familie und den Fishers zu verbringen. Belly ist im letzten Jahr sehr erwachsen geworden, und sie …",
    "url": "https://www.themoviedb.org/tv/194766"
   },
-  "t41349": {
-   "title": "SOKO Wien",
-   "year": 2005,
-   "type": "tv",
-   "poster": "/krjAaeMOZfIYqz3tlnRSQUuUC0.jpg",
-   "rating": 4.9,
-   "overview": "„SOKO Wien“ (in Österreich „SOKO Donau“) ist eine humorvolle, urbane Krimiserie, die alle Facetten der Großstadt Wien und seiner Umgebung zeigt. Spannend, authentisch und mit einer ordentlichen Portion Wiener Schmäh …",
-   "url": "https://www.themoviedb.org/tv/41349"
-  },
   "t62022": {
    "title": "Bettys Diagnose",
    "year": 2015,
@@ -2665,14 +2638,14 @@
    "overview": "Krankenschwester Bettina „Betty“ Dewald kämpft gemeinsam mit ihrer Kollegin und Freundin Lizzy für die Patienten und gegen den Krankenhausapparat.",
    "url": "https://www.themoviedb.org/tv/62022"
   },
-  "t303745": {
-   "title": "Undercover-Liebe",
-   "year": 2026,
+  "t41349": {
+   "title": "SOKO Wien",
+   "year": 2005,
    "type": "tv",
-   "poster": "/fFcn3MngCVaQ19kAraXgmIOshN0.jpg",
-   "rating": 8.8,
-   "overview": "Yoon Yi-jun, der Erbe der Taekang-Gruppe, ist der Hauptverdächtige in einem Mordfall. Um die Wahrheit aufzudecken, schleust sich Kang Jae-hee als männlicher Sekretär ein. Doch je näher sie der Wahrheit kommen, desto …",
-   "url": "https://www.themoviedb.org/tv/303745"
+   "poster": "/krjAaeMOZfIYqz3tlnRSQUuUC0.jpg",
+   "rating": 4.9,
+   "overview": "„SOKO Wien“ (in Österreich „SOKO Donau“) ist eine humorvolle, urbane Krimiserie, die alle Facetten der Großstadt Wien und seiner Umgebung zeigt. Spannend, authentisch und mit einer ordentlichen Portion Wiener Schmäh …",
+   "url": "https://www.themoviedb.org/tv/41349"
   },
   "t21116": {
    "title": "Das Traumschiff",
@@ -2682,6 +2655,15 @@
    "rating": 4.8,
    "overview": "Das Traumschiff fährt mit seinen Passagieren zu den schönsten Urlaubsorten der Welt, während sich an Bord alles um bittersüße Liebesgeschichten, Eifersucht und Versöhnung, Freundschaften und gefährdete Ehen dreht.",
    "url": "https://www.themoviedb.org/tv/21116"
+  },
+  "t303745": {
+   "title": "Undercover-Liebe",
+   "year": 2026,
+   "type": "tv",
+   "poster": "/fFcn3MngCVaQ19kAraXgmIOshN0.jpg",
+   "rating": 8.8,
+   "overview": "Yoon Yi-jun, der Erbe der Taekang-Gruppe, ist der Hauptverdächtige in einem Mordfall. Um die Wahrheit aufzudecken, schleust sich Kang Jae-hee als männlicher Sekretär ein. Doch je näher sie der Wahrheit kommen, desto …",
+   "url": "https://www.themoviedb.org/tv/303745"
   },
   "m823219": {
    "title": "Flow",
@@ -2710,15 +2692,6 @@
    "overview": "Glauben Sie an das Schicksal? Für Jamal Malik ist es der größte Tag seines bisherigen Lebens. Nur noch eine Frage trennt ihn vom 20-Millionen-Rupien-Hauptgewinn in Indiens TV-Show \"Wer wird Millionär?\". Doch was in …",
    "url": "https://www.themoviedb.org/movie/12405"
   },
-  "m192": {
-   "title": "Der Name der Rose",
-   "year": 1986,
-   "type": "movie",
-   "poster": "/tap7MBIG1sf4aRhBOkzTEqO2kml.jpg",
-   "rating": 7.5,
-   "overview": "Anno Domini 1327: Der englische Franziskanermönch William von Baskerville reist mit seinem jungen Schüler Adson im Auftrag des Kaisers zu einer reichen Benediktinerabtei im Apennin. Er soll in einem Treffen zwischen den …",
-   "url": "https://www.themoviedb.org/movie/192"
-  },
   "m829": {
    "title": "Chinatown",
    "year": 1974,
@@ -2737,23 +2710,14 @@
    "overview": "In japanischen Schülerkreisen kursiert die Legende von einem geheimnisvollen Videoband, dessen Genuss genau eine Woche später zum unvermeidlichen Ableben des Betrachters führt. Nach dem von rätselhaften Umständen …",
    "url": "https://www.themoviedb.org/movie/2671"
   },
-  "m7288": {
-   "title": "Der Appartement-Schreck",
-   "year": 2003,
+  "m280219": {
+   "title": "Lach doch mal",
+   "year": 1985,
    "type": "movie",
-   "poster": "/oRVcQ2Z5IDk8GFXx5XRIqDMjWwQ.jpg",
+   "poster": "/sTcV3zBRBrxYddJPCxwDTWCtaEd.jpg",
    "rating": 6.1,
-   "overview": "Das junge Paar Alex und Nancy hat sein Traumhaus gefunden. Dass die sehr betagte und schrullige Mrs. Connelly in einer kleinen Wohnung im Haus Wohnrecht auf Lebenszeit hat, stört sie nicht weiter. Doch schon bald geht …",
-   "url": "https://www.themoviedb.org/movie/7288"
-  },
-  "m266": {
-   "title": "Die Verachtung",
-   "year": 1963,
-   "type": "movie",
-   "poster": "/qAdVrQjg2YuIopsSMxSUe41b0cH.jpg",
-   "rating": 7,
-   "overview": "Der Regisseur Fritz Lang dreht für den Produzenten Jeremy Prokosch einen Film über den griechischen Helden Odysseus. Paul Javal, ein junger Autor, wird engagiert, um das Drehbuch umzuschreiben. Nach einer ersten …",
-   "url": "https://www.themoviedb.org/movie/266"
+   "overview": "",
+   "url": "https://www.themoviedb.org/movie/280219"
   },
   "m620360": {
    "title": "Después también",
@@ -2764,6 +2728,15 @@
    "overview": "",
    "url": "https://www.themoviedb.org/movie/620360"
   },
+  "m7288": {
+   "title": "Der Appartement-Schreck",
+   "year": 2003,
+   "type": "movie",
+   "poster": "/oRVcQ2Z5IDk8GFXx5XRIqDMjWwQ.jpg",
+   "rating": 6.1,
+   "overview": "Das junge Paar Alex und Nancy hat sein Traumhaus gefunden. Dass die sehr betagte und schrullige Mrs. Connelly in einer kleinen Wohnung im Haus Wohnrecht auf Lebenszeit hat, stört sie nicht weiter. Doch schon bald geht …",
+   "url": "https://www.themoviedb.org/movie/7288"
+  },
   "m12797": {
    "title": "Wen die Geister lieben",
    "year": 2008,
@@ -2772,6 +2745,15 @@
    "rating": 6.5,
    "overview": "Menschen erträgt Zahnarzt Dr. Pincus am besten, wenn er sie bei der Behandlung kurzfristig verstummen lassen kann. Nach einer Operation, der er sich unterziehen musste, ist es mit der Ruhe vorbei. Plötzlich sieht er …",
    "url": "https://www.themoviedb.org/movie/12797"
+  },
+  "m266": {
+   "title": "Die Verachtung",
+   "year": 1963,
+   "type": "movie",
+   "poster": "/qAdVrQjg2YuIopsSMxSUe41b0cH.jpg",
+   "rating": 7,
+   "overview": "Der Regisseur Fritz Lang dreht für den Produzenten Jeremy Prokosch einen Film über den griechischen Helden Odysseus. Paul Javal, ein junger Autor, wird engagiert, um das Drehbuch umzuschreiben. Nach einer ersten …",
+   "url": "https://www.themoviedb.org/movie/266"
   },
   "m27324": {
    "title": "Pulse",
@@ -2782,15 +2764,6 @@
    "overview": "Nach dem mysteriösen Selbstmord des jungen Computerspezialisten Taguchi forschen seine Freunde nach dem Grund seines plötzlichen Todes. In Taguchis Wohnung stoßen sie auf eine Diskette, deren Inhalt der kleinen Gruppe …",
    "url": "https://www.themoviedb.org/movie/27324"
   },
-  "m280219": {
-   "title": "Lach doch mal",
-   "year": 1985,
-   "type": "movie",
-   "poster": "/sTcV3zBRBrxYddJPCxwDTWCtaEd.jpg",
-   "rating": 6.1,
-   "overview": "",
-   "url": "https://www.themoviedb.org/movie/280219"
-  },
   "m12205": {
    "title": "Dark Water",
    "year": 2002,
@@ -2800,14 +2773,14 @@
    "overview": "Die alleinerziehende Mutter Matsubara Yoshimi (Hitomi Kuroki) hat allerlei um die Ohren. Nicht nur kämpft sie mit ihrem Mann um das Sorgerecht für die gemeinsame Tochter Ikuko (als 6-Jährige: Rio Kanno, als 16-Jährige …",
    "url": "https://www.themoviedb.org/movie/12205"
   },
-  "m559401": {
-   "title": "Sibyl - Therapie zwecklos",
-   "year": 2019,
+  "m451955": {
+   "title": "Der andere Liebhaber",
+   "year": 2017,
    "type": "movie",
-   "poster": "/mdWXyIKeUrEJWHpyjiJtLFefpjV.jpg",
-   "rating": 5.7,
-   "overview": "Schon seit Jahren versauert Sibyl (Virginie Efira) in ihrem Job als Psychotherapeutin. Nach langer Zeit beschließt sie, wieder zu ihrer eigentlichen Leidenschaft zu finden: dem Schreiben. Der Auslöser dafür ist Margot …",
-   "url": "https://www.themoviedb.org/movie/559401"
+   "poster": "/7SrRCQG6ZxoEMZXYAhKT1LWcE6B.jpg",
+   "rating": 6.1,
+   "overview": "Als sich die attraktive Chloé in ihren Psychotherapeuten Paul verliebt, scheinen all ihre Probleme gelöst. Sie zieht mit ihm zusammen, doch schon bald merkt sie, dass er ihr etwas verheimlicht. Durch Zufall entdeckt …",
+   "url": "https://www.themoviedb.org/movie/451955"
   },
   "m186992": {
    "title": "Der Fremde am See",
@@ -2827,23 +2800,23 @@
    "overview": "Im Jahr 1974 lernt die 27 Jahre alte Haushälterin Katharina Blum auf einer Karnevalsfeier Ludwig Götten kennen und verliebt sich in ihn. Sie verbringen gemeinsam die Nacht in Katharinas Wohnung. Götten wird verdächtigt …",
    "url": "https://www.themoviedb.org/movie/4762"
   },
-  "m451955": {
-   "title": "Der andere Liebhaber",
-   "year": 2017,
+  "m587668": {
+   "title": "Die Frau des Totengräbers",
+   "year": 2021,
    "type": "movie",
-   "poster": "/7SrRCQG6ZxoEMZXYAhKT1LWcE6B.jpg",
-   "rating": 6.1,
-   "overview": "Als sich die attraktive Chloé in ihren Psychotherapeuten Paul verliebt, scheinen all ihre Probleme gelöst. Sie zieht mit ihm zusammen, doch schon bald merkt sie, dass er ihr etwas verheimlicht. Durch Zufall entdeckt …",
-   "url": "https://www.themoviedb.org/movie/451955"
+   "poster": "/bSxFfALrJzWkGmay0Yut6HJQReQ.jpg",
+   "rating": 6.7,
+   "overview": "Guled und Nasra sind ein sich liebendes Paar, das mit seinem Sohn Mahad im Teenageralter am Rande der Stadt Dschibuti lebt. Ihnen stehen schwierige Zeiten bevor: Nasra braucht dringend eine teure Operation, um eine …",
+   "url": "https://www.themoviedb.org/movie/587668"
   },
-  "m2721": {
-   "title": "Z",
-   "year": 1969,
+  "m559401": {
+   "title": "Sibyl - Therapie zwecklos",
+   "year": 2019,
    "type": "movie",
-   "poster": "/cN7A9OODtSQpTgMxC31vFAN8ta.jpg",
-   "rating": 7.8,
-   "overview": "Als die Opposition einen Friedensmarsch in einem diktatorisch regierten Land abhält, wird ihr führender Kopf, ein linksliberaler Politiker, überfahren und erliegt seinen Verletzungen. Der Vorfall scheint eine geplante …",
-   "url": "https://www.themoviedb.org/movie/2721"
+   "poster": "/mdWXyIKeUrEJWHpyjiJtLFefpjV.jpg",
+   "rating": 5.7,
+   "overview": "Schon seit Jahren versauert Sibyl (Virginie Efira) in ihrem Job als Psychotherapeutin. Nach langer Zeit beschließt sie, wieder zu ihrer eigentlichen Leidenschaft zu finden: dem Schreiben. Der Auslöser dafür ist Margot …",
+   "url": "https://www.themoviedb.org/movie/559401"
   },
   "m17277": {
    "title": "Der Untergang des Römischen Reiches",
@@ -2854,14 +2827,23 @@
    "overview": "Im zweiten Jahrhundert nach Christi: Marc Aurel ist Herrscher über das Römische Reich. Da er seinen Sohn Commodus nicht als seinen Nachfolger benennen will, setzt er Tribun Livius, der in seine Tochter Lucilla verliebt …",
    "url": "https://www.themoviedb.org/movie/17277"
   },
-  "m480857": {
-   "title": "Marie Curie - Elemente des Lebens",
-   "year": 2020,
+  "m10697": {
+   "title": "Lust auf Anderes",
+   "year": 2000,
    "type": "movie",
-   "poster": "/llKvflR7sA4pKNZDf3nuGmrGJjy.jpg",
-   "rating": 6.6,
-   "overview": "Die Entdeckungen und Forschungen der polnischen Chemikerin und Physikerin Marie Curie in Frankreich haben bis heute unweigerliche Auswirkungen auf den Alltag der Menschen. Die visionäre Pionierin und zweifache …",
-   "url": "https://www.themoviedb.org/movie/480857"
+   "poster": "/wXrYHBuIO9DN1x9hC0HsT6D0jpL.jpg",
+   "rating": 6.9,
+   "overview": "Der Geschäftsmann Castella muss für einen Auftrag in Iran Englisch lernen und engagiert die Privatlehrerin Clara. Eines Abends gehen er und seine Frau ins Theater und es ergeben sich allerlei Verstreckungen und Affairen …",
+   "url": "https://www.themoviedb.org/movie/10697"
+  },
+  "m82046": {
+   "title": "Der Graf von Monte Christo",
+   "year": 1954,
+   "type": "movie",
+   "poster": "/9RbhbMpgxZtESOilMktqGVDHWjG.jpg",
+   "rating": 6.7,
+   "overview": "Im Frankreich des frühen 18. Jahrhunderts zieht sich der junge Edmond Dantes den Neid der falschen Leute zu, wird verhaftet und dazu verurteilt, den Rest seines Lebens im Inselgefängnis Chateau d'If zu verbringen. Dort …",
+   "url": "https://www.themoviedb.org/movie/82046"
   },
   "t1920": {
    "title": "Twin Peaks",
@@ -2890,15 +2872,6 @@
    "overview": "Catherine Cawood übt ihren Polizeidienst in einer Kleinstadt aus, in der Alkohol- und Drogenabhängige keine Seltenheit sind und Schwangerschaften zum Schulalltag gehören. Als Tommy Lee Royce, der Mann, von dem sie …",
    "url": "https://www.themoviedb.org/tv/61244"
   },
-  "t55270": {
-   "title": "Mord im Mittsommer",
-   "year": 2010,
-   "type": "tv",
-   "poster": "/zvnVIx36gAgdHERKLM42HVCDZFm.jpg",
-   "rating": 7.2,
-   "overview": "Im Mittelpunkt der Geschichte befindet sich Thomas Andreasson Er ist ein Kriminalinspektor und geht dieser Tätigkeit bereits seit mehreren Jahren gewissenhaft nach. Zudem ist er seit längerer Zeit geschieden und blickt …",
-   "url": "https://www.themoviedb.org/tv/55270"
-  },
   "t95428": {
    "title": "In Therapie",
    "year": 2021,
@@ -2908,6 +2881,15 @@
    "overview": "Paris im Herbst 2015, einen Tag nach den Pariser Anschlägen. In seiner Praxis empfängt ein Psychotherapeut jede Woche fünf Patienten. Anhand der wöchentlichen Therapiesitzungen wirft die Serie einen menschlichen Blick …",
    "url": "https://www.themoviedb.org/tv/95428"
   },
+  "t55270": {
+   "title": "Mord im Mittsommer",
+   "year": 2010,
+   "type": "tv",
+   "poster": "/zvnVIx36gAgdHERKLM42HVCDZFm.jpg",
+   "rating": 7.2,
+   "overview": "Im Mittelpunkt der Geschichte befindet sich Thomas Andreasson Er ist ein Kriminalinspektor und geht dieser Tätigkeit bereits seit mehreren Jahren gewissenhaft nach. Zudem ist er seit längerer Zeit geschieden und blickt …",
+   "url": "https://www.themoviedb.org/tv/55270"
+  },
   "t2973": {
    "title": "Life on Mars",
    "year": 2006,
@@ -2916,15 +2898,6 @@
    "rating": 7.7,
    "overview": "Life on Mars handelt von dem Polizisten Sam Tyler, der von einem Auto angefahren wird, sein Bewusstsein verliert und im Jahr 1973 wieder aufwacht. Nach seinem Zeitsprung beginnt er wieder als Polizist zu arbeiten und …",
    "url": "https://www.themoviedb.org/tv/2973"
-  },
-  "t1180": {
-   "title": "Ashes to Ashes - Zurück in die 80er",
-   "year": 2008,
-   "type": "tv",
-   "poster": "/ky35fNxJQkO9bCwB010pB4brTL3.jpg",
-   "rating": 7.7,
-   "overview": "Ashes to Ashes – Zurück in die 80er ist die Fortsetzung der Serie Life on Mars – Gefangen in den 70ern. Polizeipsychologin Alex Drake beschäftigt sich mit dem Fall des Kollegen Sam Tyler, der nach dem Erwachen aus einem …",
-   "url": "https://www.themoviedb.org/tv/1180"
   },
   "t91520": {
    "title": "Beforeigners",
@@ -2943,6 +2916,15 @@
    "rating": 7.1,
    "overview": "In naher Zukunft: Der neu gewählte, norwegische Premierminister setzt sein Wahlversprechen um. Norwegen stellt aus ökologischen Gründen seine Ölförderung zugunsten alternativer Energien ein. Im Auftrag der EU, dem …",
    "url": "https://www.themoviedb.org/tv/63867"
+  },
+  "t1180": {
+   "title": "Ashes to Ashes - Zurück in die 80er",
+   "year": 2008,
+   "type": "tv",
+   "poster": "/ky35fNxJQkO9bCwB010pB4brTL3.jpg",
+   "rating": 7.7,
+   "overview": "Ashes to Ashes – Zurück in die 80er ist die Fortsetzung der Serie Life on Mars – Gefangen in den 70ern. Polizeipsychologin Alex Drake beschäftigt sich mit dem Fall des Kollegen Sam Tyler, der nach dem Erwachen aus einem …",
+   "url": "https://www.themoviedb.org/tv/1180"
   },
   "t61350": {
    "title": "Please Like Me",
@@ -2971,15 +2953,6 @@
    "overview": "Im England des Viktorianischen Zeitalters zieht die junge Denise Lovett in eine kleine Stadt, um in dem Textilwarenladen ihres Onkels zu arbeiten. Da jedoch gerade das Kaufhaus 'The Paradise' eröffnet wurde, kann sich …",
    "url": "https://www.themoviedb.org/tv/59674"
   },
-  "t136216": {
-   "title": "H24 - 24 Frauen, 24 Geschichten",
-   "year": 2021,
-   "type": "tv",
-   "poster": "/ihDGeS7Awn69LrmheANmhH988vL.jpg",
-   "rating": 4.2,
-   "overview": "Basierend auf 24 realen Begebenheiten macht diese von 24 international renommierten Autorinnen geschriebene Kurzfilmsammlung sichtbar, was Frauen im Alltag erleben. Von den banalsten Dingen bis zu den fürchterlichsten …",
-   "url": "https://www.themoviedb.org/tv/136216"
-  },
   "t110333": {
    "title": "The Investigation - Der Mord an Kim Wall",
    "year": 2020,
@@ -2988,6 +2961,15 @@
    "rating": 7.1,
    "overview": "Ein selbstgebautes U-Boot mit einer schwedischen Journalistin und dem Besitzer des U-Boots an Bord ist verschwunden. Als das Boot lokalisiert wird, versinkt es plötzlich und nur der Besitzer wird gerettet. Er behauptet …",
    "url": "https://www.themoviedb.org/tv/110333"
+  },
+  "t136216": {
+   "title": "H24 - 24 Frauen, 24 Geschichten",
+   "year": 2021,
+   "type": "tv",
+   "poster": "/ihDGeS7Awn69LrmheANmhH988vL.jpg",
+   "rating": 4.2,
+   "overview": "Basierend auf 24 realen Begebenheiten macht diese von 24 international renommierten Autorinnen geschriebene Kurzfilmsammlung sichtbar, was Frauen im Alltag erleben. Von den banalsten Dingen bis zu den fürchterlichsten …",
+   "url": "https://www.themoviedb.org/tv/136216"
   },
   "t79053": {
    "title": "The Split - Beziehungsstatus ungeklärt",
@@ -2998,24 +2980,6 @@
    "overview": "Im Zentrum dieser Anwaltsserie stehen drei Schwestern: Während Rose Defoe (Fiona Button) noch ihren Platz in der Welt sucht, leiten Hannah Stern (Nicola Walker) und Nina Defoe (Annabel Scholey) jeweils die Scheidungs- …",
    "url": "https://www.themoviedb.org/tv/79053"
   },
-  "t94734": {
-   "title": "Perfect Life",
-   "year": 2019,
-   "type": "tv",
-   "poster": "/pGx8xBhOA7iuxFdoUQHawqpyPIo.jpg",
-   "rating": 6.7,
-   "overview": "Als Kontrollfreak María beim Hauskauf von ihrem Freund verlassen wird, will sie endlich lernen, „loszulassen“. Dumm nur, dass sie sich nach einer durchzechten Nacht schwanger wiederfindet … Derweil hat ihre Freundin …",
-   "url": "https://www.themoviedb.org/tv/94734"
-  },
-  "t287167": {
-   "title": "The Hack",
-   "year": 2025,
-   "type": "tv",
-   "poster": "/eucYkxvmlIVQlkFLYtxRkEotxfZ.jpg",
-   "rating": 6.7,
-   "overview": "Zwischen 2002 und 2011 wurden im Vereinigten Königreich tausende Mobiltelefon-Mailboxen von Prominenten, Politikern und anonymen Bürgern abgehört. Hinter der Handy-Spionage stand eine Zeitung aus Rupert Murdochs …",
-   "url": "https://www.themoviedb.org/tv/287167"
-  },
   "t89602": {
    "title": "Five Bedrooms",
    "year": 2019,
@@ -3024,6 +2988,15 @@
    "rating": 6.4,
    "overview": "",
    "url": "https://www.themoviedb.org/tv/89602"
+  },
+  "t94734": {
+   "title": "Perfect Life",
+   "year": 2019,
+   "type": "tv",
+   "poster": "/pGx8xBhOA7iuxFdoUQHawqpyPIo.jpg",
+   "rating": 6.7,
+   "overview": "Als Kontrollfreak María beim Hauskauf von ihrem Freund verlassen wird, will sie endlich lernen, „loszulassen“. Dumm nur, dass sie sich nach einer durchzechten Nacht schwanger wiederfindet … Derweil hat ihre Freundin …",
+   "url": "https://www.themoviedb.org/tv/94734"
   },
   "t72787": {
    "title": "Patrick Melrose",
@@ -3034,14 +3007,23 @@
    "overview": "Ein kritischer und oft humorvoller Blick auf die Oberschicht, der die erschütternde Odyssee des Protagonisten von einer zutiefst traumatischen Kindheit über Drogenmissbrauch bei Erwachsenen bis hin zur Genesung …",
    "url": "https://www.themoviedb.org/tv/72787"
   },
-  "t76692": {
-   "title": "Catherine the Great",
-   "year": 2019,
+  "t287167": {
+   "title": "The Hack",
+   "year": 2025,
    "type": "tv",
-   "poster": "/s50flEj06i7HmZx0lVMTHD4p6MF.jpg",
+   "poster": "/eucYkxvmlIVQlkFLYtxRkEotxfZ.jpg",
    "rating": 6.7,
-   "overview": "Sie ist intelligent, resolut, bissig - und kann fast niemandem vertrauen: Überall lauern Menschen, die Katharina II. die Macht über Russland streitig machen könnten. Langzeit-Liebhaber Grigory Orlov verlangt öffentliche …",
-   "url": "https://www.themoviedb.org/tv/76692"
+   "overview": "Zwischen 2002 und 2011 wurden im Vereinigten Königreich tausende Mobiltelefon-Mailboxen von Prominenten, Politikern und anonymen Bürgern abgehört. Hinter der Handy-Spionage stand eine Zeitung aus Rupert Murdochs …",
+   "url": "https://www.themoviedb.org/tv/287167"
+  },
+  "t261551": {
+   "title": "Faithless",
+   "year": 2025,
+   "type": "tv",
+   "poster": "/5IB42BE3weFPa0JT9RjWdHvvxon.jpg",
+   "rating": 6.2,
+   "overview": "Das Ingmar-Bergman-Remake \"Faithless\" erzählt von einer Dreiecksbeziehung zwischen einem Ehepaar und seinem besten Freund.",
+   "url": "https://www.themoviedb.org/tv/261551"
   },
   "m841": {
    "title": "Der Wüstenplanet",
@@ -3106,6 +3088,15 @@
    "overview": "Der amerikanische Teenager Jason ist riesiger Kung-Fu-Fan und hat eine besondere Vorliebe für die chinesische Kultur. Als er in einem Pfandhaus den Kampfstab des legendären Affenkönigs entdeckt, wird er unvermittelt ins …",
    "url": "https://www.themoviedb.org/movie/1729"
   },
+  "m680071": {
+   "title": "Vanishing - The Killing Room",
+   "year": 2022,
+   "type": "movie",
+   "poster": "/te52pru5q1wiV5aZ3S7rzjFbCSD.jpg",
+   "rating": 6.6,
+   "overview": "Alice Launey (Olga Kurylenko) reist nach Seoul, um den dortigen Behörden und Gelehrtenkollegen ihre revolutionäre, neue Methode zur Abnahme von Fingerabdrücken beziehungsweise zur Identifizierung von Leichen …",
+   "url": "https://www.themoviedb.org/movie/680071"
+  },
   "m342473": {
    "title": "Ballerina",
    "year": 2016,
@@ -3124,23 +3115,23 @@
    "overview": "Kochwarenfachverkäuferin Georgia träumt vom Dasein als Gourmetköchin und einer Beziehung mit ihrem Schwarm und Kollegen Sean als die Diagnose Hirntumor ihr Leben völlig aus der Bahn wirft. Um die letzten Tage zu …",
    "url": "https://www.themoviedb.org/movie/17379"
   },
-  "m680071": {
-   "title": "Vanishing - The Killing Room",
-   "year": 2022,
+  "m239563": {
+   "title": "St. Vincent",
+   "year": 2014,
    "type": "movie",
-   "poster": "/te52pru5q1wiV5aZ3S7rzjFbCSD.jpg",
-   "rating": 6.6,
-   "overview": "Alice Launey (Olga Kurylenko) reist nach Seoul, um den dortigen Behörden und Gelehrtenkollegen ihre revolutionäre, neue Methode zur Abnahme von Fingerabdrücken beziehungsweise zur Identifizierung von Leichen …",
-   "url": "https://www.themoviedb.org/movie/680071"
+   "poster": "/enUhjIOsG9B72HFIBBsDuJvaT0P.jpg",
+   "rating": 7.1,
+   "overview": "Der 12-jährige Oliver zieht mit seiner alleinerziehenden Mutter Maggie in ein neues Haus nach Brooklyn. Weil Maggie beruflich sehr eingespannt ist und Überstunden machen muss, bittet sie ihren Nachbarn Vincent, in ihrer …",
+   "url": "https://www.themoviedb.org/movie/239563"
   },
-  "m1273": {
-   "title": "Teenage Mutant Ninja Turtles",
-   "year": 2007,
+  "m10314": {
+   "title": "Eine wie keine",
+   "year": 1999,
    "type": "movie",
-   "poster": "/xR5o5KXXHJcSMj41uIZ6pEhKRNS.jpg",
-   "rating": 6.2,
-   "overview": "Nachdem sie ihren größten Feind Shredder in die Schranken gewiesen haben, leben sich die vier Ninja-Turtles zunehmend auseinander. Als der Großindustrielle Max Winters damit beginnt, eine Armee von Monstern um sich zu …",
-   "url": "https://www.themoviedb.org/movie/1273"
+   "poster": "/sSABNmy52mUcbzopIdVMBe4sKwQ.jpg",
+   "rating": 6.3,
+   "overview": "An seiner High-School ist Zack der absolute Mädchenschwarm - smart, sportlich, charmant und gutaussehend. Als ihn seine schöne Freundin Taylor kurz vor der Prom-Night abserviert, steht seine Ehre auf dem Spiel. Mit …",
+   "url": "https://www.themoviedb.org/movie/10314"
   },
   "m11975": {
    "title": "Der Regenmacher",
@@ -3160,32 +3151,14 @@
    "overview": "Für Loretta, die verwitwete Tochter einer italienisch-amerikanischen Familie in New York, steht fest: Sie wird eine Vernunftehe mit Johnny eingehen. Als dieser nach Sizilien muß, um noch einmal seine todkranke Mutter zu …",
    "url": "https://www.themoviedb.org/movie/2039"
   },
-  "m10314": {
-   "title": "Eine wie keine",
-   "year": 1999,
+  "m1273": {
+   "title": "Teenage Mutant Ninja Turtles",
+   "year": 2007,
    "type": "movie",
-   "poster": "/sSABNmy52mUcbzopIdVMBe4sKwQ.jpg",
-   "rating": 6.3,
-   "overview": "An seiner High-School ist Zack der absolute Mädchenschwarm - smart, sportlich, charmant und gutaussehend. Als ihn seine schöne Freundin Taylor kurz vor der Prom-Night abserviert, steht seine Ehre auf dem Spiel. Mit …",
-   "url": "https://www.themoviedb.org/movie/10314"
-  },
-  "m11704": {
-   "title": "Mrs. Brisby und das Geheimnis von Nimh",
-   "year": 1982,
-   "type": "movie",
-   "poster": "/rx6IVmmUWYO8Fl1JsnrV58iGzCY.jpg",
-   "rating": 7.4,
-   "overview": "Die verwitwete Feldmausdame Mrs. Brisby will mit ihren Kindern umziehen, weil bald der Bauer das Feld pflügen wird. Ihr Jüngster leidet an Lungenentzündung. In ihrer Not wendet sie sich an Rabe Jeremy und eine Eule, die …",
-   "url": "https://www.themoviedb.org/movie/11704"
-  },
-  "m213681": {
-   "title": "Masterminds",
-   "year": 2016,
-   "type": "movie",
-   "poster": "/q3SKjHnodCvvhYEYxCNxBGYUlOe.jpg",
-   "rating": 5.8,
-   "overview": "Steve arbeitet als Nachtwächter im Süden der USA bei einer Firma, die Unternehmen gepanzerte Trucks für Transport-Dienste zur Verfügung stellt. Vor allem dienen die Wagen als Geldtransporter. David ist einer der Männer …",
-   "url": "https://www.themoviedb.org/movie/213681"
+   "poster": "/xR5o5KXXHJcSMj41uIZ6pEhKRNS.jpg",
+   "rating": 6.2,
+   "overview": "Nachdem sie ihren größten Feind Shredder in die Schranken gewiesen haben, leben sich die vier Ninja-Turtles zunehmend auseinander. Als der Großindustrielle Max Winters damit beginnt, eine Armee von Monstern um sich zu …",
+   "url": "https://www.themoviedb.org/movie/1273"
   },
   "m6620": {
    "title": "Sabrina",
@@ -3196,14 +3169,14 @@
    "overview": "Sabrina, Tochter des Chauffeurs der wohlhabenden Familie Larrabee, verliebt sich hoffnungslos in deren jüngsten Sohn David, als der Teenager regelmäßig dessen ausgelassenes Partyleben beobachtet. Ihr Vater schickt sie …",
    "url": "https://www.themoviedb.org/movie/6620"
   },
-  "m239563": {
-   "title": "St. Vincent",
-   "year": 2014,
+  "m11704": {
+   "title": "Mrs. Brisby und das Geheimnis von Nimh",
+   "year": 1982,
    "type": "movie",
-   "poster": "/enUhjIOsG9B72HFIBBsDuJvaT0P.jpg",
-   "rating": 7.1,
-   "overview": "Der 12-jährige Oliver zieht mit seiner alleinerziehenden Mutter Maggie in ein neues Haus nach Brooklyn. Weil Maggie beruflich sehr eingespannt ist und Überstunden machen muss, bittet sie ihren Nachbarn Vincent, in ihrer …",
-   "url": "https://www.themoviedb.org/movie/239563"
+   "poster": "/rx6IVmmUWYO8Fl1JsnrV58iGzCY.jpg",
+   "rating": 7.4,
+   "overview": "Die verwitwete Feldmausdame Mrs. Brisby will mit ihren Kindern umziehen, weil bald der Bauer das Feld pflügen wird. Ihr Jüngster leidet an Lungenentzündung. In ihrer Not wendet sie sich an Rabe Jeremy und eine Eule, die …",
+   "url": "https://www.themoviedb.org/movie/11704"
   },
   "m12589": {
    "title": "Jimmy Neutron - Der mutige Erfinder",
@@ -3213,6 +3186,24 @@
    "rating": 6.1,
    "overview": "Der Schüler Jimmy Neutron ist ein Wunderkind und Erfinder. Als die Erwachsenen jedoch von Aliens entführt werden, stehen Jimmy auf einmal Probleme ins Haus - denn nur er kann sie retten. Nominiert für den Oscar als …",
    "url": "https://www.themoviedb.org/movie/12589"
+  },
+  "m8202": {
+   "title": "Æon Flux",
+   "year": 2005,
+   "type": "movie",
+   "poster": "/eqqV7NmGBGej7EfCdyStg4YpXa9.jpg",
+   "rating": 5.6,
+   "overview": "400 Jahre in der Zukunft, genauer im Jahre 2415, ist Æon Flux eine mysteriöse Attentäterin. Vier Jahrhunderte nach einem Virus, der fast die gesamte menschliche Rasse ausgelöscht hat, leben 5 Millionen Menschen in einer …",
+   "url": "https://www.themoviedb.org/movie/8202"
+  },
+  "m213681": {
+   "title": "Masterminds",
+   "year": 2016,
+   "type": "movie",
+   "poster": "/q3SKjHnodCvvhYEYxCNxBGYUlOe.jpg",
+   "rating": 5.8,
+   "overview": "Steve arbeitet als Nachtwächter im Süden der USA bei einer Firma, die Unternehmen gepanzerte Trucks für Transport-Dienste zur Verfügung stellt. Vor allem dienen die Wagen als Geldtransporter. David ist einer der Männer …",
+   "url": "https://www.themoviedb.org/movie/213681"
   },
   "t303414": {
    "title": "Manhunt",
@@ -3259,23 +3250,23 @@
    "overview": "Die junge Hutmacherin Sophie lebt in einer Kleinstadt im Lande Ingary, einer Welt voller Magie und Fabelwesen, die aber auch schon erste Flugzeuge und Dampfmaschinen kennt. Eines Tages lernt Sophie durch Zufall den …",
    "url": "https://www.themoviedb.org/movie/4935"
   },
-  "m18491": {
-   "title": "Neon Genesis Evangelion: The End of Evangelion",
-   "year": 1997,
+  "m98": {
+   "title": "Gladiator",
+   "year": 2000,
    "type": "movie",
-   "poster": "/fDw1HLsEr4eKpEjgMZxJ6DXrJXZ.jpg",
-   "rating": 8.3,
-   "overview": "Die Geheimorganisation SEELE greift NERV an! Die Invasion der Geofront hat begonnen, und SEELEs einziges Ziel ist die totale Vernichtung, insbesondere der drei EVA-Piloten. Shinji, dem die Kraft zum Kämpfen fehlt, läßt …",
-   "url": "https://www.themoviedb.org/movie/18491"
-  },
-  "m354912": {
-   "title": "Coco - Lebendiger als das Leben!",
-   "year": 2017,
-   "type": "movie",
-   "poster": "/x7YxGQGItXaLzl5eQNqGo0837fs.jpg",
+   "poster": "/32wJunadteAxUkXnbQ1lHjjp5pa.jpg",
    "rating": 8.2,
-   "overview": "Miguel ist zwölf Jahre alt und ein großer Fan von Musik – aber leider hasst seine Schusterfamilie alles, was mit Tönen und Instrumenten zu tun hat. Miguels Ururgroßvater verließ damals seine Frau und Tochter, um Musiker …",
-   "url": "https://www.themoviedb.org/movie/354912"
+   "overview": "Der gefeierte römische Feldherr Maximus wird vom sterbenden Kaiser Marcus Aurelius gebeten, seine Nachfolge anzutreten. Um dies zu verhindern, tötet Aurelius’ Sohn seinen Vater und ordnet die Exekution von Maximus und …",
+   "url": "https://www.themoviedb.org/movie/98"
+  },
+  "m508965": {
+   "title": "Klaus",
+   "year": 2019,
+   "type": "movie",
+   "poster": "/1CmfbD7Ea7IooVhe3Rlk3PukIbc.jpg",
+   "rating": 8.2,
+   "overview": "Ein eigennütziger Postbote und ein eigenbrötlerischer Spielzeugmacher freunden sich an und bescheren einem kalten, dunklen Dorf die Freude, die es so bitter nötig hat.",
+   "url": "https://www.themoviedb.org/movie/508965"
   },
   "m11": {
    "title": "Krieg der Sterne",
@@ -3286,14 +3277,23 @@
    "overview": "Seit der Vernichtung der Jedi-Ritter steht die Galaxie unter der grausamen Herrschaft des Imperiums. Nur eine kleine Gruppe von Rebellen, angeführt von der schönen Prinzessin Leia, widersetzt sich der dunklen Macht. Als …",
    "url": "https://www.themoviedb.org/movie/11"
   },
-  "m8587": {
-   "title": "Der König der Löwen",
-   "year": 1994,
+  "m354912": {
+   "title": "Coco - Lebendiger als das Leben!",
+   "year": 2017,
    "type": "movie",
-   "poster": "/2yiOlsfujLV3uiMd0VbbT8QBHFX.jpg",
+   "poster": "/x7YxGQGItXaLzl5eQNqGo0837fs.jpg",
    "rating": 8.2,
-   "overview": "Unter der Obhut seines Vaters Mufasa wächst der Löwenjunge Simba unbeschwert heran und soll eines Tages dessen Platz als König einnehmen. Aber bis dahin ist es ein langer Weg, der Simbas ganzen Mut erfordert. Stets …",
-   "url": "https://www.themoviedb.org/movie/8587"
+   "overview": "Miguel ist zwölf Jahre alt und ein großer Fan von Musik – aber leider hasst seine Schusterfamilie alles, was mit Tönen und Instrumenten zu tun hat. Miguels Ururgroßvater verließ damals seine Frau und Tochter, um Musiker …",
+   "url": "https://www.themoviedb.org/movie/354912"
+  },
+  "m348": {
+   "title": "Alien - Das unheimliche Wesen aus einer fremden Welt",
+   "year": 1979,
+   "type": "movie",
+   "poster": "/v7Xe3j8QmG1PN4K6MPRlB6munoj.jpg",
+   "rating": 8.2,
+   "overview": "Die Besatzung des Weltraumfrachters Nostromo - darunter der dritte Offizier Ellen Ripley - befindet sich im künstlichen Tiefschlaf. Plötzlich empfängt ihr Schiff ein SOS-Signal. Der Bordcomputer weckt daraufhin die …",
+   "url": "https://www.themoviedb.org/movie/348"
   },
   "t85077": {
    "title": "The Chosen",
@@ -3331,6 +3331,15 @@
    "overview": "Maomao führte ein friedliches Leben, bis sie eines Tages entführt und als niedere Dienerin an den Kaiserhof verkauft wird. Die junge Apothekerin ist jedoch keine Persönlichkeit, die für ein willfähriges Leben unter …",
    "url": "https://www.themoviedb.org/tv/220542"
   },
+  "t60625": {
+   "title": "Rick and Morty",
+   "year": 2013,
+   "type": "tv",
+   "poster": "/kKsdvIOfWhqw5ZfAepi5EZqhrsP.jpg",
+   "rating": 8.7,
+   "overview": "Rick ist ein geistig unausgeglichener, aber wissenschaftlich begabter alter Mann, der vor kurzem wieder mit seiner Familie zusammengefunden hat. Er verbringt die meiste Zeit damit, seinen jungen Enkel Morty in …",
+   "url": "https://www.themoviedb.org/tv/60625"
+  },
   "t95479": {
    "title": "JUJUTSU KAISEN",
    "year": 2020,
@@ -3339,15 +3348,6 @@
    "rating": 8.6,
    "overview": "Mühsal, Reue, Schmach: Die negativen Gefühle, die den Herzen der Menschen entspringen, werden zu Flüchen, die sich in unser aller Leben einnisten. Und das Einzige, was einen Fluch austreiben kann, ist ein anderer Fluch …",
    "url": "https://www.themoviedb.org/tv/95479"
-  },
-  "t66732": {
-   "title": "Stranger Things",
-   "year": 2016,
-   "type": "tv",
-   "poster": "/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
-   "rating": 8.5,
-   "overview": "Nach dem Verschwinden eines Jungen treten in einer Kleinstadt geheime Regierungsexperimente, übernatürliche Kräfte und ein merkwürdiges kleines Mädchen zutage.",
-   "url": "https://www.themoviedb.org/tv/66732"
   },
   "t31910": {
    "title": "Naruto Shippuden",
@@ -3358,14 +3358,14 @@
    "overview": "Naruto Shippuuden knüpft direkt an die Rückkehr Narutos und seines Lehrers Jiraiyas von ihrer Trainingsreise an. Zweieinhalb Jahre sind seitdem vergangen. In Shippuuden erlangt die geheime Ninja-Organisation Akatsuki …",
    "url": "https://www.themoviedb.org/tv/31910"
   },
-  "t45790": {
-   "title": "JoJo's Bizarre Adventure",
-   "year": 2012,
+  "t66732": {
+   "title": "Stranger Things",
+   "year": 2016,
    "type": "tv",
-   "poster": "/2Sc0veFPh9CcHMtNqMyiQqIW9ZF.jpg",
+   "poster": "/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
    "rating": 8.5,
-   "overview": "Im England des Jahres 1880 nimmt der Adlige George Joestar seinen neuen Adoptivsohn bei sich auf: den jungen Dio Brando, dessen Vater Georges Leben vor 12 Jahren gerettet hat. Doch statt friedlich in seinem neuen Heim …",
-   "url": "https://www.themoviedb.org/tv/45790"
+   "overview": "Nach dem Verschwinden eines Jungen treten in einer Kleinstadt geheime Regierungsexperimente, übernatürliche Kräfte und ein merkwürdiges kleines Mädchen zutage.",
+   "url": "https://www.themoviedb.org/tv/66732"
   },
   "t120089": {
    "title": "SPY x FAMILY",
@@ -3384,6 +3384,15 @@
    "rating": 8.5,
    "overview": "Wir schreiben das Jahr 2071: Meteoritenschauer haben die Erde unbewohnbar gemacht und den Menschen dazu gezwungen, seinen Lebensraum auf die Planeten des Sonnensystems auszubreiten. Durch die Erfindung des so genannten …",
    "url": "https://www.themoviedb.org/tv/30991"
+  },
+  "t45790": {
+   "title": "JoJo's Bizarre Adventure",
+   "year": 2012,
+   "type": "tv",
+   "poster": "/2Sc0veFPh9CcHMtNqMyiQqIW9ZF.jpg",
+   "rating": 8.5,
+   "overview": "Im England des Jahres 1880 nimmt der Adlige George Joestar seinen neuen Adoptivsohn bei sich auf: den jungen Dio Brando, dessen Vater Georges Leben vor 12 Jahren gerettet hat. Doch statt friedlich in seinem neuen Heim …",
+   "url": "https://www.themoviedb.org/tv/45790"
   },
   "t4194": {
    "title": "Star Wars: The Clone Wars",
@@ -3511,6 +3520,15 @@
    "overview": "Autorin Agatha Christie befindet sich im Jahr 1926 sowohl beruflich als auch privat in einer Krise: Nicht nur werden ihre Werke wegen vermeintlich vorhersehbarer Handlungsstränge kritisiert, ihr untreuer Ehemann fordert …",
    "url": "https://www.themoviedb.org/movie/570352"
   },
+  "m851238": {
+   "title": "Guglhupfgeschwader",
+   "year": 2022,
+   "type": "movie",
+   "poster": "/r8vFoyiCNd1jUmok5o0dNLAx55X.jpg",
+   "rating": 6.4,
+   "overview": "Franz Eberhofer, Bayerns entspanntester Dorfpolizist, könnte sich eigentlich auf sein Dienstjubiläum freuen. Leider bekommt er es vorher nicht nur mit unverhofftem (Familien)-Zuwachs, sondern auch mit Glücksspiel und …",
+   "url": "https://www.themoviedb.org/movie/851238"
+  },
   "m766475": {
    "title": "See How They Run",
    "year": 2022,
@@ -3528,15 +3546,6 @@
    "rating": 6.3,
    "overview": "Nach der Gründung ihrer eigenen Detektei ziehen Nick und Audrey Spitz einen karrierefördernden Fall an Land, als ihr Milliardärsfreund auf seiner Hochzeit entführt wird.",
    "url": "https://www.themoviedb.org/movie/638974"
-  },
-  "m851238": {
-   "title": "Guglhupfgeschwader",
-   "year": 2022,
-   "type": "movie",
-   "poster": "/r8vFoyiCNd1jUmok5o0dNLAx55X.jpg",
-   "rating": 6.3,
-   "overview": "Franz Eberhofer, Bayerns entspanntester Dorfpolizist, könnte sich eigentlich auf sein Dienstjubiläum freuen. Leider bekommt er es vorher nicht nur mit unverhofftem (Familien)-Zuwachs, sondern auch mit Glücksspiel und …",
-   "url": "https://www.themoviedb.org/movie/851238"
   },
   "m514999": {
    "title": "Murder Mystery",
@@ -3627,15 +3636,6 @@
    "rating": 6.3,
    "overview": "Der ehemalige Hamburger Polizist Hauke Jacobs lässt sich an der Ostsee in Schwanitz nieder, um dort als Tierarzt neu anzufangen. Er erwirbt ein altes bewohnbares Schiff, auf dem er sein neues Domizil einrichtet. Da sich …",
    "url": "https://www.themoviedb.org/tv/64838"
-  },
-  "t84971": {
-   "title": "Watzmann ermittelt",
-   "year": 2019,
-   "type": "tv",
-   "poster": "/9Gt7pmS6V9smC9ByNrES3RIG6ys.jpg",
-   "rating": 5.1,
-   "overview": "",
-   "url": "https://www.themoviedb.org/tv/84971"
   }
  }
 }
