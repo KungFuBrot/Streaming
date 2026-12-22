@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T10:48:35.324Z",
+ "generated": "2026-12-22T12:44:59.638Z",
  "version": 1,
  "region": "DE",
  "collections": [
@@ -36,20 +36,20 @@
     "t37854",
     "t220542",
     "t60625",
-    "t46298",
     "t2316",
     "t95479",
     "t1408",
+    "t66732",
     "t37606",
     "t79744",
     "t31910",
-    "t66732",
     "t124364",
     "t120089",
     "t30991",
     "t45790",
     "t4194",
-    "t63174"
+    "t63174",
+    "t76479"
    ],
    "available": {
     "m1311031": [
@@ -140,9 +140,6 @@
     "t60625": [
      "netflix"
     ],
-    "t46298": [
-     "prime"
-    ],
     "t2316": [
      "netflix",
      "disney"
@@ -156,6 +153,9 @@
      "netflix",
      "prime"
     ],
+    "t66732": [
+     "netflix"
+    ],
     "t37606": [
      "netflix"
     ],
@@ -168,9 +168,6 @@
     "t31910": [
      "netflix",
      "disney"
-    ],
-    "t66732": [
-     "netflix"
     ],
     "t124364": [
      "netflix",
@@ -191,6 +188,9 @@
     ],
     "t63174": [
      "netflix"
+    ],
+    "t76479": [
+     "prime"
     ]
    },
    "icon": "⭐"
@@ -212,7 +212,6 @@
     "m945729",
     "m505026",
     "m570352",
-    "m851238",
     "m766475",
     "m638974",
     "m514999"
@@ -274,9 +273,6 @@
     ],
     "m570352": [
      "prime"
-    ],
-    "m851238": [
-     "ard"
     ],
     "m766475": [
      "disney"
@@ -547,21 +543,21 @@
     "t125988",
     "t97546",
     "t292741",
-    "t95396",
     "t87917",
+    "t95396",
     "t248830",
     "t90282",
     "t270476",
-    "t254630",
     "t93740",
-    "t136311",
+    "t254630",
     "t277439",
+    "t136311",
     "t127235",
     "t202411",
     "t80752",
     "t94951",
     "t196322",
-    "t2957"
+    "t241609"
    ]
   },
   {
@@ -1837,15 +1833,6 @@
    "overview": "Als ein totgeglaubtes Opfer des berüchtigten Serienmörders Jurek Walter unerwartet lebend aufgefunden wird, beginnt für Detective Jonah Lynn ein Wettlauf gegen die Zeit, denn eine Person wird immer noch vermisst …",
    "url": "https://www.themoviedb.org/tv/292741"
   },
-  "t95396": {
-   "title": "Severance",
-   "year": 2022,
-   "type": "tv",
-   "poster": "/pPHpeI2X1qEd1CS1SeyrdhZ4qnT.jpg",
-   "rating": 8.4,
-   "overview": "Mark ist der Leiter eines Büroteams, dessen Mitglieder nach einem chirurgischen Eingriff ihre jeweiligen Erinnerungen an Arbeitswelt und Privatleben nicht mehr miteinander verknüpfen können. Als ein mysteriöser Kollege …",
-   "url": "https://www.themoviedb.org/tv/95396"
-  },
   "t87917": {
    "title": "For All Mankind",
    "year": 2019,
@@ -1854,6 +1841,15 @@
    "rating": 7.7,
    "overview": "In einer alternativen Weltgeschichte, in der das globale Wettrennen ums Weltall nie zu Ende gegangen ist, steht das riskante Leben von NASA-Astronauten und deren Familien im Mittelpunkt.",
    "url": "https://www.themoviedb.org/tv/87917"
+  },
+  "t95396": {
+   "title": "Severance",
+   "year": 2022,
+   "type": "tv",
+   "poster": "/pPHpeI2X1qEd1CS1SeyrdhZ4qnT.jpg",
+   "rating": 8.4,
+   "overview": "Mark ist der Leiter eines Büroteams, dessen Mitglieder nach einem chirurgischen Eingriff ihre jeweiligen Erinnerungen an Arbeitswelt und Privatleben nicht mehr miteinander verknüpfen können. Als ein mysteriöser Kollege …",
+   "url": "https://www.themoviedb.org/tv/95396"
   },
   "t248830": {
    "title": "Stick",
@@ -1882,15 +1878,6 @@
    "overview": "Warnungen vor einem Fluch halten den Bürgermeister einer Kleinstadt in Neuengland nicht davon ab, den Ort zum Touristen-Hotspot zu machen.",
    "url": "https://www.themoviedb.org/tv/270476"
   },
-  "t254630": {
-   "title": "12 12 12",
-   "year": 2026,
-   "type": "tv",
-   "poster": "/yF9NehuhilUZuN7Jp1gLuK1JTmP.jpg",
-   "rating": 6.1,
-   "overview": "12 Monate dauert die Planung, 12 Stunden der Raub, und wer nicht innerhalb von 12 Tagen gefasst wird, entkommt für immer. In drei spannend miteinander verwobenen Zeitebenen liefern sich ein FBI-Agent und ein gerissener …",
-   "url": "https://www.themoviedb.org/tv/254630"
-  },
   "t93740": {
    "title": "Foundation",
    "year": 2021,
@@ -1900,14 +1887,14 @@
    "overview": "Eine Gruppe Ausgestoßener wagt den monumentalen Versuch, die menschliche Zivilisation inmitten des Untergangs des Galactic Empire zu retten und neu aufzubauen.",
    "url": "https://www.themoviedb.org/tv/93740"
   },
-  "t136311": {
-   "title": "Shrinking",
-   "year": 2023,
+  "t254630": {
+   "title": "12 12 12",
+   "year": 2026,
    "type": "tv",
-   "poster": "/zEFKMNPBKq6JG7uuDkzTQ9WwErn.jpg",
-   "rating": 7.8,
-   "overview": "Jimmy hat damit zu kämpfen, den Verlust seiner Frau zu betrauern und gleichzeitig Vater, Freund und Therapeut zu sein. Er beschließt, mit allen, die ihm über den Weg laufen, einen neuen Ansatz auszuprobieren …",
-   "url": "https://www.themoviedb.org/tv/136311"
+   "poster": "/yF9NehuhilUZuN7Jp1gLuK1JTmP.jpg",
+   "rating": 6.1,
+   "overview": "12 Monate dauert die Planung, 12 Stunden der Raub, und wer nicht innerhalb von 12 Tagen gefasst wird, entkommt für immer. In drei spannend miteinander verwobenen Zeitebenen liefern sich ein FBI-Agent und ein gerissener …",
+   "url": "https://www.themoviedb.org/tv/254630"
   },
   "t277439": {
    "title": "Kap der Angst",
@@ -1917,6 +1904,15 @@
    "rating": 7.1,
    "overview": "Für ein glücklich verheiratetes Anwaltspaar braut sich ein Sturm zusammen, als ein berüchtigter Mörder aus ihrer Vergangenheit aus dem Gefängnis kommt.",
    "url": "https://www.themoviedb.org/tv/277439"
+  },
+  "t136311": {
+   "title": "Shrinking",
+   "year": 2023,
+   "type": "tv",
+   "poster": "/zEFKMNPBKq6JG7uuDkzTQ9WwErn.jpg",
+   "rating": 7.8,
+   "overview": "Jimmy hat damit zu kämpfen, den Verlust seiner Frau zu betrauern und gleichzeitig Vater, Freund und Therapeut zu sein. Er beschließt, mit allen, die ihm über den Weg laufen, einen neuen Ansatz auszuprobieren …",
+   "url": "https://www.themoviedb.org/tv/136311"
   },
   "t127235": {
    "title": "Infiltration",
@@ -1963,14 +1959,14 @@
    "overview": "Jason Dessen wird in eine alternative Version seines Lebens entführt. Um zu seiner echten Familie zurückzukehren, begibt er sich auf eine beklemmende Reise, um sie vor dem furchterregendsten Feind überhaupt zu retten …",
    "url": "https://www.themoviedb.org/tv/196322"
   },
-  "t2957": {
-   "title": "Die Fraggles",
-   "year": 1983,
+  "t241609": {
+   "title": "Your Friends & Neighbors",
+   "year": 2025,
    "type": "tv",
-   "poster": "/1JnfwQ9m3Krejpok0ZzDNdnm8he.jpg",
-   "rating": 7.3,
-   "overview": "Die geheimnisvolle Welt der Fraggles, ein Völkchen wuscheliger Geschöpfe, ist ein Phantasieland voller Abenteuer. Sie leben im Haus eines verschrobenen Erfinders und Bastlers namens Doc. Ständig sitzt er über …",
-   "url": "https://www.themoviedb.org/tv/2957"
+   "poster": "/8ZZkBJEdHl5WdWuv9fqQzjBAVea.jpg",
+   "rating": 7.7,
+   "overview": "Als sich ein Finanzmogul plötzlich ohne Frau und Job im Leben wiederfindet, beginnt er damit seine wohlhabenden Nachbarn zu bestehlen, um sich über Wasser zu halten. Erst gibt ihm das Ganze einen seltsamen Kick - doch …",
+   "url": "https://www.themoviedb.org/tv/241609"
   },
   "m335": {
    "title": "Spiel mir das Lied vom Tod",
@@ -3349,15 +3345,6 @@
    "overview": "Mühsal, Reue, Schmach: Die negativen Gefühle, die den Herzen der Menschen entspringen, werden zu Flüchen, die sich in unser aller Leben einnisten. Und das Einzige, was einen Fluch austreiben kann, ist ein anderer Fluch …",
    "url": "https://www.themoviedb.org/tv/95479"
   },
-  "t31910": {
-   "title": "Naruto Shippuden",
-   "year": 2007,
-   "type": "tv",
-   "poster": "/qOxedwaJzdms2alAmIEHEnDeDzg.jpg",
-   "rating": 8.5,
-   "overview": "Naruto Shippuuden knüpft direkt an die Rückkehr Narutos und seines Lehrers Jiraiyas von ihrer Trainingsreise an. Zweieinhalb Jahre sind seitdem vergangen. In Shippuuden erlangt die geheime Ninja-Organisation Akatsuki …",
-   "url": "https://www.themoviedb.org/tv/31910"
-  },
   "t66732": {
    "title": "Stranger Things",
    "year": 2016,
@@ -3366,6 +3353,15 @@
    "rating": 8.5,
    "overview": "Nach dem Verschwinden eines Jungen treten in einer Kleinstadt geheime Regierungsexperimente, übernatürliche Kräfte und ein merkwürdiges kleines Mädchen zutage.",
    "url": "https://www.themoviedb.org/tv/66732"
+  },
+  "t31910": {
+   "title": "Naruto Shippuden",
+   "year": 2007,
+   "type": "tv",
+   "poster": "/qOxedwaJzdms2alAmIEHEnDeDzg.jpg",
+   "rating": 8.5,
+   "overview": "Naruto Shippuuden knüpft direkt an die Rückkehr Narutos und seines Lehrers Jiraiyas von ihrer Trainingsreise an. Zweieinhalb Jahre sind seitdem vergangen. In Shippuuden erlangt die geheime Ninja-Organisation Akatsuki …",
+   "url": "https://www.themoviedb.org/tv/31910"
   },
   "t120089": {
    "title": "SPY x FAMILY",
@@ -3411,6 +3407,15 @@
    "rating": 8.4,
    "overview": "Lucifer, der charmante, charismatische und höllisch gut aussehende allererste gefallene Engel, der, nach einer zunehmend langweiligen und trostlosen Zeit in der Hölle in Los Angeles Unterschlupf sucht. Dort setzt er …",
    "url": "https://www.themoviedb.org/tv/63174"
+  },
+  "t76479": {
+   "title": "The Boys",
+   "year": 2019,
+   "type": "tv",
+   "poster": "/in1R2dDc421JxsoRWaIIAqVI2KE.jpg",
+   "rating": 8.4,
+   "overview": "Eine ehrfurchtslose Interpretation dessen, was passiert, wenn Superhelden, die berühmt sind wie Stars, einflussreich sind wie Politiker und verehrt werden wie Götter, ihre Superkräfte missbrauchen, anstatt Gutes zu tun …",
+   "url": "https://www.themoviedb.org/tv/76479"
   },
   "m546554": {
    "title": "Knives Out - Mord ist Familiensache",
@@ -3520,15 +3525,6 @@
    "overview": "Autorin Agatha Christie befindet sich im Jahr 1926 sowohl beruflich als auch privat in einer Krise: Nicht nur werden ihre Werke wegen vermeintlich vorhersehbarer Handlungsstränge kritisiert, ihr untreuer Ehemann fordert …",
    "url": "https://www.themoviedb.org/movie/570352"
   },
-  "m851238": {
-   "title": "Guglhupfgeschwader",
-   "year": 2022,
-   "type": "movie",
-   "poster": "/r8vFoyiCNd1jUmok5o0dNLAx55X.jpg",
-   "rating": 6.4,
-   "overview": "Franz Eberhofer, Bayerns entspanntester Dorfpolizist, könnte sich eigentlich auf sein Dienstjubiläum freuen. Leider bekommt er es vorher nicht nur mit unverhofftem (Familien)-Zuwachs, sondern auch mit Glücksspiel und …",
-   "url": "https://www.themoviedb.org/movie/851238"
-  },
   "m766475": {
    "title": "See How They Run",
    "year": 2022,
@@ -3561,7 +3557,7 @@
    "year": 2009,
    "type": "tv",
    "poster": "/diXBeMzvfJb2iJg3G0kCUaMCzEc.jpg",
-   "rating": 8,
+   "rating": 7.9,
    "overview": "Rick Castle ist einer der erfolgreichsten Krimiautoren weltweit. Doch sein Rockstarleben reicht ihm nicht - dieser Haudegen sucht nach neuen Herausforderungen. Und die findet er in der Arbeit mit der schlauen und …",
    "url": "https://www.themoviedb.org/tv/1419"
   },
