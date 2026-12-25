@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T14:44:50.288Z",
+ "generated": "2026-12-25T14:50:30.431Z",
  "version": 1,
  "region": "DE",
  "collections": [
@@ -352,7 +352,7 @@
   {
    "id": "kinder",
    "name": "Kinder ab 4",
-   "description": "Handverlesene Filme und Serien für Kinder ab etwa 4 Jahren, sofern sie gerade bei einem der Dienste oben laufen. Wo TMDB eine Altersfreigabe kennt, ist es FSK 0. Sortiert nach TMDB-Bewertung.",
+   "description": "Handverlesene Filme und Serien für Kinder ab etwa 4 Jahren, sofern sie gerade bei einem der Dienste oben laufen. Filme mit einer bekannten Altersfreigabe über FSK 0 sind ausgelassen, einzelne Vorschulserien führt TMDB höher. Sortiert nach TMDB-Bewertung.",
    "movies": [
     "m8392",
     "m28118",
@@ -378,6 +378,7 @@
     "m681260",
     "m912802",
     "m261103",
+    "m262682",
     "m494603",
     "m425218",
     "m385388",
@@ -393,6 +394,8 @@
     "t70272",
     "t219056",
     "t106009",
+    "t79888",
+    "t111474",
     "t64389",
     "t195407",
     "t41302",
@@ -400,20 +403,26 @@
     "t3902",
     "t111834",
     "t91249",
+    "t65047",
     "t62475",
+    "t91433",
     "t69926",
     "t46928",
+    "t61740",
     "t12589",
     "t87822",
     "t209131",
+    "t127635",
     "t57532",
     "t9834",
     "t70437",
     "t46080",
+    "t2304",
     "t67059",
     "t112148",
     "t3934",
     "t1458",
+    "t61071",
     "t218576",
     "t76663",
     "t133152",
@@ -425,9 +434,24 @@
     "t112442",
     "t46262",
     "t5200",
+    "t32388",
+    "t77410",
+    "t154820",
+    "t10938",
     "t62702",
     "t69389",
-    "t201478"
+    "t72089",
+    "t201478",
+    "t67459",
+    "t204087",
+    "t205164",
+    "t34449",
+    "t93519",
+    "t139282",
+    "t205258",
+    "t66091",
+    "t69501",
+    "t2437"
    ],
    "available": {
     "m8392": [
@@ -505,6 +529,10 @@
     "m261103": [
      "prime"
     ],
+    "m262682": [
+     "prime",
+     "disney"
+    ],
     "m494603": [
      "zdf"
     ],
@@ -548,6 +576,13 @@
     "t106009": [
      "netflix"
     ],
+    "t79888": [
+     "disney",
+     "zdf"
+    ],
+    "t111474": [
+     "netflix"
+    ],
     "t64389": [
      "prime",
      "zdf"
@@ -571,17 +606,29 @@
     "t91249": [
      "appletv"
     ],
+    "t65047": [
+     "prime"
+    ],
     "t62475": [
      "netflix",
      "prime",
      "disney",
      "zdf"
     ],
+    "t91433": [
+     "disney"
+    ],
     "t69926": [
      "netflix"
     ],
     "t46928": [
      "disney"
+    ],
+    "t61740": [
+     "netflix",
+     "prime",
+     "disney",
+     "zdf"
     ],
     "t12589": [
      "prime"
@@ -591,6 +638,9 @@
     ],
     "t209131": [
      "appletv"
+    ],
+    "t127635": [
+     "disney"
     ],
     "t57532": [
      "netflix"
@@ -605,6 +655,9 @@
      "netflix",
      "prime"
     ],
+    "t2304": [
+     "prime"
+    ],
     "t67059": [
      "netflix"
     ],
@@ -615,6 +668,10 @@
      "disney"
     ],
     "t1458": [
+     "prime"
+    ],
+    "t61071": [
+     "netflix",
      "prime"
     ],
     "t218576": [
@@ -654,6 +711,18 @@
      "netflix",
      "prime"
     ],
+    "t32388": [
+     "netflix"
+    ],
+    "t77410": [
+     "disney"
+    ],
+    "t154820": [
+     "disney"
+    ],
+    "t10938": [
+     "prime"
+    ],
     "t62702": [
      "prime"
     ],
@@ -662,7 +731,41 @@
      "prime",
      "disney"
     ],
+    "t72089": [
+     "disney"
+    ],
     "t201478": [
+     "disney"
+    ],
+    "t67459": [
+     "prime"
+    ],
+    "t204087": [
+     "appletv"
+    ],
+    "t205164": [
+     "appletv"
+    ],
+    "t34449": [
+     "prime"
+    ],
+    "t93519": [
+     "appletv"
+    ],
+    "t139282": [
+     "zdf"
+    ],
+    "t205258": [
+     "appletv"
+    ],
+    "t66091": [
+     "prime"
+    ],
+    "t69501": [
+     "disney"
+    ],
+    "t2437": [
+     "prime",
      "disney"
     ]
    },
@@ -4133,6 +4236,15 @@
    "overview": "Die Biene Maja widersetzt sich allen Regeln des Bienenstocks und bringt die Ordnung der Arbeitsgesellschaft mit ihrem Entdeckergeist mächtig durcheinander. Als eines Tages das Gelee Royale gestohlen wird – das …",
    "url": "https://www.themoviedb.org/movie/261103"
   },
+  "m262682": {
+   "title": "Pettersson und Findus - Kleiner Quälgeist, große Freundschaft",
+   "year": 2014,
+   "type": "movie",
+   "poster": "/1Me6vIDnJNdK0QFIJpOHuNx2B33.jpg",
+   "rating": 6.2,
+   "overview": "Der alte Pettersson lebt in einem kleinen, roten Haus, verbringt seine Tage mit Holzhacken, Bastelarbeiten und Erfindungen, angelt und versorgt seine Hühner. Eigentlich hat er alles, was er zum Leben braucht. Doch …",
+   "url": "https://www.themoviedb.org/movie/262682"
+  },
   "m494603": {
    "title": "Räuber Ratte",
    "year": 2018,
@@ -4250,6 +4362,24 @@
    "overview": "",
    "url": "https://www.themoviedb.org/tv/106009"
   },
+  "t79888": {
+   "title": "Simon",
+   "year": 2016,
+   "type": "tv",
+   "poster": "/wcoDTpylduKBQMkwCUwybXUyILc.jpg",
+   "rating": 8.2,
+   "overview": "",
+   "url": "https://www.themoviedb.org/tv/79888"
+  },
+  "t111474": {
+   "title": "Gabby's Dollhouse",
+   "year": 2021,
+   "type": "tv",
+   "poster": "/lyLvpLsC2WzBFZm2cIEn3VgKwEf.jpg",
+   "rating": 8,
+   "overview": "Die Katzenliebhaberin Gabby und ihr Freund Panda Pfötchen erleben in dieser Animationsserie mit süßen Kätzchen, lustigen Basteleien und Magie jede Menge Abenteuer.",
+   "url": "https://www.themoviedb.org/tv/111474"
+  },
   "t64389": {
    "title": "Der kleine Drache Kokosnuss",
    "year": 2015,
@@ -4313,6 +4443,15 @@
    "overview": "Startet mit Snoopy in eine neue Welt: den Weltraum! Zusammen mit Charlie Brown, Woodstock und dem Rest der Peanuts-Gang begibt sich Snoopy auf ein episches Abenteuer der interstellaren Erforschung und Entdeckung.",
    "url": "https://www.themoviedb.org/tv/91249"
   },
+  "t65047": {
+   "title": "Tumble Leaf",
+   "year": 2013,
+   "type": "tv",
+   "poster": "/uJFfD68yDRR1LquRVO27zSr4D3b.jpg",
+   "rating": 7.5,
+   "overview": "Tumble Leaf ist eine Serie für Vorschulkinder, die in einem wundersamen Land spielt, wo ein kleiner blauer Fuchs namens Nick jeden Tag spielt und auf jedem Schritt des Weges neuen Abenteuern, Freundschaft und Liebe …",
+   "url": "https://www.themoviedb.org/tv/65047"
+  },
   "t62475": {
    "title": "Heidi",
    "year": 2015,
@@ -4321,6 +4460,15 @@
    "rating": 7.5,
    "overview": "Das lebensfrohe Mädchen Heidi ist ein Waisenkind und lebt deshalb bei ihrem Großvater in den Bergen. Sie findet in Peter schnell einen Freund und genießt das Gefühl von Freiheit auf der idyllisch gelegenen Alm in den …",
    "url": "https://www.themoviedb.org/tv/62475"
+  },
+  "t91433": {
+   "title": "T.O.T.S.",
+   "year": 2019,
+   "type": "tv",
+   "poster": "/4nLOFTtj7rVCtzKLlvvGw8rK264.jpg",
+   "rating": 7.4,
+   "overview": "Pip der Pinguin und Freddy der Flamingo haben den allerbesten Job der Welt ergattert: Sie sind jetzt Nachwuchsflieger bei T.O.T.S., einem Lieferdienst für Tierbabys. Ihre Aufgabe ist es, niedliche, kleine Tierbabys an …",
+   "url": "https://www.themoviedb.org/tv/91433"
   },
   "t69926": {
    "title": "Oonas und Babas Insel",
@@ -4339,6 +4487,15 @@
    "rating": 7.2,
    "overview": "Dies ist die Geschichte von Prinzessin Sofia, die in der magischen Welt Enchancia lebt und in vielen Abenteuern lernt, wie sie mit dem königlichen Leben zurechtkommen soll. Nachdem ihre Mutter den König geheiratet …",
    "url": "https://www.themoviedb.org/tv/46928"
+  },
+  "t61740": {
+   "title": "Die Biene Maja",
+   "year": 2013,
+   "type": "tv",
+   "poster": "/7xUy594Bvl1UjQjBVkIy4hCp5HN.jpg",
+   "rating": 7.2,
+   "overview": "Im Bienenstock auf der Klatschmohnwiese wird eine Biene geboren, die gleich nachdem sie aus ihrer Zelle geschlüpft ist, besonders auffällt: die Biene Maja. Sie lacht, tanzt sofort aus der Reihe und bringt die Königin …",
+   "url": "https://www.themoviedb.org/tv/61740"
   },
   "t12589": {
    "title": "Unser Sandmännchen",
@@ -4367,6 +4524,15 @@
    "overview": "Das kleine rote Huhn Piper ist eine angehende Schriftstellerin. Mit ihrer blühenden Fantasie schreibt sie Geschichten um und stürzt sich in deren Handlung, um unvergessliche Abenteuer zu erleben.",
    "url": "https://www.themoviedb.org/tv/209131"
   },
+  "t127635": {
+   "title": "Spidey und seine Super Freunde",
+   "year": 2021,
+   "type": "tv",
+   "poster": "/zElt9tnQeK2AZQ1CY0onJJOfkNC.jpg",
+   "rating": 7.1,
+   "overview": "Unser allerliebster Netze-Werfer leistet alleine schon tolle Arbeit. Aber Spidey merkt, dass es mit einigen Super-Helden-Freunden an seiner Seite noch besser klappt, Bösewichte zu bekämpfen und Menschen aus der Not zu …",
+   "url": "https://www.themoviedb.org/tv/127635"
+  },
   "t9834": {
    "title": "Der kleine Bär",
    "year": 1995,
@@ -4393,6 +4559,15 @@
    "rating": 6.8,
    "overview": "Die Serie handelt von den Abenteuern des kleinen, süßen, gutherzigen wie auch etwas naiven und tollpatschigen Mädchens Mascha und des harmonieliebenden aber durchaus reizbaren Bären, der früher ein Zirkusbär war.",
    "url": "https://www.themoviedb.org/tv/46080"
+  },
+  "t2304": {
+   "title": "Thomas die kleine Lokomotive & seine Freunde",
+   "year": 1984,
+   "type": "tv",
+   "poster": "/s4mVcAOe32rnfa1y4jX67O8SzVF.jpg",
+   "rating": 6.8,
+   "overview": "Die Geschichten von Thomas und seinen Freunden handeln von der Zusammenarbeit und dem Zusammenleben ganz vieler unterschiedlicher Fahrzeuge (wobei Lokomotiven die Hauptcharaktere sind), die auf der fiktiven britischen …",
+   "url": "https://www.themoviedb.org/tv/2304"
   },
   "t67059": {
    "title": "Wortparty",
@@ -4429,6 +4604,15 @@
    "rating": 6.7,
    "overview": "",
    "url": "https://www.themoviedb.org/tv/1458"
+  },
+  "t61071": {
+   "title": "Yakari",
+   "year": 2005,
+   "type": "tv",
+   "poster": "/dPCHZugqg6l5kEtmf9V9Tkfr4Zk.jpg",
+   "rating": 6.7,
+   "overview": "Yakari ist ein fröhlicher Indianerjunge mit einer grenzenlosen Neugier für die Welt und großem Respekt für die Natur und alle Tiere. Großer Adler, sein Totem und Beschützer, stattet den kleinen Sioux deshalb mit einer …",
+   "url": "https://www.themoviedb.org/tv/61071"
   },
   "t218576": {
    "title": "Das kleine Walhorn",
@@ -4529,6 +4713,42 @@
    "overview": "Feuerwehrmann Sam und seine Kollegen haben im beschaulichen Städtchen Pontypandy mächtig was zu tun. Für alle, die’s nicht wissen: Pontypandy liegt im englischen Wales, dort wo sich ein Dörfchen ans andere reiht, Schafe …",
    "url": "https://www.themoviedb.org/tv/5200"
   },
+  "t32388": {
+   "title": "Ben & Hollys kleines Königreich",
+   "year": 2009,
+   "type": "tv",
+   "poster": "/iJfBAzPNojxE3LTcUhrev7TR0eH.jpg",
+   "rating": 6.1,
+   "overview": "In einem sehr kleinen Schloss auf einer Lichtung wohnt Holly - eine klitzekleine Feenprinzessin. Ihr bester Freund ist Ben, der winzigkleine Elf, der im Elfenbaum im nahegelegenen Wald lebt. Die Beiden verbringen jede …",
+   "url": "https://www.themoviedb.org/tv/32388"
+  },
+  "t77410": {
+   "title": "Muppet Babies",
+   "year": 2018,
+   "type": "tv",
+   "poster": "/mKO39v4anUjh73s9NIIRp8HKlqm.jpg",
+   "rating": 6.1,
+   "overview": "Bei den \"Muppet Babies\" geht es um die fantasievollen Abenteuer der kleinen Rasselbande. Nanny passt auf die Kleinen auf und versucht ihnen beizubringen, dass jedes noch so kleine Problem in diesem Universum mit einer …",
+   "url": "https://www.themoviedb.org/tv/77410"
+  },
+  "t154820": {
+   "title": "Alice in der Wunderland-Bäckerei",
+   "year": 2022,
+   "type": "tv",
+   "poster": "/eqvcXESZfmDSmLcUxG76jYEEXMn.jpg",
+   "rating": 6.1,
+   "overview": "Als die junge Alice das verzauberte Kochbuch ihrer Urgroßmutter erbt, übernimmt sie die Leitung der Bäckerei im Wunderland und entdeckt die Magie des Essens und seine Fähigkeit, Menschen zusammenzubringen.",
+   "url": "https://www.themoviedb.org/tv/154820"
+  },
+  "t10938": {
+   "title": "Bob der Baumeister",
+   "year": 1999,
+   "type": "tv",
+   "poster": "/4sIGef8EKGRlADRfWeUMS0T2Gat.jpg",
+   "rating": 6,
+   "overview": "Straßen bauen, Leitungen legen oder Reparaturen durchführen? Kein Problem für Bob den Baumeister! Ab sofort schaufelt und hämmert er mit seiner lustigen Truppe, wo immer er gebraucht wird. Die Bagger Baggi und Budel …",
+   "url": "https://www.themoviedb.org/tv/10938"
+  },
   "t62702": {
    "title": "Benjamin Blümchen",
    "year": 1989,
@@ -4547,6 +4767,15 @@
    "overview": "In Begleitung seiner Familie erkundet Bobo die Welt um sich herum und nimmt seine kleinen Zuschauer mit auf Entdeckungstour. Er geht mit Mama einkaufen oder unternimmt einen Ausflug zur Oma. Der erste Arztbesuch …",
    "url": "https://www.themoviedb.org/tv/69389"
   },
+  "t72089": {
+   "title": "Welpen Freunde",
+   "year": 2017,
+   "type": "tv",
+   "poster": "/63XySSj4Dv4HXduwbaYjoYMNxX2.jpg",
+   "rating": 5.5,
+   "overview": "Die Mops-Welpen Bingo und Rolly haben viel Spaß und fangen an herumzustreunen sobald ihr Besitzer Bob das Haus verlässt. Sie machen die Nachbarschaft unsicher und erleben viele Abenteuer.",
+   "url": "https://www.themoviedb.org/tv/72089"
+  },
   "t201478": {
    "title": "SuperKitties",
    "year": 2023,
@@ -4555,6 +4784,96 @@
    "rating": 5.4,
    "overview": "Bitsy, Ginny, Sparks und Buddy sind...Superkitties! Diese vier Katzen sind auf der Mission, die Welt zu einem freundlicheren und schöneren Ort zu machen, indem sie Unrecht korrigieren, wo immer sie auftauchen.",
    "url": "https://www.themoviedb.org/tv/201478"
+  },
+  "t67459": {
+   "title": "Die Stinky & Dirty Show",
+   "year": 2016,
+   "type": "tv",
+   "poster": "/nepw7xPqA6oiwhyh5YfhU5byLzL.jpg",
+   "rating": 5.4,
+   "overview": "„The Stinky & Dirty Show“ erzählt von den Abenteuern und Missgeschicken zweier ungewöhnlicher Helden: den beiden besten Freunden Mülllaster Stinky und Baggerlader Dirty. Egal, ob sie ihren Kumpel Mighty, den Schlepper …",
+   "url": "https://www.themoviedb.org/tv/67459"
+  },
+  "t204087": {
+   "title": "Flip & Flop",
+   "year": 2022,
+   "type": "tv",
+   "poster": "/1Jl2E3JlWUXbEuxurRFnbveIIHv.jpg",
+   "rating": 5.3,
+   "overview": "Die gefiederten Freunde Flip und Flop könnten nicht unterschiedlicher sein, aber in dieser Vorschulserie lernen sie, wie sie das Beste aus sich herausholen können.",
+   "url": "https://www.themoviedb.org/tv/204087"
+  },
+  "t205164": {
+   "title": "Eule Eva",
+   "year": 2023,
+   "type": "tv",
+   "poster": "/yVXkv8IYQoyfcXV3Mf7STpHhp9H.jpg",
+   "rating": 5.3,
+   "overview": "Begleite Eva bei ihren Abenteuern in den Bäumen und erlebe federhaften Spaß. Jeden Abend lernt sie etwas Neues und hilft, wo immer sie kann.",
+   "url": "https://www.themoviedb.org/tv/205164"
+  },
+  "t34449": {
+   "title": "Zoés Zauberschrank",
+   "year": 2010,
+   "type": "tv",
+   "poster": "/dREKPpA6pvpzxdoZmHbzMDow6C0.jpg",
+   "rating": 5.2,
+   "overview": "jeder Folge schlüpfen Zoe und ihre Freunde in eine andere Rolle und tauchen ein in eine Phantasiewelt. Dort helfen sie dann den Bewohnern dieser Welt, meist mit einem kleinen Lied auf den Lippen. In jeder Episode wird …",
+   "url": "https://www.themoviedb.org/tv/34449"
+  },
+  "t93519": {
+   "title": "Helpsters",
+   "year": 2019,
+   "type": "tv",
+   "poster": "/zqFCwSsAhxMx2LXwKcO4IO9V1Z4.jpg",
+   "rating": 5,
+   "overview": "Cody und die anderen munteren Monster lieben es, Probleme zu lösen. Von Partys über Bergsteigen bis hin zu Zaubertricks – die Helpsters wissen Rat. Denn für Probleme groß und klein sind sie deine Helferlein.",
+   "url": "https://www.themoviedb.org/tv/93519"
+  },
+  "t139282": {
+   "title": "Pip und Posy",
+   "year": 2021,
+   "type": "tv",
+   "poster": "/nm1giWXxr0z7p5WHGFXUabxND8W.jpg",
+   "rating": 4.9,
+   "overview": "Das Kaninchen Pip und die Maus Posy sind beste Freunde und erleben gemeinsam viele tolle Abenteuer.",
+   "url": "https://www.themoviedb.org/tv/139282"
+  },
+  "t205258": {
+   "title": "Sago Mini Freunde!",
+   "year": 2022,
+   "type": "tv",
+   "poster": "/pYgq2RJoZCUI1cXWpphsYL5YDAa.jpg",
+   "rating": 4.8,
+   "overview": "Willkommen in Sagoville. Hier liebt es Harvey zu spielen und neue, lustige Wege zu finden Spaß zu haben. Harvey und seine besten Freunde erleben und erkunden die Welt mit viel Fantasie und drücken Dankbarkeit, egal ob …",
+   "url": "https://www.themoviedb.org/tv/205258"
+  },
+  "t66091": {
+   "title": "Der Mondbär",
+   "year": 2007,
+   "type": "tv",
+   "poster": "/5KLpa3GGjcViRihisqcZDpCplDK.jpg",
+   "rating": 0,
+   "overview": "Der kleine Bär liebt den Mond über alles. Deshalb wird er von seinen Freunden \"Mondbär\" genannt. Um dem Mond ganz nahe zu sein, holt ihn der kleine Bär eines Tages vom Himmel in sein Häuschen. Die Tiere des Waldes …",
+   "url": "https://www.themoviedb.org/tv/66091"
+  },
+  "t69501": {
+   "title": "Bing",
+   "year": 2014,
+   "type": "tv",
+   "poster": "/2p7S8pkFQsmZjSLaCZmCphdLaXz.jpg",
+   "rating": 0,
+   "overview": "Für den kleinen, munteren, pechschwarzen Hasen Bing ist jeder Tag ein Abenteuer – egal, ob er sich mit seinen Freunden auf dem Spielplatz trifft, im Garten einen Frosch entdeckt oder in der Küche den Mixer mit Möhren …",
+   "url": "https://www.themoviedb.org/tv/69501"
+  },
+  "t2437": {
+   "title": "Pocoyo",
+   "year": 2005,
+   "type": "tv",
+   "poster": "/1fmaC3t96Napg7TR9SsfOX8q11X.jpg",
+   "rating": 0,
+   "overview": "Die Welt ist voller Überraschungen! Besonders für Pocoyo, den kleinen Jungen mit dem blauen Hut, der voller Neugier steckt und der mit seinen Freunden immer wieder auf Unbekanntes in seiner Umwelt stößt. Für den …",
+   "url": "https://www.themoviedb.org/tv/2437"
   }
  }
 }
