@@ -89,8 +89,13 @@ Rubriken gehen quer über alle Dienste und stehen in `config/services.json` unte
 
 - `titles`: je Zeile „Titel (Jahr)“, am besten der Originaltitel. Das Jahr ist optional, hilft aber bei gleichnamigen Titeln (Erscheinungsjahr bzw. Start der Serie; eine Abweichung um ein Jahr ist erlaubt).
 - Bei jedem Lauf sucht das Skript jeden Titel über `/search/movie` bzw. `/search/tv` und fragt ab, bei welchen der konfigurierten Dienste er per Abo, kostenlos oder mit Werbung läuft.
-- Gezeigt wird nur, was gerade verfügbar ist, sortiert nach TMDB-Bewertung, höchstens `perType` je Typ. Unter dem Poster steht, bei welchen Diensten.
+- Gezeigt wird nur, was gerade verfügbar ist, sortiert nach TMDB-Bewertung, höchstens `perType` je Typ (allgemein 20, je Rubrik überschreibbar). Unter dem Poster steht, bei welchen Diensten.
 - Das Log der Action zeigt für jeden Eintrag, welcher TMDB-Titel gefunden wurde und wo er läuft. Trifft die Suche daneben, den Titel genauer schreiben oder das Jahr ergänzen.
+
+Die Rubrik „Kinder ab 4“ nutzt zwei zusätzliche Prüfungen, damit kein unpassender Titel hineinrutscht:
+
+- `"strictYear": true`: Weicht das Jahr um mehr als eins ab, gilt der Titel als nicht gefunden. Ohne diese Angabe nimmt das Skript dann den ersten Treffer.
+- `"maxFsk": 0`: Titel, für die TMDB eine höhere deutsche Altersfreigabe kennt, werden ausgelassen und im Log gemeldet. Fehlt die Angabe bei TMDB, bleibt der Titel drin; die Auswahl der Liste zählt dann allein.
 
 ## Schema von `public/data.json`
 
@@ -105,7 +110,7 @@ Rubriken gehen quer über alle Dienste und stehen in `config/services.json` unte
       "name": "Cosy Krimis",
       "description": "Gemütliche Krimis …",
       "icon": "🔍",                          // Emoji für den Chip oder null
-      "movies": ["m9876"],                   // nach TMDB-Bewertung sortiert (max. 20)
+      "movies": ["m9876"],                   // nach TMDB-Bewertung sortiert (max. 20, "Kinder ab 4" max. 40)
       "series": ["t5432"],
       "available": { "m9876": ["netflix", "zdf"] }, // bei welchen Diensten (IDs aus "services") der Titel läuft
       "stale": true                          // nur vorhanden, wenn der Abruf scheiterte

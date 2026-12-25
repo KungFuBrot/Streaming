@@ -121,6 +121,8 @@ async function discover(type, providerIds, cfg) {
 // Eine Rubrik ist eine handverlesene Liste "Titel (Jahr)" in config/services.json.
 // Jeder Titel wird bei TMDB per Namen gesucht; gezeigt wird nur, was gerade bei
 // einem der Dienste läuft, sortiert nach TMDB-Bewertung.
+// Für Kinderlisten: strictYear verwirft Treffer mit falschem Jahr, maxFsk
+// lässt Titel mit höherer Altersfreigabe weg.
 
 function parseEntry(raw) {
   const m = raw.match(/^(.*?)\s*\((\d{4})\)\s*$/);
@@ -132,7 +134,7 @@ function itemYear(item, type) {
   return date ? Number(date.slice(0, 4)) : null;
 }
 
-async function findTitle(type, entry, cfg) {
+async function findTitle(type, entry, cfg, strictYear = false) {
   const search = (year) => tmdb(`/search/${type}`, {
     query: entry.query,
     language: cfg.language,
@@ -147,6 +149,7 @@ async function findTitle(type, entry, cfg) {
   if (entry.year) {
     const near = results.find((r) => Math.abs((itemYear(r, type) ?? 0) - entry.year) <= 1);
     if (near) return near;
+    if (strictYear) return null;
   }
   return results[0];
 }
@@ -159,6 +162,18 @@ async function availableAt(type, id, cfg, services) {
   return services.filter((s) => s.providers.some((p) => ids.has(p))).map((s) => s.id);
 }
 
+// Deutsche Altersfreigabe laut TMDB als Zahl, null wenn keine eingetragen ist.
+// Bei mehreren Angaben zählt die strengste.
+async function fskOf(type, id, cfg) {
+  const data = await tmdb(type === 'movie' ? `/movie/${id}/release_dates` : `/tv/${id}/content_ratings`);
+  const ratings = (data.results || [])
+    .filter((r) => r.iso_3166_1 === cfg.region)
+    .flatMap((r) => (type === 'movie' ? (r.release_dates || []).map((d) => d.certification) : [r.rating]))
+    .filter((r) => /^\d+$/.test(r ?? ''))
+    .map(Number);
+  return ratings.length ? Math.max(...ratings) : null;
+}
+
 async function buildCollection(col, cfg, services, titles) {
   const entry = { id: col.id, name: col.name, description: col.description || '', movies: [], series: [], available: {} };
   const names = Object.fromEntries(services.map((s) => [s.id, s.name]));
@@ -167,7 +182,7 @@ async function buildCollection(col, cfg, services, titles) {
   for (const [type, list] of [['movie', entry.movies], ['tv', entry.series]]) {
     const candidates = [];
     for (const raw of col.titles?.[type] || []) {
-      const item = await findTitle(type, parseEntry(raw), cfg);
+      const item = await findTitle(type, parseEntry(raw), cfg, col.strictYear);
       if (!item) {
         warn(`Rubrik ${col.name}: nicht gefunden: ${raw} (${type})`);
         notFound++;
@@ -177,10 +192,18 @@ async function buildCollection(col, cfg, services, titles) {
       const where = await availableAt(type, item.id, cfg, services);
       const found = `${type === 'movie' ? item.title : item.name} (${itemYear(item, type) ?? '?'})`;
       log(`  ${raw} -> ${key} ${found} ★${item.vote_average ?? '-'}: ${where.map((id) => names[id]).join(', ') || 'bei keinem Dienst'}`);
-      if (where.length && !candidates.some((c) => c.key === key)) candidates.push({ key, item, where });
+      if (!where.length || candidates.some((c) => c.key === key)) continue;
+      if (col.maxFsk != null) {
+        const fsk = await fskOf(type, item.id, cfg);
+        if (fsk > col.maxFsk) {
+          warn(`Rubrik ${col.name}: ausgelassen, FSK ${fsk}: ${found}`);
+          continue;
+        }
+      }
+      candidates.push({ key, item, where });
     }
     candidates.sort((a, b) => (b.item.vote_average ?? 0) - (a.item.vote_average ?? 0) || (b.item.vote_count ?? 0) - (a.item.vote_count ?? 0));
-    for (const c of candidates.slice(0, cfg.perType)) {
+    for (const c of candidates.slice(0, col.perType ?? cfg.perType)) {
       titles[c.key] ??= toTitle(c.item, type);
       list.push(c.key);
       entry.available[c.key] = c.where;

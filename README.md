@@ -1,6 +1,6 @@
 # Was läuft gerade? (What's on?) 🍿
 
-The currently most popular films and series per streaming service in Germany, plus the sections "Aktuell top" (across all services) and "Cosy Krimis" (cosy mysteries, hand-picked, showing where they are currently available). The site itself is in German.
+The currently most popular films and series per streaming service in Germany, plus the sections "Aktuell top" (across all services), "Cosy Krimis" (cosy mysteries) and "Kinder ab 4" (for children aged 4 and up). The last two are hand-picked and show where each title is currently available. The site itself is in German.
 
 ### ➜ [kungfubrot.github.io/Streaming](https://kungfubrot.github.io/Streaming/)
 
