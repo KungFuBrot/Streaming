@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T12:16:55.648Z",
+ "generated": "2026-12-25T14:44:50.288Z",
  "version": 1,
  "region": "DE",
  "collections": [
@@ -348,6 +348,325 @@
     ]
    },
    "icon": "🔍"
+  },
+  {
+   "id": "kinder",
+   "name": "Kinder ab 4",
+   "description": "Handverlesene Filme und Serien für Kinder ab etwa 4 Jahren, sofern sie gerade bei einem der Dienste oben laufen. Wo TMDB eine Altersfreigabe kennt, ist es FSK 0. Sortiert nach TMDB-Bewertung.",
+   "movies": [
+    "m8392",
+    "m28118",
+    "m675445",
+    "m250480",
+    "m15400",
+    "m227973",
+    "m263109",
+    "m785545",
+    "m51162",
+    "m13682",
+    "m81684",
+    "m374251",
+    "m1205520",
+    "m499088",
+    "m570701",
+    "m1058054",
+    "m387587",
+    "m15655",
+    "m13691",
+    "m655424",
+    "m152581",
+    "m681260",
+    "m912802",
+    "m261103",
+    "m494603",
+    "m425218",
+    "m385388",
+    "m29561",
+    "m710212",
+    "m888322",
+    "m423516",
+    "m532811"
+   ],
+   "series": [
+    "t40625",
+    "t82728",
+    "t70272",
+    "t219056",
+    "t106009",
+    "t64389",
+    "t195407",
+    "t41302",
+    "t110948",
+    "t3902",
+    "t111834",
+    "t91249",
+    "t62475",
+    "t69926",
+    "t46928",
+    "t12589",
+    "t87822",
+    "t209131",
+    "t57532",
+    "t9834",
+    "t70437",
+    "t46080",
+    "t67059",
+    "t112148",
+    "t3934",
+    "t1458",
+    "t218576",
+    "t76663",
+    "t133152",
+    "t19889",
+    "t12225",
+    "t70823",
+    "t65740",
+    "t10620",
+    "t112442",
+    "t46262",
+    "t5200",
+    "t62702",
+    "t69389",
+    "t201478"
+   ],
+   "available": {
+    "m8392": [
+     "netflix"
+    ],
+    "m28118": [
+     "disney",
+     "zdf"
+    ],
+    "m675445": [
+     "netflix",
+     "disney"
+    ],
+    "m250480": [
+     "disney"
+    ],
+    "m15400": [
+     "disney"
+    ],
+    "m227973": [
+     "disney"
+    ],
+    "m263109": [
+     "disney"
+    ],
+    "m785545": [
+     "netflix"
+    ],
+    "m51162": [
+     "disney"
+    ],
+    "m13682": [
+     "disney"
+    ],
+    "m81684": [
+     "disney",
+     "zdf"
+    ],
+    "m374251": [
+     "zdf"
+    ],
+    "m1205520": [
+     "zdf"
+    ],
+    "m499088": [
+     "disney"
+    ],
+    "m570701": [
+     "zdf"
+    ],
+    "m1058054": [
+     "zdf"
+    ],
+    "m387587": [
+     "disney"
+    ],
+    "m15655": [
+     "disney"
+    ],
+    "m13691": [
+     "disney"
+    ],
+    "m655424": [
+     "zdf"
+    ],
+    "m152581": [
+     "zdf"
+    ],
+    "m681260": [
+     "disney"
+    ],
+    "m912802": [
+     "zdf"
+    ],
+    "m261103": [
+     "prime"
+    ],
+    "m494603": [
+     "zdf"
+    ],
+    "m425218": [
+     "prime"
+    ],
+    "m385388": [
+     "prime"
+    ],
+    "m29561": [
+     "disney"
+    ],
+    "m710212": [
+     "prime",
+     "disney"
+    ],
+    "m888322": [
+     "prime"
+    ],
+    "m423516": [
+     "prime",
+     "disney"
+    ],
+    "m532811": [
+     "disney",
+     "zdf"
+    ],
+    "t40625": [
+     "disney"
+    ],
+    "t82728": [
+     "disney"
+    ],
+    "t70272": [
+     "prime",
+     "zdf"
+    ],
+    "t219056": [
+     "appletv"
+    ],
+    "t106009": [
+     "netflix"
+    ],
+    "t64389": [
+     "prime",
+     "zdf"
+    ],
+    "t195407": [
+     "netflix"
+    ],
+    "t41302": [
+     "zdf"
+    ],
+    "t110948": [
+     "appletv"
+    ],
+    "t3902": [
+     "netflix",
+     "disney"
+    ],
+    "t111834": [
+     "appletv"
+    ],
+    "t91249": [
+     "appletv"
+    ],
+    "t62475": [
+     "netflix",
+     "prime",
+     "disney",
+     "zdf"
+    ],
+    "t69926": [
+     "netflix"
+    ],
+    "t46928": [
+     "disney"
+    ],
+    "t12589": [
+     "prime"
+    ],
+    "t87822": [
+     "netflix"
+    ],
+    "t209131": [
+     "appletv"
+    ],
+    "t57532": [
+     "netflix"
+    ],
+    "t9834": [
+     "prime"
+    ],
+    "t70437": [
+     "netflix"
+    ],
+    "t46080": [
+     "netflix",
+     "prime"
+    ],
+    "t67059": [
+     "netflix"
+    ],
+    "t112148": [
+     "appletv"
+    ],
+    "t3934": [
+     "disney"
+    ],
+    "t1458": [
+     "prime"
+    ],
+    "t218576": [
+     "netflix"
+    ],
+    "t76663": [
+     "netflix"
+    ],
+    "t133152": [
+     "appletv"
+    ],
+    "t19889": [
+     "disney"
+    ],
+    "t12225": [
+     "netflix",
+     "prime",
+     "disney"
+    ],
+    "t70823": [
+     "disney"
+    ],
+    "t65740": [
+     "netflix",
+     "zdf"
+    ],
+    "t10620": [
+     "prime"
+    ],
+    "t112442": [
+     "netflix"
+    ],
+    "t46262": [
+     "disney"
+    ],
+    "t5200": [
+     "netflix",
+     "prime"
+    ],
+    "t62702": [
+     "prime"
+    ],
+    "t69389": [
+     "netflix",
+     "prime",
+     "disney"
+    ],
+    "t201478": [
+     "disney"
+    ]
+   },
+   "icon": "🧸"
   }
  ],
  "services": [
@@ -419,16 +738,16 @@
     "m687163",
     "m27205",
     "m671",
-    "m120",
     "m1137888",
+    "m120",
     "m8871",
     "m122",
+    "m5255",
     "m508",
     "m1581",
     "m414906",
     "m76341",
     "m10719",
-    "m5255",
     "m121",
     "m5825",
     "m673",
@@ -549,16 +868,16 @@
     "t248830",
     "t87917",
     "t270476",
-    "t90282",
     "t93740",
+    "t90282",
     "t136311",
     "t80752",
+    "t196322",
     "t277439",
     "t202411",
     "t127235",
-    "t196322",
-    "t241609",
-    "t156933"
+    "t225171",
+    "t203744"
    ]
   },
   {
@@ -591,26 +910,26 @@
     "m116412"
    ],
    "series": [
-    "t14509",
     "t790",
+    "t14509",
     "t12786",
-    "t40758",
     "t63613",
+    "t40758",
     "t19885",
     "t108255",
     "t6127",
     "t53193",
     "t66980",
+    "t70837",
     "t35872",
     "t50180",
-    "t70837",
+    "t209809",
     "t157282",
     "t62474",
-    "t209809",
-    "t119293",
-    "t84971",
     "t61431",
-    "t126116"
+    "t126116",
+    "t97085",
+    "t84971"
    ]
   },
   {
@@ -646,8 +965,8 @@
     "t79744",
     "t23915",
     "t84773",
-    "t37680",
     "t5500",
+    "t37680",
     "t41956",
     "t41149",
     "t67136",
@@ -655,14 +974,14 @@
     "t40862",
     "t19758",
     "t41018",
+    "t303745",
     "t194766",
-    "t12173",
     "t40905",
     "t36301",
+    "t12173",
+    "t253372",
     "t62022",
-    "t303745",
-    "t273913",
-    "t253372"
+    "t21116"
    ]
   },
   {
@@ -1785,7 +2104,7 @@
    "year": 2026,
    "type": "tv",
    "poster": "/hnZrbenpcBFvUIaXGNKxBeVwvE6.jpg",
-   "rating": 7.5,
+   "rating": 7.6,
    "overview": "Als ein totgeglaubtes Opfer des berüchtigten Serienmörders Jurek Walter unerwartet lebend aufgefunden wird, beginnt für Detective Jonah Lynn ein Wettlauf gegen die Zeit, denn eine Person wird immer noch vermisst …",
    "url": "https://www.themoviedb.org/tv/292741"
   },
@@ -1861,15 +2180,6 @@
    "overview": "Warnungen vor einem Fluch halten den Bürgermeister einer Kleinstadt in Neuengland nicht davon ab, den Ort zum Touristen-Hotspot zu machen.",
    "url": "https://www.themoviedb.org/tv/270476"
   },
-  "t90282": {
-   "title": "The Morning Show",
-   "year": 2019,
-   "type": "tv",
-   "poster": "/y9x2R87yt2U616736NJrP0d56dt.jpg",
-   "rating": 7.7,
-   "overview": "Schonungslos ehrlich blickt die Dramaserie hinter die Kulissen des Frühstücksfernsehens und zeigt die Arbeitswelt der Menschen, die Amerika beim Aufwachen helfen.",
-   "url": "https://www.themoviedb.org/tv/90282"
-  },
   "t93740": {
    "title": "Foundation",
    "year": 2021,
@@ -1878,6 +2188,15 @@
    "rating": 7.7,
    "overview": "Eine Gruppe Ausgestoßener wagt den monumentalen Versuch, die menschliche Zivilisation inmitten des Untergangs des Galactic Empire zu retten und neu aufzubauen.",
    "url": "https://www.themoviedb.org/tv/93740"
+  },
+  "t90282": {
+   "title": "The Morning Show",
+   "year": 2019,
+   "type": "tv",
+   "poster": "/y9x2R87yt2U616736NJrP0d56dt.jpg",
+   "rating": 7.7,
+   "overview": "Schonungslos ehrlich blickt die Dramaserie hinter die Kulissen des Frühstücksfernsehens und zeigt die Arbeitswelt der Menschen, die Amerika beim Aufwachen helfen.",
+   "url": "https://www.themoviedb.org/tv/90282"
   },
   "t136311": {
    "title": "Shrinking",
@@ -1896,6 +2215,15 @@
    "rating": 8.1,
    "overview": "Weit in einer dystopischen Zukunft hat die Menschheit ihr Augenlicht verloren - und muss als Gesellschaft neue Wege finden, um zu interagieren, zu bauen, zu jagen und zu überleben. All das wird herausgefordert, als eine …",
    "url": "https://www.themoviedb.org/tv/80752"
+  },
+  "t196322": {
+   "title": "Dark Matter – Der Zeitenläufer",
+   "year": 2024,
+   "type": "tv",
+   "poster": "/jVZk29tNsqMf0BDABNPMWu6InPt.jpg",
+   "rating": 7.8,
+   "overview": "Jason Dessen wird in eine alternative Version seines Lebens entführt. Um zu seiner echten Familie zurückzukehren, begibt er sich auf eine beklemmende Reise, um sie vor dem furchterregendsten Feind überhaupt zu retten …",
+   "url": "https://www.themoviedb.org/tv/196322"
   },
   "t277439": {
    "title": "Kap der Angst",
@@ -1924,32 +2252,23 @@
    "overview": "Die Existenz der Menschheit wird durch eine außerirdische Spezies bedroht. Die Ereignisse entwickeln sich in Echtzeit aus der Perspektive von fünf Charakteren rund um den Globus, die versuchen, das sich ausbreitende …",
    "url": "https://www.themoviedb.org/tv/127235"
   },
-  "t196322": {
-   "title": "Dark Matter – Der Zeitenläufer",
-   "year": 2024,
-   "type": "tv",
-   "poster": "/jVZk29tNsqMf0BDABNPMWu6InPt.jpg",
-   "rating": 7.8,
-   "overview": "Jason Dessen wird in eine alternative Version seines Lebens entführt. Um zu seiner echten Familie zurückzukehren, begibt er sich auf eine beklemmende Reise, um sie vor dem furchterregendsten Feind überhaupt zu retten …",
-   "url": "https://www.themoviedb.org/tv/196322"
-  },
-  "t241609": {
-   "title": "Your Friends & Neighbors",
+  "t225171": {
+   "title": "Pluribus",
    "year": 2025,
    "type": "tv",
-   "poster": "/8ZZkBJEdHl5WdWuv9fqQzjBAVea.jpg",
-   "rating": 7.7,
-   "overview": "Als sich ein Finanzmogul plötzlich ohne Frau und Job im Leben wiederfindet, beginnt er damit seine wohlhabenden Nachbarn zu bestehlen, um sich über Wasser zu halten. Erst gibt ihm das Ganze einen seltsamen Kick - doch …",
-   "url": "https://www.themoviedb.org/tv/241609"
+   "poster": "/9jZcSqGD7ZzmsexpE1rPJh5JVYd.jpg",
+   "rating": 7.9,
+   "overview": "Ausgerechnet der unglücklichste Mensch auf Erden soll die Welt vor dem Glück retten.",
+   "url": "https://www.themoviedb.org/tv/225171"
   },
-  "t156933": {
-   "title": "Aus Mangel an Beweisen",
+  "t203744": {
+   "title": "John Sugar",
    "year": 2024,
    "type": "tv",
-   "poster": "/j1lVe9Inh9ufcGCCDf1fB6HOk28.jpg",
-   "rating": 7.8,
-   "overview": "Ein brutaler Mord erschüttert die Staatsanwaltschaft von Chicago, als einer ihrer Mitarbeiter des Verbrechens beschuldigt wird und der Beschuldigte um den Zusammenhalt seiner Familie kämpfen muss.",
-   "url": "https://www.themoviedb.org/tv/156933"
+   "poster": "/qJ1x2XU2mSoZW2P5x9d0Y56Pfve.jpg",
+   "rating": 7.1,
+   "overview": "John Sugar ist ein gewandter Privatdetektiv, der die düsteren Teile des sonnigen Los Angeles durchstreift. Obwohl er nur das Gute im Menschen sieht, hütet er ein Geheimnis, das zu gefährlich ist, um es preiszugeben.",
+   "url": "https://www.themoviedb.org/tv/203744"
   },
   "m335": {
    "title": "Spiel mir das Lied vom Tod",
@@ -2131,15 +2450,6 @@
    "overview": "Schöne Bescherung: Die zwölfjährige Katharina fällt aus allen Wolken, als sie am Weihnachtsabend erfährt, dass ihr richtiger Vater der russische Matrose Alexei ist. Wutentbrannt verlässt sie ihre Eltern und bricht mit …",
    "url": "https://www.themoviedb.org/movie/116412"
   },
-  "t14509": {
-   "title": "In aller Freundschaft",
-   "year": 1998,
-   "type": "tv",
-   "poster": "/f8ZHSXNs5jyjMz3qg7mB2fqnTjP.jpg",
-   "rating": 5.6,
-   "overview": "Geschichten rund um die Belegschaft des fiktiven Krankenhauses Sachsenklinik in Leipzig.",
-   "url": "https://www.themoviedb.org/tv/14509"
-  },
   "t790": {
    "title": "Agatha Christie's Poirot",
    "year": 1989,
@@ -2148,6 +2458,15 @@
    "rating": 8.2,
    "overview": "Er ist klein und liebt seinen Schnurrbart. Er ist Belgier und hasst es, für einen Franzosen gehalten zu werden. Er verabscheut physische Gewalt und setzt immer auf seine kleinen grauen Zellen: Meisterdetektiv Hercule …",
    "url": "https://www.themoviedb.org/tv/790"
+  },
+  "t14509": {
+   "title": "In aller Freundschaft",
+   "year": 1998,
+   "type": "tv",
+   "poster": "/f8ZHSXNs5jyjMz3qg7mB2fqnTjP.jpg",
+   "rating": 5.6,
+   "overview": "Geschichten rund um die Belegschaft des fiktiven Krankenhauses Sachsenklinik in Leipzig.",
+   "url": "https://www.themoviedb.org/tv/14509"
   },
   "t12786": {
    "title": "Murdoch Mysteries",
@@ -2158,15 +2477,6 @@
    "overview": "Der schneidige Detektiv William Murdoch kehrt zurück und erweitert die Grenzen der Wissenschaft, um Torontos grausame Mordfälle zu lösen. Dabei bedient er sich für diese Zeit fortschrittlichster Methoden, wie der …",
    "url": "https://www.themoviedb.org/tv/12786"
   },
-  "t40758": {
-   "title": "Großstadtrevier",
-   "year": 1986,
-   "type": "tv",
-   "poster": "/fVsntDN3mQAuaDFGiJTKar7fRcu.jpg",
-   "rating": 5.9,
-   "overview": "Die Polizisten des 14. Reviers in Sankt Pauli setzen sich täglich mit verschiedensten Delikten auseinander. Dabei beschäftigen sie sich sowohl mit kleinen Delikten wie Diebstahl als auch mit Fällen von Drogen, Gewalt …",
-   "url": "https://www.themoviedb.org/tv/40758"
-  },
   "t63613": {
    "title": "In aller Freundschaft - Die jungen Ärzte",
    "year": 2015,
@@ -2175,6 +2485,15 @@
    "rating": 6.8,
    "overview": "Im Mittelpunkt der Geschichten steht ein junges Ärzteteam um den Oberarzt Dr. Niklas Ahrend im Johannes-Thal-Klinikum in Erfurt",
    "url": "https://www.themoviedb.org/tv/63613"
+  },
+  "t40758": {
+   "title": "Großstadtrevier",
+   "year": 1986,
+   "type": "tv",
+   "poster": "/fVsntDN3mQAuaDFGiJTKar7fRcu.jpg",
+   "rating": 5.9,
+   "overview": "Die Polizisten des 14. Reviers in Sankt Pauli setzen sich täglich mit verschiedensten Delikten auseinander. Dabei beschäftigen sie sich sowohl mit kleinen Delikten wie Diebstahl als auch mit Fällen von Drogen, Gewalt …",
+   "url": "https://www.themoviedb.org/tv/40758"
   },
   "t19885": {
    "title": "Sherlock",
@@ -2221,6 +2540,15 @@
    "overview": "Rauschhafter Exzess und extreme Armut, Emanzipation und Extremismus stehen sich im Berlin der 20er-Jahre gegenüber. Für Kunst und Kultur sind es „Goldene Jahre“, gleichzeitig blüht das Verbrechen. Die deutsche …",
    "url": "https://www.themoviedb.org/tv/66980"
   },
+  "t70837": {
+   "title": "Charité",
+   "year": 2017,
+   "type": "tv",
+   "poster": "/nxzbAZb4BbLt5AtYhvC0sn7ppBv.jpg",
+   "rating": 7.2,
+   "overview": "Berlin, 1888: Im Spannungsfeld zwischen bahnbrechender medizinischer Forschung und enormen gesellschaftlichen Umwälzungen ist die Charité auf dem Weg, das berühmteste Krankenhaus der Welt zu werden.",
+   "url": "https://www.themoviedb.org/tv/70837"
+  },
   "t35872": {
    "title": "Die Pfefferkörner",
    "year": 1999,
@@ -2239,14 +2567,14 @@
    "overview": "Die Serie spielt in Lübeck und zeigt den Ermittlungsalltag von Hauptkommissar Finn Kiesewetter.",
    "url": "https://www.themoviedb.org/tv/50180"
   },
-  "t70837": {
-   "title": "Charité",
-   "year": 2017,
+  "t209809": {
+   "title": "Ronja Räubertochter",
+   "year": 2024,
    "type": "tv",
-   "poster": "/nxzbAZb4BbLt5AtYhvC0sn7ppBv.jpg",
-   "rating": 7.2,
-   "overview": "Berlin, 1888: Im Spannungsfeld zwischen bahnbrechender medizinischer Forschung und enormen gesellschaftlichen Umwälzungen ist die Charité auf dem Weg, das berühmteste Krankenhaus der Welt zu werden.",
-   "url": "https://www.themoviedb.org/tv/70837"
+   "poster": "/8FJV0lA92txJSD8CktnQPL5nLE8.jpg",
+   "rating": 6.6,
+   "overview": "Die liebevolle, treue und furchtlose Tochter eines gesuchten Räuberhäuptlings findet im magischen und tückischen Wald ihres Vaters einen heimlichen Freund.",
+   "url": "https://www.themoviedb.org/tv/209809"
   },
   "t157282": {
    "title": "Sister Boniface Mysteries",
@@ -2266,33 +2594,6 @@
    "overview": "Das kleine, an der Nordsee gelegene Strandhotel Andersen öffnet seine Türen für die Sommersaison. Es kommen Gäste aus Kopenhagen und das Hotelpersonal arbeitet hart daran, die Besucher aus der Stadt zufriedenzustellen.",
    "url": "https://www.themoviedb.org/tv/62474"
   },
-  "t209809": {
-   "title": "Ronja Räubertochter",
-   "year": 2024,
-   "type": "tv",
-   "poster": "/8FJV0lA92txJSD8CktnQPL5nLE8.jpg",
-   "rating": 6.6,
-   "overview": "Die liebevolle, treue und furchtlose Tochter eines gesuchten Räuberhäuptlings findet im magischen und tückischen Wald ihres Vaters einen heimlichen Freund.",
-   "url": "https://www.themoviedb.org/tv/209809"
-  },
-  "t119293": {
-   "title": "Das Gipfeltreffen",
-   "year": 2020,
-   "type": "tv",
-   "poster": "/pYvW2VZSIuldjzTbOZo7Oeb6xha.jpg",
-   "rating": 7.3,
-   "overview": "Ab jetzt wird die Welt in ganz Deutschland gerettet. Der richtige Mann dafür ist Olaf Schubert. Aber wie mit allem, kann man ihn dabei nicht alleine lassen. Torsten Sträter, Johann König und Olaf Schubert sind die …",
-   "url": "https://www.themoviedb.org/tv/119293"
-  },
-  "t84971": {
-   "title": "Watzmann ermittelt",
-   "year": 2019,
-   "type": "tv",
-   "poster": "/9Gt7pmS6V9smC9ByNrES3RIG6ys.jpg",
-   "rating": 5.1,
-   "overview": "",
-   "url": "https://www.themoviedb.org/tv/84971"
-  },
   "t61431": {
    "title": "Agatha Christie: Mörderische Spiele",
    "year": 2009,
@@ -2310,6 +2611,24 @@
    "rating": 7.6,
    "overview": "Der ehemalige Lehrer Mark Cobden hat durch einen folgenschweren Unfall den Tod eines Unschuldigen zu verantworten. Gequält von Albträumen über seine Tat, tritt er reuevoll seine 4-jähtige Haftstrafe an. Von seiner …",
    "url": "https://www.themoviedb.org/tv/126116"
+  },
+  "t97085": {
+   "title": "Kommissar Van der Valk",
+   "year": 2020,
+   "type": "tv",
+   "poster": "/sei7PurhD6292IQsbsGeXG8RevF.jpg",
+   "rating": 6.4,
+   "overview": "Ein ungewöhnlicher Ermittler nimmt in der neuen Serie \"Kommissar Van der Valk\" die Arbeit auf. Titelheld in der Rolle des charismatischen Kommissars ist der britische TV-Star Marc Warren, der mit seiner kantigen …",
+   "url": "https://www.themoviedb.org/tv/97085"
+  },
+  "t84971": {
+   "title": "Watzmann ermittelt",
+   "year": 2019,
+   "type": "tv",
+   "poster": "/9Gt7pmS6V9smC9ByNrES3RIG6ys.jpg",
+   "rating": 5.1,
+   "overview": "",
+   "url": "https://www.themoviedb.org/tv/84971"
   },
   "m36557": {
    "title": "James Bond 007 - Casino Royale",
@@ -2500,15 +2819,6 @@
    "overview": "Jeden Dienstag, Mittwoch und Donnerstag bietet Markus Lanz in seiner Talkshow eine große Bandbreite an Gästen und Themen – politisch aktuell, gesellschaftspolitisch relevant, berührend, unterhaltsam.",
    "url": "https://www.themoviedb.org/tv/23915"
   },
-  "t37680": {
-   "title": "Suits",
-   "year": 2011,
-   "type": "tv",
-   "poster": "/vQiryp6LioFxQThywxbC6TuoDjy.jpg",
-   "rating": 8.2,
-   "overview": "Harvey Specter, einer der Top-Anwälte Manhattans, engagiert für seine renommierte Kanzlei den brillanten, aber etwas unmotivierten College-Abgänger Mike Ross. Dabei müssen beide verheimlichen, dass Mike eigentlich gar …",
-   "url": "https://www.themoviedb.org/tv/37680"
-  },
   "t5500": {
    "title": "SOKO München",
    "year": 1978,
@@ -2517,6 +2827,15 @@
    "rating": 5.3,
    "overview": "Das Sondereinsatzkommando in München muss täglich den verschiedensten Delikten auf den Grund gehen. Dabei reicht das Spektrum von Diebstahl und Steuerhinterziehung bis hin zum organisierten Menschenhandel und Mord.",
    "url": "https://www.themoviedb.org/tv/5500"
+  },
+  "t37680": {
+   "title": "Suits",
+   "year": 2011,
+   "type": "tv",
+   "poster": "/vQiryp6LioFxQThywxbC6TuoDjy.jpg",
+   "rating": 8.2,
+   "overview": "Harvey Specter, einer der Top-Anwälte Manhattans, engagiert für seine renommierte Kanzlei den brillanten, aber etwas unmotivierten College-Abgänger Mike Ross. Dabei müssen beide verheimlichen, dass Mike eigentlich gar …",
+   "url": "https://www.themoviedb.org/tv/37680"
   },
   "t41956": {
    "title": "Death in Paradise",
@@ -2581,6 +2900,15 @@
    "overview": "Die großen und kleinen Kriminalfälle der malerischen Hafenstadt Wismar an der Ostsee",
    "url": "https://www.themoviedb.org/tv/41018"
   },
+  "t303745": {
+   "title": "Undercover-Liebe",
+   "year": 2026,
+   "type": "tv",
+   "poster": "/fFcn3MngCVaQ19kAraXgmIOshN0.jpg",
+   "rating": 8.8,
+   "overview": "Yoon Yi-jun, der Erbe der Taekang-Gruppe, ist der Hauptverdächtige in einem Mordfall. Um die Wahrheit aufzudecken, schleust sich Kang Jae-hee als männlicher Sekretär ein. Doch je näher sie der Wahrheit kommen, desto …",
+   "url": "https://www.themoviedb.org/tv/303745"
+  },
   "t194766": {
    "title": "Der Sommer, als ich schön wurde",
    "year": 2022,
@@ -2589,15 +2917,6 @@
    "rating": 8,
    "overview": "Belly Conklin wird bald 16 und ist auf dem Weg zu ihrem Lieblingsort auf der Welt, Cousins Beach, um den Sommer mit ihrer Familie und den Fishers zu verbringen. Belly ist im letzten Jahr sehr erwachsen geworden, und sie …",
    "url": "https://www.themoviedb.org/tv/194766"
-  },
-  "t12173": {
-   "title": "Verbotene Liebe",
-   "year": 1995,
-   "type": "tv",
-   "poster": "/nO6PgeFkvsNN3PsE9xHSzqwCgNC.jpg",
-   "rating": 4.8,
-   "overview": "„Verbotene Liebe“ ist die dienstälteste tägliche Seifenoper der ARD und erhält ihren Titel durch die anfängliche Liebesbeziehung zwischen Jan Brandner und Julia von Anstetten, die zunächst nichts davon ahnen, dass sie …",
-   "url": "https://www.themoviedb.org/tv/12173"
   },
   "t40905": {
    "title": "SOKO Stuttgart",
@@ -2617,32 +2936,14 @@
    "overview": "Diese Mischung aus Polizei- und Arztserie erzählt vom Arbeitsalltag des 21. Hamburger Polizeikommissariats und des mit diesem eng kooperierenden fiktiven Elbkrankenhauses.",
    "url": "https://www.themoviedb.org/tv/36301"
   },
-  "t62022": {
-   "title": "Bettys Diagnose",
-   "year": 2015,
+  "t12173": {
+   "title": "Verbotene Liebe",
+   "year": 1995,
    "type": "tv",
-   "poster": "/iqjQzreyt8ahKAEAUXPEiC3O10F.jpg",
-   "rating": 4.6,
-   "overview": "Krankenschwester Bettina „Betty“ Dewald kämpft gemeinsam mit ihrer Kollegin und Freundin Lizzy für die Patienten und gegen den Krankenhausapparat.",
-   "url": "https://www.themoviedb.org/tv/62022"
-  },
-  "t303745": {
-   "title": "Undercover-Liebe",
-   "year": 2026,
-   "type": "tv",
-   "poster": "/fFcn3MngCVaQ19kAraXgmIOshN0.jpg",
-   "rating": 8.8,
-   "overview": "Yoon Yi-jun, der Erbe der Taekang-Gruppe, ist der Hauptverdächtige in einem Mordfall. Um die Wahrheit aufzudecken, schleust sich Kang Jae-hee als männlicher Sekretär ein. Doch je näher sie der Wahrheit kommen, desto …",
-   "url": "https://www.themoviedb.org/tv/303745"
-  },
-  "t273913": {
-   "title": "1, 2 oder 3",
-   "year": 1977,
-   "type": "tv",
-   "poster": "/fnY754XR7YizAlAxIKzQINwdiOA.jpg",
-   "rating": 9,
-   "overview": "Der erste Moderator war Michael Schanze, der von 1977 bis 1985 durch 59 Sendungen führte. Er verhalf der Sendung, die damals im Samstagnachmittag-Programm des ZDF lief, zu großer Popularität – nicht zuletzt durch sein …",
-   "url": "https://www.themoviedb.org/tv/273913"
+   "poster": "/nO6PgeFkvsNN3PsE9xHSzqwCgNC.jpg",
+   "rating": 4.8,
+   "overview": "„Verbotene Liebe“ ist die dienstälteste tägliche Seifenoper der ARD und erhält ihren Titel durch die anfängliche Liebesbeziehung zwischen Jan Brandner und Julia von Anstetten, die zunächst nichts davon ahnen, dass sie …",
+   "url": "https://www.themoviedb.org/tv/12173"
   },
   "t253372": {
    "title": "Das Institut",
@@ -2652,6 +2953,24 @@
    "rating": 7.5,
    "overview": "In \"The Institute\" wird der vierzehn Jahre alte Luke Ellis entführt. Das Kind gilt als Genie, das schließlich in dem sogenannten \"Institut\" wieder zu Bewusstsein kommt. In dieser Einrichtung befinden sich lauter Kinder …",
    "url": "https://www.themoviedb.org/tv/253372"
+  },
+  "t62022": {
+   "title": "Bettys Diagnose",
+   "year": 2015,
+   "type": "tv",
+   "poster": "/iqjQzreyt8ahKAEAUXPEiC3O10F.jpg",
+   "rating": 4.6,
+   "overview": "Krankenschwester Bettina „Betty“ Dewald kämpft gemeinsam mit ihrer Kollegin und Freundin Lizzy für die Patienten und gegen den Krankenhausapparat.",
+   "url": "https://www.themoviedb.org/tv/62022"
+  },
+  "t21116": {
+   "title": "Das Traumschiff",
+   "year": 1981,
+   "type": "tv",
+   "poster": "/6Jb2jvnbly0E0xLvpTCLsr9wD2O.jpg",
+   "rating": 4.8,
+   "overview": "Das Traumschiff fährt mit seinen Passagieren zu den schönsten Urlaubsorten der Welt, während sich an Bord alles um bittersüße Liebesgeschichten, Eifersucht und Versöhnung, Freundschaften und gefährdete Ehen dreht.",
+   "url": "https://www.themoviedb.org/tv/21116"
   },
   "m823219": {
    "title": "Flow",
@@ -3597,6 +3916,645 @@
    "rating": 6.3,
    "overview": "Der ehemalige Hamburger Polizist Hauke Jacobs lässt sich an der Ostsee in Schwanitz nieder, um dort als Tierarzt neu anzufangen. Er erwirbt ein altes bewohnbares Schiff, auf dem er sein neues Domizil einrichtet. Da sich …",
    "url": "https://www.themoviedb.org/tv/64838"
+  },
+  "m8392": {
+   "title": "Mein Nachbar Totoro",
+   "year": 1988,
+   "type": "movie",
+   "poster": "/bPBYikmzC8vP1Njdm6iUQv8eTKD.jpg",
+   "rating": 8.1,
+   "overview": "Die 8-jährige Satsuki und ihre kleine Schwester Mei ziehen mit ihrem Vater, einem Universitätsprofessor, auf das Land. Sie wollen in der Nähe ihrer Mutter sein, die sich in einem nahe gelegenen Krankenhaus von einer …",
+   "url": "https://www.themoviedb.org/movie/8392"
+  },
+  "m28118": {
+   "title": "Der Grüffelo",
+   "year": 2009,
+   "type": "movie",
+   "poster": "/w8Xw15aovfMq1nEUcyFA25Z8Cpe.jpg",
+   "rating": 7.4,
+   "overview": "Der große Wald ist voller Gefahren. Da ist es gut, wenn man einen starken Freund hat. Und wenn man keinen hat, erfindet man sich eben einen. Die kleine Maus ist allein im Wald unterwegs und trifft den Fuchs, der sie zur …",
+   "url": "https://www.themoviedb.org/movie/28118"
+  },
+  "m675445": {
+   "title": "Paw Patrol: Der Kinofilm",
+   "year": 2021,
+   "type": "movie",
+   "poster": "/g8u69Q7TPtpW6OJieqfR8Gp2v7o.jpg",
+   "rating": 7.3,
+   "overview": "Die Paw Patrol hat schon einige knifflige Einsätze in der Abenteuerbucht und den umliegenden Gebieten gehabt, um die Bewohner vor Gefahren zu schützen. Dieses Mal müssen sie eingreifen, um Bürgermeister Besserwisser …",
+   "url": "https://www.themoviedb.org/movie/675445"
+  },
+  "m250480": {
+   "title": "Die vielen Abenteuer von Winnie Puuh",
+   "year": 1977,
+   "type": "movie",
+   "poster": "/dcOyDVSfc7lWhKD5fGRHX6HeoSR.jpg",
+   "rating": 7.3,
+   "overview": "Im zauberhaften Hundertmorgenwald erleben der knuddelige Winnie Puuh und seine niedlichen Freunde, der quietschvergnügte Tigger, das schüchterne Ferkel, der Esel I-Aah und natürlich Christopher Robin, viele lustige und …",
+   "url": "https://www.themoviedb.org/movie/250480"
+  },
+  "m15400": {
+   "title": "Mickys fröhliche Weihnachten",
+   "year": 1999,
+   "type": "movie",
+   "poster": "/3REMCvjEM3C87Wtyh047kyD2Xpo.jpg",
+   "rating": 7.2,
+   "overview": "Micky, Minnie und all ihre beliebten Freunde erinnern sich immer wieder gerne an ihre schönsten Erlebnisse voller Zauber und Überraschungen. Micky und Minnie denken an das Jahr zurück, als sie erkannten, dass das …",
+   "url": "https://www.themoviedb.org/movie/15400"
+  },
+  "m227973": {
+   "title": "Die Peanuts - Der Film",
+   "year": 2015,
+   "type": "movie",
+   "poster": "/hPsNnTLF4MGsUCx6NyEwvoYkzRU.jpg",
+   "rating": 7,
+   "overview": "Es ist ein schicksalhafter Tag im Leben von Charlie Brown, als das kleine rothaarige Mädchen durch die Klassentür schreitet und sein Herz höher schlagen lässt. Sofort ist es um den Jungen geschehen! Dabei hat sich sein …",
+   "url": "https://www.themoviedb.org/movie/227973"
+  },
+  "m263109": {
+   "title": "Shaun das Schaf - Der Film",
+   "year": 2015,
+   "type": "movie",
+   "poster": "/9jmmgkFQJuCgbWFq3xGU13asRfd.jpg",
+   "rating": 7,
+   "overview": "Shaun hat sich in den Kopf gesetzt hat, sich selbst und den anderen Schäfchen endlich einmal einen freien Tag zu verschaffen. Doch der Versuch, den Bauern einen Tag lang ins Land der Träume zu schicken, geht gründlich …",
+   "url": "https://www.themoviedb.org/movie/263109"
+  },
+  "m785545": {
+   "title": "Shaun das Schaf: Wollige Bescherung",
+   "year": 2021,
+   "type": "movie",
+   "poster": "/qBXSDCH4RNOOqwmrm9XiYOarEkE.jpg",
+   "rating": 7,
+   "overview": "Es ist Weihnachtszeit auf der Farm. Die Schafe freuen sich auf das festliche Treiben und dekorieren den Stall. Shaun will mit Timmy die Socken des Farmers stibitzen, weil darin noch viel mehr Geschenke und Süßigkeiten …",
+   "url": "https://www.themoviedb.org/movie/785545"
+  },
+  "m51162": {
+   "title": "Winnie Puuh",
+   "year": 2011,
+   "type": "movie",
+   "poster": "/9ofdFgBy1MDrxVRkmFLWDkiZzkm.jpg",
+   "rating": 6.9,
+   "overview": "Winnie Puuh, der gutmütige Bär aus dem Hundertmorgenwald wacht wie jeden Morgen mit knurrendem Magen auf. Auf der Suche nach Honig trifft er seinen Freund, den melancholischen Esel I-Aah, der ebenfalls auf der Suche ist …",
+   "url": "https://www.themoviedb.org/movie/51162"
+  },
+  "m13682": {
+   "title": "Heffalump - Ein neuer Freund für Winnie Puuh",
+   "year": 2005,
+   "type": "movie",
+   "poster": "/537ouLLrHHU75b2CTIJ0EyXgutF.jpg",
+   "rating": 6.9,
+   "overview": "Im Hundertmorgenwald herrscht große Aufregung, als die knuddeligen Bewohner von merkwürdigen Geräuschen geweckt werden und geheimnisvolle Fußspuren entdecken – das kann doch nur ein Heffalump gewesen sein! Schnurstracks …",
+   "url": "https://www.themoviedb.org/movie/13682"
+  },
+  "m81684": {
+   "title": "Das Grüffelokind",
+   "year": 2011,
+   "type": "movie",
+   "poster": "/tHOfH1EJiVUJQz1WCDsKUkd1jk.jpg",
+   "rating": 6.8,
+   "overview": "Vor vielen Jahren wurde der große, mächtige Grüffelo von der kleinen Maus mit einem schlauen Trick ins Bockshorn gejagt. Seither hat er eine Heidenangst vor dem frechen Nager und hält sich fern vom dunklen Wald, in dem …",
+   "url": "https://www.themoviedb.org/movie/81684"
+  },
+  "m374251": {
+   "title": "Stockmann",
+   "year": 2015,
+   "type": "movie",
+   "poster": "/gLnppVHTIl6LzVQBJahwo9T5d4f.jpg",
+   "rating": 6.8,
+   "overview": "Stockmann hat sich ein gutes Leben aufgebaut. Er hat eine Frau aus Holz, die ihn liebt, drei Kinder aus Holz, die ihn verehren, und sein eigenes Holzhäuschen. Doch diese Harmonie wird gestört und es beginnt eine …",
+   "url": "https://www.themoviedb.org/movie/374251"
+  },
+  "m1205520": {
+   "title": "Tommi Tatze, die singende Katze",
+   "year": 2024,
+   "type": "movie",
+   "poster": "/369icn3eZZOX3NZ8L0vGvxfElik.jpg",
+   "rating": 6.8,
+   "overview": "Straßenmusiker Matze und seine Katze Tatze unterhalten und erfreuen Passanten in ganz London mit ihrer Musik. Eines Tages stürzt Matze, verletzt sich am Bein und wird in einem Krankenwagen abtransportiert, sodass Tatze …",
+   "url": "https://www.themoviedb.org/movie/1205520"
+  },
+  "m499088": {
+   "title": "Die Biene Maja -  Die Honigspiele",
+   "year": 2018,
+   "type": "movie",
+   "poster": "/6aaPaj5RqVxCQ6z18C9jJuqxM0N.jpg",
+   "rating": 6.8,
+   "overview": "Ein Gesandter der Kaiserin hat den weiten Weg von Summtropolis auf sich genommen, um den Bienen der Klatschmohnwiese eine Nachricht zu überbringen. Ob diesmal ihr Traum in Erfüllung geht und sie endlich an den …",
+   "url": "https://www.themoviedb.org/movie/499088"
+  },
+  "m570701": {
+   "title": "Zogg",
+   "year": 2018,
+   "type": "movie",
+   "poster": "/2hVzCgScHH4PiyH9FxxjYFqDsNB.jpg",
+   "rating": 6.8,
+   "overview": "Zogg soll in der Drachenschule alles lernen, was man fürs Drachenleben braucht. Doch zu Zoggs großem Kummer will nichts so recht gelingen. Das ändert sich, als er an Prinzessin Perle gerät.",
+   "url": "https://www.themoviedb.org/movie/570701"
+  },
+  "m1058054": {
+   "title": "Die Schnetts und die Schmoos",
+   "year": 2023,
+   "type": "movie",
+   "poster": "/hVM0i171QDFHrCfJR6uCqId2Twl.jpg",
+   "rating": 6.8,
+   "overview": "Auf dem Planeten Sehrsehrfern leben die roten Schnetts und die blauen Schmoos in erbitterter Feindschaft. Doch Grete und Bernd lassen sich davon nicht aufhalten – sie trotzen allen Vorbehalten, schließen Freundschaft …",
+   "url": "https://www.themoviedb.org/movie/1058054"
+  },
+  "m387587": {
+   "title": "Mullewapp - Eine schöne Schweinerei",
+   "year": 2016,
+   "type": "movie",
+   "poster": "/1hPsl5w9mH9Kf4vtxLO5HsrOnRf.jpg",
+   "rating": 6.7,
+   "overview": "Einen Tag vor Waldemars großer Geburtstagsparty steigt die Aufregung in Mullewapp. Waldemar kann sich kaum zurückhalten, die schokoladig-sahnige Erdbeertorte, die es zur Feier geben soll, schon jetzt zu vernaschen und …",
+   "url": "https://www.themoviedb.org/movie/387587"
+  },
+  "m15655": {
+   "title": "Tiggers großes Abenteuer",
+   "year": 2000,
+   "type": "movie",
+   "poster": "/4vvOrX6bJo84waSNnotHNBi0GlN.jpg",
+   "rating": 6.7,
+   "overview": "Im sonnigen Hundert-Morgen-Wald versucht der übermütige Tigger, seine Freunde Puuh, Piglet, Kanga und Roo zu überreden, mit ihm wild herumzuhüpfen. Doch als keiner so richtig Lust darauf hat, beginnt er etwas traurig …",
+   "url": "https://www.themoviedb.org/movie/15655"
+  },
+  "m13691": {
+   "title": "Ferkels großes Abenteuer",
+   "year": 2003,
+   "type": "movie",
+   "poster": "/ySTS29JZskh7tmeBzOqIVBjRYG8.jpg",
+   "rating": 6.7,
+   "overview": "Die Freunde aus dem Hundertmorgenwald haben einen tollen Plan zum Honigsammeln ausgeheckt! Aber nur mit dem großen Heldenmut des kleinen Ferkel schaffen sie es, gemeinsam die Bienen aus ihrem Bau zu locken. Doch nun …",
+   "url": "https://www.themoviedb.org/movie/13691"
+  },
+  "m655424": {
+   "title": "Die Schnecke und der Buckelwal",
+   "year": 2020,
+   "type": "movie",
+   "poster": "/qV4ZFwZUv5htCWl6RJUuNgcqA12.jpg",
+   "rating": 6.7,
+   "overview": "Auf der Schwanzflosse eines Buckelwals bereist die kleine Schnecke die wunderbare Unterwasserwelt voller exotischer Tiere und Pflanzen.",
+   "url": "https://www.themoviedb.org/movie/655424"
+  },
+  "m152581": {
+   "title": "Für Hund und Katz ist auch noch Platz - Die Reise auf dem Hexenbesen",
+   "year": 2012,
+   "type": "movie",
+   "poster": "/zlzXj3v0LgKYOHvvtwX6I6SKtk4.jpg",
+   "rating": 6.7,
+   "overview": "Eine freundliche Hexe und ihre Katze zelten an einem See. Als die Hexe ihre Tränke braut, explodiert der Kessel und weckt den schlafenden Drachen. Ein Unwetter zieht auf und die beiden entschliessen sich weiterzuziehen …",
+   "url": "https://www.themoviedb.org/movie/152581"
+  },
+  "m681260": {
+   "title": "Die Biene Maja - Das geheime Königreich",
+   "year": 2021,
+   "type": "movie",
+   "poster": "/yleUIN6pdfjTq0tShkmn73d7PVC.jpg",
+   "rating": 6.6,
+   "overview": "Maja und Willi bekommen einen wichtigen Auftrag: Sie sollen ein Ameisenei zu einem weit entfernten Ameisenbau bringen. Doch der Bau ist nicht nur weit entfernt, die beiden Freunde werden auch noch von fiesen Krachkäfern …",
+   "url": "https://www.themoviedb.org/movie/681260"
+  },
+  "m912802": {
+   "title": "Superwurm",
+   "year": 2021,
+   "type": "movie",
+   "poster": "/oZotZ8QHXeOA2t0r2gfy9wsZQMc.jpg",
+   "rating": 6.3,
+   "overview": "Superwurm ist der liebste Freund von Kröte, Käfer & Co. und dank seiner außergewöhnlichen körperlichen Beschaffenheit hat er ihnen oft das Leben gerettet. Ohne Frage ein Superwurm. Kein Wunder also, dass seine Freunde …",
+   "url": "https://www.themoviedb.org/movie/912802"
+  },
+  "m261103": {
+   "title": "Die Biene Maja - Der Kinofilm",
+   "year": 2014,
+   "type": "movie",
+   "poster": "/VD55NDJCkiU8pkSmLL4Jsa7xoY.jpg",
+   "rating": 6.2,
+   "overview": "Die Biene Maja widersetzt sich allen Regeln des Bienenstocks und bringt die Ordnung der Arbeitsgesellschaft mit ihrem Entdeckergeist mächtig durcheinander. Als eines Tages das Gelee Royale gestohlen wird – das …",
+   "url": "https://www.themoviedb.org/movie/261103"
+  },
+  "m494603": {
+   "title": "Räuber Ratte",
+   "year": 2018,
+   "type": "movie",
+   "poster": "/1zRVVyH4vwuT94FWSCxndTy1jli.jpg",
+   "rating": 6.2,
+   "overview": "Räuber Ratte war ein Schurke, Räuber Ratte war ein Dieb. Er raubte allen Reisenden das Essen, bis kein Krümel übrig blieb. Vor allem süße Leckereien haben es dem Schrecken der Landstraße angetan. Doch eines Tages trifft …",
+   "url": "https://www.themoviedb.org/movie/494603"
+  },
+  "m425218": {
+   "title": "Die Häschenschule – Jagd nach dem Goldenen Ei",
+   "year": 2017,
+   "type": "movie",
+   "poster": "/hV5qWMVYpgsQrlFiNSOQQNx8eQm.jpg",
+   "rating": 5.9,
+   "overview": "Die Häschenschule will Max nicht besuchen. Viel lieber treibt der Großstadthase sich durch die Straßen und heckt kriminelle Machenschaften aus. Eher durch Zufall verschlägt es ihn in das ganz und gar nicht coole …",
+   "url": "https://www.themoviedb.org/movie/425218"
+  },
+  "m385388": {
+   "title": "Ted Sieger's Molly Monster - Der Kinofilm",
+   "year": 2016,
+   "type": "movie",
+   "poster": "/e8AduLHQoIc3xyWsYdQhv0Fjp06.jpg",
+   "rating": 5.9,
+   "overview": "Molly ist ein kleines Monster-Mädchen, das einen noch kleineren Begleiter hat: die Aufziehpuppe mit Eigenleben Edison. Beide bekamen von Mama und Papa Monster die klare Ansage, zu Hause zu warten, bis die Eltern von der …",
+   "url": "https://www.themoviedb.org/movie/385388"
+  },
+  "m29561": {
+   "title": "Mullewapp - Das große Kinoabenteuer der Freunde",
+   "year": 2009,
+   "type": "movie",
+   "poster": "/blJhdIpad6eWfSVmBkWMvZcgkP1.jpg",
+   "rating": 5.9,
+   "overview": "Die Tiere vom Bauernhof Mullewapp führen ein ganz normales Landleben - bis sie unerwartet Besuch bekommen: Johnny Mauser, nach eigener Aussage ein berühmter Schauspieler, wirbelt den Alltag kräftig durcheinander. In den …",
+   "url": "https://www.themoviedb.org/movie/29561"
+  },
+  "m710212": {
+   "title": "Meine Freundin Conni - Geheimnis um Kater Mau",
+   "year": 2020,
+   "type": "movie",
+   "poster": "/cieAveRafqRclguSkhZU85MPeEi.jpg",
+   "rating": 5.8,
+   "overview": "Connie ist schon ganz aufgeregt. Zum ersten Mal geht sie auf eine Reise ohne ihre Familie. Die Kindergartengruppe fährt zu einem Schloss. Hanne und Evelyn werden viel Arbeit haben, die Rasselbande unter Kontrolle zu …",
+   "url": "https://www.themoviedb.org/movie/710212"
+  },
+  "m888322": {
+   "title": "Die Häschenschule 2 – Der große Eierklau",
+   "year": 2022,
+   "type": "movie",
+   "poster": "/o5e03wEkJMESkDH1I1uoNJfjNHE.jpg",
+   "rating": 5.5,
+   "overview": "In der Häschenschule werden erneut die Kandidaten zum sogenannten Meisterhasen ausgewählt - das sind die Häschen, die zu Ostern die Eier verstecken dürfen. Doch beim feierlichen Ritual mit dem Goldenen Ei geschieht …",
+   "url": "https://www.themoviedb.org/movie/888322"
+  },
+  "m423516": {
+   "title": "Pettersson und Findus - Das schönste Weihnachten überhaupt",
+   "year": 2016,
+   "type": "movie",
+   "poster": "/uRd9oTEp1HHl4GQAVkFMmqLwOXN.jpg",
+   "rating": 5.3,
+   "overview": "Das Weihnachten von Pettersson und Findus ist ernsthaft in Gefahr, als sich Pettersson beim Weihnachtsbaumschneiden den Fuß verletzt und flachliegt. Weil er ungern Hilfe annehmen will, schickt er auch seine Nachbarn …",
+   "url": "https://www.themoviedb.org/movie/423516"
+  },
+  "m532811": {
+   "title": "Pettersson und Findus - Findus zieht um",
+   "year": 2018,
+   "type": "movie",
+   "poster": "/8pXr7yT18nfOg2qkNM06RvdOBij.jpg",
+   "rating": 5,
+   "overview": "Pettersson (Stefan Kurt) ist mächtig genervt von Findus, weil dieser ständig auf seiner neuen Matratze herumhüpft. Die Lösung: Ein eigenes Häuschen zum Spielen und Hüpfen für Findus gleich neben dem Haus, in dem die …",
+   "url": "https://www.themoviedb.org/movie/532811"
+  },
+  "t40625": {
+   "title": "Lauras Stern",
+   "year": 2002,
+   "type": "tv",
+   "poster": "/7u6qhxqPM4LOAOX3bMG8w09PuPN.jpg",
+   "rating": 10,
+   "overview": "Laura, ein Mädchen von ungefähr 5 Jahren, erlebt viele kleine Abenteuer mit ihrem Bruder, ihren Eltern und ihren Freunden. Vor allem immer begleitet von ihrem Stern, der ihr in den entscheidenden Momenten zur Seite …",
+   "url": "https://www.themoviedb.org/tv/40625"
+  },
+  "t82728": {
+   "title": "Bluey",
+   "year": 2018,
+   "type": "tv",
+   "poster": "/qBjP4vLzQNWeNyPQS61eQJylwk3.jpg",
+   "rating": 8.6,
+   "overview": "Der sechsjährige Welpe Bluey und seine Schwester Bingo entdecken, zusammen mit ihren Eltern Bandit und Chilli, spielerisch die Welt und erleben jeden Tag neue Abenteuer.",
+   "url": "https://www.themoviedb.org/tv/82728"
+  },
+  "t70272": {
+   "title": "Meine Freundin Conni",
+   "year": 2012,
+   "type": "tv",
+   "poster": "/64B5Z5HYzoE8c6P7S8OoJfIFW93.jpg",
+   "rating": 8.5,
+   "overview": "Conni lebt mit ihrer Mama Annette, ihrem Papa Jürgen, ihrem kleinen Bruder Jakob und dem Kater Mau in einer kleinen Stadt. Connis Markenzeichen ist ihr rot-weiß gestreiftes Oberteil. Egal ob Umzug, die erste …",
+   "url": "https://www.themoviedb.org/tv/70272"
+  },
+  "t219056": {
+   "title": "Frosch und Kröte",
+   "year": 2023,
+   "type": "tv",
+   "poster": "/vtQTcPXHqvkI5WKKfkvknnc6wzD.jpg",
+   "rating": 8.4,
+   "overview": "Frosch und Kröte sind sehr verschieden. Frosch mag Abenteuer. Kröte fühlt sich zu Hause am wohlsten. Doch trotz ihrer Unterschiede sind Frosch und Kröte immer füreinander da – so, wie es beste Freunde sein sollten.",
+   "url": "https://www.themoviedb.org/tv/219056"
+  },
+  "t106009": {
+   "title": "Numberblocks",
+   "year": 2017,
+   "type": "tv",
+   "poster": "/vt872bR11jYDRSzTSfLuOmb2SMt.jpg",
+   "rating": 8.2,
+   "overview": "",
+   "url": "https://www.themoviedb.org/tv/106009"
+  },
+  "t64389": {
+   "title": "Der kleine Drache Kokosnuss",
+   "year": 2015,
+   "type": "tv",
+   "poster": "/h6wanVDcaIxnFsRbNmTx9bbkYz.jpg",
+   "rating": 8,
+   "overview": "Die Dracheninsel ist ein Kosmos für sich und Heimat der unterschiedlichsten Drachenarten: Feuerdrachen, Felldrachen, Seedrachen, Fressdrachen, Höhlendrachen, Erddrachen … manche davon riesig, manche winzig klein. Es ist …",
+   "url": "https://www.themoviedb.org/tv/64389"
+  },
+  "t195407": {
+   "title": "Die tierischen Fälle von Kit und Sam",
+   "year": 2022,
+   "type": "tv",
+   "poster": "/tFi3nx53Dfwa5YOd4J2VnIXpqBk.jpg",
+   "rating": 7.9,
+   "overview": "Die Geheimagenten Sam und Kit reisen mit Ermittlungstalent, wissenschaftlichen Fakten und coolen Gadgets um die Welt und lösen die vielen Rätsel des Tierreichs.",
+   "url": "https://www.themoviedb.org/tv/195407"
+  },
+  "t41302": {
+   "title": "JoNaLu",
+   "year": 2010,
+   "type": "tv",
+   "poster": "/h03pr3opl3vko1TJpydT0DTfiNU.jpg",
+   "rating": 7.8,
+   "overview": "JoNaLu – Das sind die beiden Mäuse Jo und Naya und ihr kleiner Marienkäfer-Freund Ludwig, die gemeinsam in der Mäusehöhle von Pauls Kinderzimmer leben. Doch sobald Paul das Haus verlässt, begeben sich die drei auf …",
+   "url": "https://www.themoviedb.org/tv/41302"
+  },
+  "t110948": {
+   "title": "Die Snoopy Show",
+   "year": 2021,
+   "type": "tv",
+   "poster": "/6FJaRESlfJlonbChyn83jqLcY9m.jpg",
+   "rating": 7.8,
+   "overview": "Der coolste Hund der Welt steht jetzt selbst im Rampenlicht! Stürz dich zusammen mit dem fröhlich-aufgeweckten Beagle in neue Abenteuer – natürlich nicht ohne seinen besten Freund Woodstock und den Rest der Peanuts.",
+   "url": "https://www.themoviedb.org/tv/110948"
+  },
+  "t3902": {
+   "title": "Shaun das Schaf",
+   "year": 2007,
+   "type": "tv",
+   "poster": "/A5VPmlSoU21TBKqGLXzu5Aoa3dn.jpg",
+   "rating": 7.7,
+   "overview": "Shaun, Namensgeber der Serie, ist ein neugieriges, verschmitztes Schaf. Die Schafherde lebt zusammen mit dem Hütehund Bitzer, dem Bauern, drei fiesen Schweinen und diversen anderen Tieren auf einem idyllisch gelegenen …",
+   "url": "https://www.themoviedb.org/tv/3902"
+  },
+  "t111834": {
+   "title": "Stilles Wasser",
+   "year": 2020,
+   "type": "tv",
+   "poster": "/gkwzlZovX5Q5VjnEcjcSIXG6aRz.jpg",
+   "rating": 7.7,
+   "overview": "Die Geschwister Karl, Addy und Michael haben einen besonderen Nachbarn: einen weisen Panda namens Stilles Wasser. Seine Geschichten und die Freundschaft zwischen ihnen eröffnen den Kindern neue Perspektiven auf die Welt …",
+   "url": "https://www.themoviedb.org/tv/111834"
+  },
+  "t91249": {
+   "title": "Snoopy im All: Auf der Suche nach Leben",
+   "year": 2019,
+   "type": "tv",
+   "poster": "/1CHNfykTf8XrapFUUtcmJ13gjJn.jpg",
+   "rating": 7.6,
+   "overview": "Startet mit Snoopy in eine neue Welt: den Weltraum! Zusammen mit Charlie Brown, Woodstock und dem Rest der Peanuts-Gang begibt sich Snoopy auf ein episches Abenteuer der interstellaren Erforschung und Entdeckung.",
+   "url": "https://www.themoviedb.org/tv/91249"
+  },
+  "t62475": {
+   "title": "Heidi",
+   "year": 2015,
+   "type": "tv",
+   "poster": "/gw0dxuL9roVp2rCYx3y5jFHE7Cf.jpg",
+   "rating": 7.5,
+   "overview": "Das lebensfrohe Mädchen Heidi ist ein Waisenkind und lebt deshalb bei ihrem Großvater in den Bergen. Sie findet in Peter schnell einen Freund und genießt das Gefühl von Freiheit auf der idyllisch gelegenen Alm in den …",
+   "url": "https://www.themoviedb.org/tv/62475"
+  },
+  "t69926": {
+   "title": "Oonas und Babas Insel",
+   "year": 2015,
+   "type": "tv",
+   "poster": "/8ZYTNkpubnG8epqlJLjaWbbO30R.jpg",
+   "rating": 7.4,
+   "overview": "Oona, das kleine Papageientaucher-(engl.: Puffin)Mädchen lebt mit ihrer Familie und Freunden auf einer kleinen Insel vor der Küste Irlands und erlebt allerlei spannende wie lehrreiche Abenteuer.",
+   "url": "https://www.themoviedb.org/tv/69926"
+  },
+  "t46928": {
+   "title": "Sofia die Erste - Auf einmal Prinzessin",
+   "year": 2013,
+   "type": "tv",
+   "poster": "/aHNoNbF9wHs2ecEprnHQYn5Dgze.jpg",
+   "rating": 7.2,
+   "overview": "Dies ist die Geschichte von Prinzessin Sofia, die in der magischen Welt Enchancia lebt und in vielen Abenteuern lernt, wie sie mit dem königlichen Leben zurechtkommen soll. Nachdem ihre Mutter den König geheiratet …",
+   "url": "https://www.themoviedb.org/tv/46928"
+  },
+  "t12589": {
+   "title": "Unser Sandmännchen",
+   "year": 1959,
+   "type": "tv",
+   "poster": "/fnB5cIb67ufZE5mPxzg8tQHbEoR.jpg",
+   "rating": 7.2,
+   "overview": "„Unser Sandmännchen“ ist mit seinen fast 50 Jahren das dienstälteste Programm im deutschen Kinderfernsehen. Jeden Abend sitzen rund eine Million kleine Zuschauer vor dem Fernseher und erwarten das Zu-Bett-geh-Ritual …",
+   "url": "https://www.themoviedb.org/tv/12589"
+  },
+  "t87822": {
+   "title": "Charlie's Colorforms City",
+   "year": 2019,
+   "type": "tv",
+   "poster": "/vajT0gjHrzpYilOBKYQZolWSUgZ.jpg",
+   "rating": 7.2,
+   "overview": "",
+   "url": "https://www.themoviedb.org/tv/87822"
+  },
+  "t209131": {
+   "title": "Ein Huhn will's wissen",
+   "year": 2022,
+   "type": "tv",
+   "poster": "/apnaXak4UDcxa15BYTSYVja9I1M.jpg",
+   "rating": 7.1,
+   "overview": "Das kleine rote Huhn Piper ist eine angehende Schriftstellerin. Mit ihrer blühenden Fantasie schreibt sie Geschichten um und stürzt sich in deren Handlung, um unvergessliche Abenteuer zu erleben.",
+   "url": "https://www.themoviedb.org/tv/209131"
+  },
+  "t9834": {
+   "title": "Der kleine Bär",
+   "year": 1995,
+   "type": "tv",
+   "poster": "/bLm7pkUAoi2AGsnPXrPnZ3ErlKs.jpg",
+   "rating": 7,
+   "overview": "",
+   "url": "https://www.themoviedb.org/tv/9834"
+  },
+  "t70437": {
+   "title": "Fragestunde mit den StoryBots",
+   "year": 2016,
+   "type": "tv",
+   "poster": "/6IY8bmJcUGmgcB9ERnx8hLw7Qz5.jpg",
+   "rating": 7,
+   "overview": "Fünf neugierige kleine Kreaturen geben Antworten auf die wichtigsten Fragen unserer Kleinen, etwa warum auf den Tag die Nacht folgt und warum wir Zähne putzen müssen.",
+   "url": "https://www.themoviedb.org/tv/70437"
+  },
+  "t46080": {
+   "title": "Mascha und der Bär",
+   "year": 2009,
+   "type": "tv",
+   "poster": "/sRybz9I2jnQYkq7b8SMzafREurA.jpg",
+   "rating": 6.8,
+   "overview": "Die Serie handelt von den Abenteuern des kleinen, süßen, gutherzigen wie auch etwas naiven und tollpatschigen Mädchens Mascha und des harmonieliebenden aber durchaus reizbaren Bären, der früher ein Zirkusbär war.",
+   "url": "https://www.themoviedb.org/tv/46080"
+  },
+  "t67059": {
+   "title": "Wortparty",
+   "year": 2016,
+   "type": "tv",
+   "poster": "/gNN502X3t2jLmBqmsc5oy0rC1ix.jpg",
+   "rating": 6.8,
+   "overview": "Hier sind Bailey, Franny, Kip und Lulu. Die süßen Tierbabys können es kaum erwarten, dass du mitspielst und ihnen beim Lernen hilfst!",
+   "url": "https://www.themoviedb.org/tv/67059"
+  },
+  "t112148": {
+   "title": "Doug Unplugs",
+   "year": 2020,
+   "type": "tv",
+   "poster": "/iIDiGOoeupsWvPDbi6qfikgjngm.jpg",
+   "rating": 6.8,
+   "overview": "Der junge Roboter Doug hat das Gefühl, dass es im Leben um mehr als nur Daten geht. Während seine Kollegen brav ihre Arbeit verrichten, stöpselt er sich aus und erkundet mit seiner besten Freundin Emma die aufregende …",
+   "url": "https://www.themoviedb.org/tv/112148"
+  },
+  "t3934": {
+   "title": "Micky Maus Wunderhaus",
+   "year": 2006,
+   "type": "tv",
+   "poster": "/rtGDcukz30HLKj3TCLVDLOg4NAt.jpg",
+   "rating": 6.8,
+   "overview": "Das Einmaleins, weiß Micky Maus, ist kinderleicht. Es kommt eben nur darauf an, wie man’s lernt. Keine Frage für den Disney-Mäuserich: ab sofort gibt er Dreikäsehochs Starthilfe in Sachen Rechnen und richtiges …",
+   "url": "https://www.themoviedb.org/tv/3934"
+  },
+  "t1458": {
+   "title": "Franklin",
+   "year": 1997,
+   "type": "tv",
+   "poster": "/ep0ol2okz8IB8T0LxhfJMXvJ3Mk.jpg",
+   "rating": 6.7,
+   "overview": "",
+   "url": "https://www.themoviedb.org/tv/1458"
+  },
+  "t218576": {
+   "title": "Das kleine Walhorn",
+   "year": 2023,
+   "type": "tv",
+   "poster": "/ldlcEzhWtVIrX1YGmkQsWHC8FmY.jpg",
+   "rating": 6.7,
+   "overview": "Sein ganzes Leben dachte der neugierige kleine Kelp, er sei ein Narwal … bis er herausfindet, dass er in Wirklichkeit ein Einhorn ist. Jetzt stehen ihm gleich zwei Welten offen.",
+   "url": "https://www.themoviedb.org/tv/218576"
+  },
+  "t76663": {
+   "title": "Lama Lama",
+   "year": 2018,
+   "type": "tv",
+   "poster": "/g8LyD1eN1R5D2ZiATb3IoeIkP5P.jpg",
+   "rating": 6.7,
+   "overview": "Zeichentrick-Adaption der Kinderbuchreihe von Anna Dewdney, in der die Hauptfigur Lama Lama in seinem Alltag den Wert von Familie und Freundschaft kennenlernt. Mit seinen besten Freunden Gilroy, Luna und Nelly erlebt …",
+   "url": "https://www.themoviedb.org/tv/76663"
+  },
+  "t133152": {
+   "title": "Otis rollt zur Hilfe!",
+   "year": 2021,
+   "type": "tv",
+   "poster": "/d9GEiy9d9DIwzJKgrzmtzyULDjk.jpg",
+   "rating": 6.6,
+   "overview": "Willkommen auf der Long Hill Dairy Farm, dem Zuhause von Traktor Otis und all seinen Freunden. Otis mag zwar klein sein, doch sein Herz ist dafür umso größer. Sobald jemand in Nöten ist, gibt er sofort Gas und rollt zur …",
+   "url": "https://www.themoviedb.org/tv/133152"
+  },
+  "t19889": {
+   "title": "Timmy, das Schäfchen",
+   "year": 2009,
+   "type": "tv",
+   "poster": "/n4n6ROx77ex5zmOZVA4sjtoLJp8.jpg",
+   "rating": 6.6,
+   "overview": "Schäfchen Timmy ist drei Jahre alt geworden und darf jetzt in den Kindergarten gehen. Hier lernt Timmy das flotte Füchslein Franky, den lustigen Welpen Ralfi, die freundliche Sportente Jule, das eigenbrötlerische …",
+   "url": "https://www.themoviedb.org/tv/19889"
+  },
+  "t12225": {
+   "title": "Peppa Wutz",
+   "year": 2004,
+   "type": "tv",
+   "poster": "/vCEk2FTy8nwkcNGkHMC2WaRzLP0.jpg",
+   "rating": 6.5,
+   "overview": "Peppa Wutz, das Schweinemädchen im roten Kleid, ist quirlig, neugierig und einfallsreich. Sie liebt Schokoladenkuchen, Geburtstag feiern, Kostümfeste, Geheimnisse jeder Art, Fahrrad fahren und picknicken. Am …",
+   "url": "https://www.themoviedb.org/tv/12225"
+  },
+  "t70823": {
+   "title": "Micky und die flinken Flitzer",
+   "year": 2017,
+   "type": "tv",
+   "poster": "/vZvYCHruFaqQ7P33RgoZCqnzWw2.jpg",
+   "rating": 6.5,
+   "overview": "Micky Maus und seine Freunde nehmen an einem Autorennen rund um die Welt teil.",
+   "url": "https://www.themoviedb.org/tv/70823"
+  },
+  "t65740": {
+   "title": "Pettersson und Findus",
+   "year": 2000,
+   "type": "tv",
+   "poster": "/nrVYBz5XFCV8BTTxXE0KO9OfxhM.jpg",
+   "rating": 6.5,
+   "overview": "Der alte Pettersson wohnt am Rande eines kleinen Dorfes irgendwo in Schweden. Zusammen mit seinem Kater Findus und seinen zehn weißen Hennen erlebt er immer wieder herrlich lustige und spannende Abenteuer. Die …",
+   "url": "https://www.themoviedb.org/tv/65740"
+  },
+  "t10620": {
+   "title": "Die Biene Maja",
+   "year": 1975,
+   "type": "tv",
+   "poster": "/siE0K7XjcvW4r1VW7zmhYBiIJ2Z.jpg",
+   "rating": 6.4,
+   "overview": "Die Zeichentrickserie nach den Erzählungen des deutschen Schriftstellers Waldemar Bonsels lässt dessen kleine Honigbiene für das Fernsehen lebendig werden. Zusammen mit ihrem Schulfreund Willi, dem Grashüpfer Flip und …",
+   "url": "https://www.themoviedb.org/tv/10620"
+  },
+  "t112442": {
+   "title": "Mü-Mo das Müllmobil",
+   "year": 2020,
+   "type": "tv",
+   "poster": "/5uY9N0H4m0HCHaOJTgkD4Mz5g2f.jpg",
+   "rating": 6.3,
+   "overview": "Der sechsjährige Hank und sein bester Freund – das riesige Müllauto Mü-Mo – erleben beim Erkunden ihrer Welt mit ihren tierischen Freunden wunderbare Abenteuer.",
+   "url": "https://www.themoviedb.org/tv/112442"
+  },
+  "t46262": {
+   "title": "Doc McStuffins, Spielzeugärztin",
+   "year": 2012,
+   "type": "tv",
+   "poster": "/eeGWJaFkxX0vvOFFpNFXrh9QVxl.jpg",
+   "rating": 6.1,
+   "overview": "Dottie \"Doc\" McStuffins ist ein sechs jähriges Mädchen, das die Gabe besitzt mit Spielzeugen und Stofftieren zu sprechen. Dadurch ist es ihr möglich diese in ihrer Gartenpraxis von allerlei Krankheiten zu heilen.",
+   "url": "https://www.themoviedb.org/tv/46262"
+  },
+  "t5200": {
+   "title": "Feuerwehrmann Sam",
+   "year": 1987,
+   "type": "tv",
+   "poster": "/hGJKIQABl6OqUtoZDU1dabBI6E3.jpg",
+   "rating": 6.1,
+   "overview": "Feuerwehrmann Sam und seine Kollegen haben im beschaulichen Städtchen Pontypandy mächtig was zu tun. Für alle, die’s nicht wissen: Pontypandy liegt im englischen Wales, dort wo sich ein Dörfchen ans andere reiht, Schafe …",
+   "url": "https://www.themoviedb.org/tv/5200"
+  },
+  "t62702": {
+   "title": "Benjamin Blümchen",
+   "year": 1989,
+   "type": "tv",
+   "poster": "/r24V2PULG3BWpFGWR8FgD1OfE0U.jpg",
+   "rating": 6,
+   "overview": "Benjamin Blümchen ist der einzige sprechende Elefant der Welt, der in einem Neustädter Zoo lebt. Da der Zoo immer kurz vor der Pleite steht, springt Benjamin Blümchen ein und rettet den Zoo vor dem Aus. Die Kinder …",
+   "url": "https://www.themoviedb.org/tv/62702"
+  },
+  "t69389": {
+   "title": "Bobo Siebenschläfer",
+   "year": 2014,
+   "type": "tv",
+   "poster": "/67IWX8vXTSTCOvHFWarxYM3vlNf.jpg",
+   "rating": 6,
+   "overview": "In Begleitung seiner Familie erkundet Bobo die Welt um sich herum und nimmt seine kleinen Zuschauer mit auf Entdeckungstour. Er geht mit Mama einkaufen oder unternimmt einen Ausflug zur Oma. Der erste Arztbesuch …",
+   "url": "https://www.themoviedb.org/tv/69389"
+  },
+  "t201478": {
+   "title": "SuperKitties",
+   "year": 2023,
+   "type": "tv",
+   "poster": "/wpKg2vChRf3AR7xjk6Ae8tmSoKU.jpg",
+   "rating": 5.4,
+   "overview": "Bitsy, Ginny, Sparks und Buddy sind...Superkitties! Diese vier Katzen sind auf der Mission, die Welt zu einem freundlicheren und schöneren Ort zu machen, indem sie Unrecht korrigieren, wo immer sie auftauchen.",
+   "url": "https://www.themoviedb.org/tv/201478"
   }
  }
 }
