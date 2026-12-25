@@ -122,7 +122,7 @@ async function discover(type, providerIds, cfg) {
 // Jeder Titel wird bei TMDB per Namen gesucht; gezeigt wird nur, was gerade bei
 // einem der Dienste läuft, sortiert nach TMDB-Bewertung.
 // Für Kinderlisten: strictYear verwirft Treffer mit falschem Jahr, maxFsk
-// lässt Titel mit höherer Altersfreigabe weg.
+// lässt Titel mit höherer Altersfreigabe weg (außer denen in fskExceptions).
 
 function parseEntry(raw) {
   const m = raw.match(/^(.*?)\s*\((\d{4})\)\s*$/);
@@ -193,7 +193,7 @@ async function buildCollection(col, cfg, services, titles) {
       const found = `${type === 'movie' ? item.title : item.name} (${itemYear(item, type) ?? '?'})`;
       log(`  ${raw} -> ${key} ${found} ★${item.vote_average ?? '-'}: ${where.map((id) => names[id]).join(', ') || 'bei keinem Dienst'}`);
       if (!where.length || candidates.some((c) => c.key === key)) continue;
-      if (col.maxFsk != null) {
+      if (col.maxFsk != null && !col.fskExceptions?.includes(raw)) {
         const fsk = await fskOf(type, item.id, cfg);
         if (fsk > col.maxFsk) {
           warn(`Rubrik ${col.name}: ausgelassen, FSK ${fsk}: ${found}`);
